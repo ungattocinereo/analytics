@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-11-27T14:50:33.632Z",
+  "updatedAt": "2026-11-28T13:59:19.299Z",
   "trend": [
     {
       "dimensions": [
@@ -81,16 +81,6 @@
         "16",
         "16",
         "16"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261028"
-      ],
-      "metrics": [
-        "15",
-        "15",
-        "17"
       ]
     },
     {
@@ -312,6 +302,16 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261128"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "2"
+      ]
     }
   ],
   "topPages": [
@@ -329,17 +329,8 @@
         "/"
       ],
       "metrics": [
-        "100",
-        "72"
-      ]
-    },
-    {
-      "dimensions": [
-        "/experience"
-      ],
-      "metrics": [
-        "13",
-        "10"
+        "89",
+        "61"
       ]
     },
     {
@@ -349,6 +340,15 @@
       "metrics": [
         "12",
         "10"
+      ]
+    },
+    {
+      "dimensions": [
+        "/experience"
+      ],
+      "metrics": [
+        "12",
+        "9"
       ]
     },
     {
@@ -371,15 +371,6 @@
     },
     {
       "dimensions": [
-        "/2021/09/positano-steibek"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "/blog/atrani-na-dva-dnia-stal-ghorodom-knigh-i-skulptur-u-moria"
       ],
       "metrics": [
@@ -393,7 +384,7 @@
       ],
       "metrics": [
         "2",
-        "3"
+        "2"
       ]
     },
     {
@@ -416,6 +407,15 @@
     },
     {
       "dimensions": [
+        "/2021/09/positano-steibek"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "/blog/2019-2-20-old-photos-of-amalfi"
       ],
       "metrics": [
@@ -425,7 +425,7 @@
     },
     {
       "dimensions": [
-        "/blog/atrani-for-lovers-part-2"
+        "/blog/colatura-di-alici-di-cetara"
       ],
       "metrics": [
         "1",
@@ -457,8 +457,8 @@
         "(direct)"
       ],
       "metrics": [
-        "102",
-        "77"
+        "87",
+        "62"
       ]
     },
     {
@@ -467,16 +467,7 @@
       ],
       "metrics": [
         "8",
-        "5"
-      ]
-    },
-    {
-      "dimensions": [
-        "yandex.ru"
-      ],
-      "metrics": [
-        "2",
-        "2"
+        "6"
       ]
     },
     {
@@ -514,6 +505,15 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "yandex.ru"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "countries": [
@@ -531,8 +531,8 @@
         "Russia"
       ],
       "metrics": [
-        "37",
-        "35"
+        "25",
+        "24"
       ]
     },
     {
@@ -540,8 +540,8 @@
         "(not set)"
       ],
       "metrics": [
-        "7",
-        "7"
+        "6",
+        "6"
       ]
     },
     {
@@ -564,29 +564,11 @@
     },
     {
       "dimensions": [
-        "Brazil"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "Canada"
       ],
       "metrics": [
         "2",
         "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "China"
-      ],
-      "metrics": [
-        "2",
-        "2"
       ]
     },
     {
@@ -600,26 +582,44 @@
     },
     {
       "dimensions": [
-        "Poland"
+        "Albania"
       ],
       "metrics": [
-        "2",
-        "2"
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "Australia"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "Belgium"
+      ],
+      "metrics": [
+        "1",
+        "1"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 116,
-    "users": 87,
-    "pageViews": 392,
-    "avgSessionDuration": 404,
+    "sessions": 100,
+    "users": 72,
+    "pageViews": 378,
+    "avgSessionDuration": 477,
     "bounceRate": 0.7
   },
   "summary30d": {
-    "sessions": 398,
-    "users": 341,
-    "pageViews": 770,
-    "avgSessionDuration": 172,
+    "sessions": 384,
+    "users": 327,
+    "pageViews": 755,
+    "avgSessionDuration": 178,
     "bounceRate": 0.7
   }
 }
