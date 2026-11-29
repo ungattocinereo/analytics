@@ -2,7 +2,7 @@
   "Atrani.ru": {
     "name": "Atrani.ru",
     "propertyId": "properties/353046676",
-    "updatedAt": "2026-11-28T13:59:19.299Z",
+    "updatedAt": "2026-11-29T14:01:04.593Z",
     "trend": [
       {
         "dimensions": [
@@ -82,16 +82,6 @@
           "16",
           "16",
           "16"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261029"
-        ],
-        "metrics": [
-          "15",
-          "12",
-          "15"
         ]
       },
       {
@@ -296,12 +286,12 @@
       },
       {
         "dimensions": [
-          "20261127"
+          "20261129"
         ],
         "metrics": [
-          "1",
-          "1",
-          "1"
+          "4",
+          "3",
+          "9"
         ]
       },
       {
@@ -309,9 +299,19 @@
           "20261128"
         ],
         "metrics": [
+          "3",
+          "2",
+          "4"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261127"
+        ],
+        "metrics": [
           "1",
           "1",
-          "2"
+          "1"
         ]
       }
     ],
@@ -330,8 +330,8 @@
           "/"
         ],
         "metrics": [
-          "89",
-          "61"
+          "88",
+          "56"
         ]
       },
       {
@@ -348,8 +348,8 @@
           "/experience"
         ],
         "metrics": [
-          "12",
-          "9"
+          "11",
+          "8"
         ]
       },
       {
@@ -366,8 +366,8 @@
           "/blog"
         ],
         "metrics": [
-          "3",
-          "3"
+          "2",
+          "2"
         ]
       },
       {
@@ -399,15 +399,6 @@
       },
       {
         "dimensions": [
-          "/transport"
-        ],
-        "metrics": [
-          "2",
-          "2"
-        ]
-      },
-      {
-        "dimensions": [
           "/2021/09/positano-steibek"
         ],
         "metrics": [
@@ -418,6 +409,15 @@
       {
         "dimensions": [
           "/blog/2019-2-20-old-photos-of-amalfi"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/blog/biesplatnyie-muziei-dlia-zhienshchin-8-marta-spisok-v-nieapolie-i-kampanii"
         ],
         "metrics": [
           "1",
@@ -458,8 +458,8 @@
           "(direct)"
         ],
         "metrics": [
-          "87",
-          "62"
+          "76",
+          "46"
         ]
       },
       {
@@ -474,6 +474,15 @@
       {
         "dimensions": [
           "(not set)"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "chatgpt.com"
         ],
         "metrics": [
           "1",
@@ -523,7 +532,7 @@
           "Italy"
         ],
         "metrics": [
-          "45",
+          "50",
           "19"
         ]
       },
@@ -532,8 +541,8 @@
           "Russia"
         ],
         "metrics": [
-          "25",
-          "24"
+          "18",
+          "17"
         ]
       },
       {
@@ -541,26 +550,8 @@
           "(not set)"
         ],
         "metrics": [
-          "6",
-          "6"
-        ]
-      },
-      {
-        "dimensions": [
-          "United States"
-        ],
-        "metrics": [
           "4",
           "4"
-        ]
-      },
-      {
-        "dimensions": [
-          "Finland"
-        ],
-        "metrics": [
-          "3",
-          "3"
         ]
       },
       {
@@ -574,7 +565,16 @@
       },
       {
         "dimensions": [
-          "India"
+          "Finland"
+        ],
+        "metrics": [
+          "2",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "United States"
         ],
         "metrics": [
           "2",
@@ -592,7 +592,7 @@
       },
       {
         "dimensions": [
-          "Australia"
+          "China"
         ],
         "metrics": [
           "1",
@@ -601,7 +601,16 @@
       },
       {
         "dimensions": [
-          "Belgium"
+          "Colombia"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "Germany"
         ],
         "metrics": [
           "1",
@@ -610,24 +619,24 @@
       }
     ],
     "summary7d": {
-      "sessions": 100,
-      "users": 72,
-      "pageViews": 378,
-      "avgSessionDuration": 477,
-      "bounceRate": 0.7
+      "sessions": 90,
+      "users": 57,
+      "pageViews": 373,
+      "avgSessionDuration": 554,
+      "bounceRate": 0.6
     },
     "summary30d": {
-      "sessions": 384,
-      "users": 327,
-      "pageViews": 755,
-      "avgSessionDuration": 178,
+      "sessions": 375,
+      "users": 317,
+      "pageViews": 751,
+      "avgSessionDuration": 188,
       "bounceRate": 0.7
     }
   },
   "Cinereo.it": {
     "name": "Cinereo.it",
     "propertyId": "properties/362803366",
-    "updatedAt": "2026-11-28T13:59:20.260Z",
+    "updatedAt": "2026-11-29T14:01:05.902Z",
     "trend": [
       {
         "dimensions": [
@@ -677,16 +686,6 @@
           "3",
           "1",
           "4"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261029"
-        ],
-        "metrics": [
-          "2",
-          "0",
-          "2"
         ]
       },
       {
@@ -801,17 +800,17 @@
       "bounceRate": 1
     },
     "summary30d": {
-      "sessions": 33,
+      "sessions": 31,
       "users": 7,
-      "pageViews": 57,
-      "avgSessionDuration": 86,
-      "bounceRate": 0.8
+      "pageViews": 55,
+      "avgSessionDuration": 92,
+      "bounceRate": 0.7
     }
   },
   "amalfi.day": {
     "name": "amalfi.day",
     "propertyId": "properties/306713351",
-    "updatedAt": "2026-11-28T13:59:21.039Z",
+    "updatedAt": "2026-11-29T14:01:06.927Z",
     "trend": [
       {
         "dimensions": [
@@ -831,16 +830,6 @@
           "15",
           "9",
           "152"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261029"
-        ],
-        "metrics": [
-          "10",
-          "7",
-          "10"
         ]
       },
       {
@@ -935,6 +924,16 @@
       },
       {
         "dimensions": [
+          "20261128"
+        ],
+        "metrics": [
+          "5",
+          "3",
+          "14"
+        ]
+      },
+      {
+        "dimensions": [
           "20261108"
         ],
         "metrics": [
@@ -961,6 +960,16 @@
           "4",
           "3",
           "3"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261129"
+        ],
+        "metrics": [
+          "4",
+          "2",
+          "8"
         ]
       },
       {
@@ -1085,16 +1094,6 @@
       },
       {
         "dimensions": [
-          "20261128"
-        ],
-        "metrics": [
-          "2",
-          "1",
-          "2"
-        ]
-      },
-      {
-        "dimensions": [
           "20261107"
         ],
         "metrics": [
@@ -1120,17 +1119,17 @@
           "/timetables/"
         ],
         "metrics": [
-          "11",
-          "7"
+          "15",
+          "10"
         ]
       },
       {
         "dimensions": [
-          "/photoshootings/couple-photoshoot/"
+          "/"
         ],
         "metrics": [
           "7",
-          "3"
+          "7"
         ]
       },
       {
@@ -1144,11 +1143,29 @@
       },
       {
         "dimensions": [
-          "/"
+          "/ferry-timetables/"
         ],
         "metrics": [
           "5",
           "5"
+        ]
+      },
+      {
+        "dimensions": [
+          "/photoshootings/couple-photoshoot/"
+        ],
+        "metrics": [
+          "5",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "/photoshootings/ravello-photographer/"
+        ],
+        "metrics": [
+          "5",
+          "2"
         ]
       },
       {
@@ -1158,15 +1175,6 @@
         "metrics": [
           "4",
           "3"
-        ]
-      },
-      {
-        "dimensions": [
-          "/ferry-timetables/"
-        ],
-        "metrics": [
-          "4",
-          "4"
         ]
       },
       {
@@ -1181,6 +1189,15 @@
       {
         "dimensions": [
           "/apartments/"
+        ],
+        "metrics": [
+          "3",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "/blog/"
         ],
         "metrics": [
           "1",
@@ -1198,6 +1215,15 @@
       },
       {
         "dimensions": [
+          "/book/vintage/"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
           "/contact/"
         ],
         "metrics": [
@@ -1207,7 +1233,7 @@
       },
       {
         "dimensions": [
-          "/photoshootings/shifa/"
+          "/photoshootings/jassi-conca-proposal/"
         ],
         "metrics": [
           "1",
@@ -1216,16 +1242,7 @@
       },
       {
         "dimensions": [
-          "/photoshootings/sorrento-photographer/"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
-          "/transport/"
+          "/photoshootings/proposal-photographer/"
         ],
         "metrics": [
           "1",
@@ -1239,8 +1256,8 @@
           "google"
         ],
         "metrics": [
-          "15",
-          "14"
+          "16",
+          "15"
         ]
       },
       {
@@ -1248,8 +1265,8 @@
           "(direct)"
         ],
         "metrics": [
-          "11",
-          "5"
+          "15",
+          "6"
         ]
       },
       {
@@ -1257,7 +1274,7 @@
           "chatgpt.com"
         ],
         "metrics": [
-          "3",
+          "4",
           "2"
         ]
       }
@@ -1268,8 +1285,8 @@
           "Italy"
         ],
         "metrics": [
-          "14",
-          "8"
+          "19",
+          "10"
         ]
       },
       {
@@ -1301,6 +1318,15 @@
       },
       {
         "dimensions": [
+          "Spain"
+        ],
+        "metrics": [
+          "2",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
           "Argentina"
         ],
         "metrics": [
@@ -1311,15 +1337,6 @@
       {
         "dimensions": [
           "Canada"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
-          "Egypt"
         ],
         "metrics": [
           "1",
@@ -1355,47 +1372,133 @@
       }
     ],
     "summary7d": {
-      "sessions": 29,
-      "users": 21,
-      "pageViews": 47,
-      "avgSessionDuration": 310,
+      "sessions": 35,
+      "users": 23,
+      "pageViews": 65,
+      "avgSessionDuration": 408,
       "bounceRate": 0.4
     },
     "summary30d": {
-      "sessions": 140,
-      "users": 95,
-      "pageViews": 334,
-      "avgSessionDuration": 825,
+      "sessions": 136,
+      "users": 91,
+      "pageViews": 344,
+      "avgSessionDuration": 885,
       "bounceRate": 0.3
     }
   },
   "guide.amalfi.day": {
     "name": "guide.amalfi.day",
     "propertyId": "properties/533587112",
-    "updatedAt": "2026-11-28T13:59:21.420Z",
-    "trend": [],
-    "topPages": [],
-    "sources": [],
-    "countries": [],
+    "updatedAt": "2026-11-29T14:01:07.287Z",
+    "trend": [
+      {
+        "dimensions": [
+          "20261129"
+        ],
+        "metrics": [
+          "2",
+          "2",
+          "18"
+        ]
+      }
+    ],
+    "topPages": [
+      {
+        "dimensions": [
+          "/"
+        ],
+        "metrics": [
+          "6",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "/days"
+        ],
+        "metrics": [
+          "4",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "/places"
+        ],
+        "metrics": [
+          "4",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "/list"
+        ],
+        "metrics": [
+          "2",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "/info"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/place/waterfall-of-atrani"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "dimensions": [
+          "(direct)"
+        ],
+        "metrics": [
+          "2",
+          "2"
+        ]
+      }
+    ],
+    "countries": [
+      {
+        "dimensions": [
+          "Italy"
+        ],
+        "metrics": [
+          "2",
+          "2"
+        ]
+      }
+    ],
     "summary7d": {
-      "sessions": 0,
-      "users": 0,
-      "pageViews": 0,
-      "avgSessionDuration": 0,
+      "sessions": 2,
+      "users": 2,
+      "pageViews": 18,
+      "avgSessionDuration": 831,
       "bounceRate": 0
     },
     "summary30d": {
-      "sessions": 0,
-      "users": 0,
-      "pageViews": 0,
-      "avgSessionDuration": 0,
+      "sessions": 2,
+      "users": 2,
+      "pageViews": 18,
+      "avgSessionDuration": 831,
       "bounceRate": 0
     }
   },
   "find.amalfi.day": {
     "name": "find.amalfi.day",
     "propertyId": "properties/531159837",
-    "updatedAt": "2026-11-28T13:59:22.180Z",
+    "updatedAt": "2026-11-29T14:01:08.611Z",
     "trend": [
       {
         "dimensions": [
@@ -1435,16 +1538,6 @@
           "2",
           "1",
           "2"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261029"
-        ],
-        "metrics": [
-          "1",
-          "1",
-          "1"
         ]
       },
       {
@@ -1625,9 +1718,9 @@
       "bounceRate": 1
     },
     "summary30d": {
-      "sessions": 22,
-      "users": 14,
-      "pageViews": 18,
+      "sessions": 21,
+      "users": 13,
+      "pageViews": 17,
       "avgSessionDuration": 2,
       "bounceRate": 1
     }

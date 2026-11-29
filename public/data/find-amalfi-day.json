@@ -1,7 +1,7 @@
 {
   "name": "find.amalfi.day",
   "propertyId": "properties/531159837",
-  "updatedAt": "2026-11-28T13:59:22.180Z",
+  "updatedAt": "2026-11-29T14:01:08.611Z",
   "trend": [
     {
       "dimensions": [
@@ -41,16 +41,6 @@
         "2",
         "1",
         "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261029"
-      ],
-      "metrics": [
-        "1",
-        "1",
-        "1"
       ]
     },
     {
@@ -231,9 +221,9 @@
     "bounceRate": 1
   },
   "summary30d": {
-    "sessions": 22,
-    "users": 14,
-    "pageViews": 18,
+    "sessions": 21,
+    "users": 13,
+    "pageViews": 17,
     "avgSessionDuration": 2,
     "bounceRate": 1
   }

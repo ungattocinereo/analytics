@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-11-28T13:59:19.299Z",
+  "updatedAt": "2026-11-29T14:01:04.593Z",
   "trend": [
     {
       "dimensions": [
@@ -81,16 +81,6 @@
         "16",
         "16",
         "16"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261029"
-      ],
-      "metrics": [
-        "15",
-        "12",
-        "15"
       ]
     },
     {
@@ -295,12 +285,12 @@
     },
     {
       "dimensions": [
-        "20261127"
+        "20261129"
       ],
       "metrics": [
-        "1",
-        "1",
-        "1"
+        "4",
+        "3",
+        "9"
       ]
     },
     {
@@ -308,9 +298,19 @@
         "20261128"
       ],
       "metrics": [
+        "3",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261127"
+      ],
+      "metrics": [
         "1",
         "1",
-        "2"
+        "1"
       ]
     }
   ],
@@ -329,8 +329,8 @@
         "/"
       ],
       "metrics": [
-        "89",
-        "61"
+        "88",
+        "56"
       ]
     },
     {
@@ -347,8 +347,8 @@
         "/experience"
       ],
       "metrics": [
-        "12",
-        "9"
+        "11",
+        "8"
       ]
     },
     {
@@ -365,8 +365,8 @@
         "/blog"
       ],
       "metrics": [
-        "3",
-        "3"
+        "2",
+        "2"
       ]
     },
     {
@@ -398,15 +398,6 @@
     },
     {
       "dimensions": [
-        "/transport"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "/2021/09/positano-steibek"
       ],
       "metrics": [
@@ -417,6 +408,15 @@
     {
       "dimensions": [
         "/blog/2019-2-20-old-photos-of-amalfi"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/biesplatnyie-muziei-dlia-zhienshchin-8-marta-spisok-v-nieapolie-i-kampanii"
       ],
       "metrics": [
         "1",
@@ -457,8 +457,8 @@
         "(direct)"
       ],
       "metrics": [
-        "87",
-        "62"
+        "76",
+        "46"
       ]
     },
     {
@@ -473,6 +473,15 @@
     {
       "dimensions": [
         "(not set)"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "chatgpt.com"
       ],
       "metrics": [
         "1",
@@ -522,7 +531,7 @@
         "Italy"
       ],
       "metrics": [
-        "45",
+        "50",
         "19"
       ]
     },
@@ -531,8 +540,8 @@
         "Russia"
       ],
       "metrics": [
-        "25",
-        "24"
+        "18",
+        "17"
       ]
     },
     {
@@ -540,26 +549,8 @@
         "(not set)"
       ],
       "metrics": [
-        "6",
-        "6"
-      ]
-    },
-    {
-      "dimensions": [
-        "United States"
-      ],
-      "metrics": [
         "4",
         "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "Finland"
-      ],
-      "metrics": [
-        "3",
-        "3"
       ]
     },
     {
@@ -573,7 +564,16 @@
     },
     {
       "dimensions": [
-        "India"
+        "Finland"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "United States"
       ],
       "metrics": [
         "2",
@@ -591,7 +591,7 @@
     },
     {
       "dimensions": [
-        "Australia"
+        "China"
       ],
       "metrics": [
         "1",
@@ -600,7 +600,16 @@
     },
     {
       "dimensions": [
-        "Belgium"
+        "Colombia"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "Germany"
       ],
       "metrics": [
         "1",
@@ -609,17 +618,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 100,
-    "users": 72,
-    "pageViews": 378,
-    "avgSessionDuration": 477,
-    "bounceRate": 0.7
+    "sessions": 90,
+    "users": 57,
+    "pageViews": 373,
+    "avgSessionDuration": 554,
+    "bounceRate": 0.6
   },
   "summary30d": {
-    "sessions": 384,
-    "users": 327,
-    "pageViews": 755,
-    "avgSessionDuration": 178,
+    "sessions": 375,
+    "users": 317,
+    "pageViews": 751,
+    "avgSessionDuration": 188,
     "bounceRate": 0.7
   }
 }
