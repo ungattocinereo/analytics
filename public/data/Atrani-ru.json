@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-11-30T16:42:16.673Z",
+  "updatedAt": "2026-12-01T23:37:11.875Z",
   "trend": [
     {
       "dimensions": [
@@ -185,16 +185,6 @@
     },
     {
       "dimensions": [
-        "20261031"
-      ],
-      "metrics": [
-        "9",
-        "9",
-        "10"
-      ]
-    },
-    {
-      "dimensions": [
         "20261109"
       ],
       "metrics": [
@@ -285,6 +275,16 @@
     },
     {
       "dimensions": [
+        "20261130"
+      ],
+      "metrics": [
+        "5",
+        "3",
+        "12"
+      ]
+    },
+    {
+      "dimensions": [
         "20261128"
       ],
       "metrics": [
@@ -295,12 +295,12 @@
     },
     {
       "dimensions": [
-        "20261130"
+        "20261201"
       ],
       "metrics": [
         "2",
-        "1",
-        "6"
+        "0",
+        "2"
       ]
     },
     {
@@ -317,20 +317,11 @@
   "topPages": [
     {
       "dimensions": [
-        "/concept-atrani-blender"
-      ],
-      "metrics": [
-        "108",
-        "9"
-      ]
-    },
-    {
-      "dimensions": [
         "/"
       ],
       "metrics": [
-        "86",
-        "51"
+        "79",
+        "44"
       ]
     },
     {
@@ -347,26 +338,8 @@
         "/experience"
       ],
       "metrics": [
-        "11",
-        "8"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
-      ],
-      "metrics": [
-        "4",
-        "5"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/atrani-samyi-siekrietnyi-ugholok-amalfitanskogho-pobieriezhia"
-      ],
-      "metrics": [
-        "3",
-        "3"
+        "10",
+        "7"
       ]
     },
     {
@@ -376,6 +349,42 @@
       "metrics": [
         "2",
         "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/atrani-samyi-siekrietnyi-ugholok-amalfitanskogho-pobieriezhia"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/new-year-2020"
+      ],
+      "metrics": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
+      ],
+      "metrics": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/travermar-timetables-winter-2020"
+      ],
+      "metrics": [
+        "2",
+        "1"
       ]
     },
     {
@@ -440,15 +449,6 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "/contacts"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "sources": [
@@ -457,8 +457,8 @@
         "(direct)"
       ],
       "metrics": [
-        "65",
-        "37"
+        "50",
+        "26"
       ]
     },
     {
@@ -531,8 +531,8 @@
         "Italy"
       ],
       "metrics": [
-        "47",
-        "19"
+        "39",
+        "17"
       ]
     },
     {
@@ -540,22 +540,13 @@
         "Russia"
       ],
       "metrics": [
-        "18",
-        "15"
+        "16",
+        "11"
       ]
     },
     {
       "dimensions": [
         "(not set)"
-      ],
-      "metrics": [
-        "3",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "United States"
       ],
       "metrics": [
         "2",
@@ -582,24 +573,6 @@
     },
     {
       "dimensions": [
-        "Germany"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "India"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "Netherlands"
       ],
       "metrics": [
@@ -615,20 +588,47 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "Portugal"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "Singapore"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "United States"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "summary7d": {
-    "sessions": 79,
-    "users": 48,
-    "pageViews": 240,
-    "avgSessionDuration": 477,
-    "bounceRate": 0.6
+    "sessions": 64,
+    "users": 37,
+    "pageViews": 125,
+    "avgSessionDuration": 316,
+    "bounceRate": 0.7
   },
   "summary30d": {
-    "sessions": 368,
-    "users": 306,
-    "pageViews": 746,
-    "avgSessionDuration": 191,
+    "sessions": 364,
+    "users": 299,
+    "pageViews": 744,
+    "avgSessionDuration": 193,
     "bounceRate": 0.7
   }
 }

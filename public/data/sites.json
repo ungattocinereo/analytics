@@ -2,7 +2,7 @@
   "Atrani.ru": {
     "name": "Atrani.ru",
     "propertyId": "properties/353046676",
-    "updatedAt": "2026-11-30T16:42:16.673Z",
+    "updatedAt": "2026-12-01T23:37:11.875Z",
     "trend": [
       {
         "dimensions": [
@@ -186,16 +186,6 @@
       },
       {
         "dimensions": [
-          "20261031"
-        ],
-        "metrics": [
-          "9",
-          "9",
-          "10"
-        ]
-      },
-      {
-        "dimensions": [
           "20261109"
         ],
         "metrics": [
@@ -286,6 +276,16 @@
       },
       {
         "dimensions": [
+          "20261130"
+        ],
+        "metrics": [
+          "5",
+          "3",
+          "12"
+        ]
+      },
+      {
+        "dimensions": [
           "20261128"
         ],
         "metrics": [
@@ -296,12 +296,12 @@
       },
       {
         "dimensions": [
-          "20261130"
+          "20261201"
         ],
         "metrics": [
           "2",
-          "1",
-          "6"
+          "0",
+          "2"
         ]
       },
       {
@@ -318,20 +318,11 @@
     "topPages": [
       {
         "dimensions": [
-          "/concept-atrani-blender"
-        ],
-        "metrics": [
-          "108",
-          "9"
-        ]
-      },
-      {
-        "dimensions": [
           "/"
         ],
         "metrics": [
-          "86",
-          "51"
+          "79",
+          "44"
         ]
       },
       {
@@ -348,26 +339,8 @@
           "/experience"
         ],
         "metrics": [
-          "11",
-          "8"
-        ]
-      },
-      {
-        "dimensions": [
-          "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
-        ],
-        "metrics": [
-          "4",
-          "5"
-        ]
-      },
-      {
-        "dimensions": [
-          "/blog/atrani-samyi-siekrietnyi-ugholok-amalfitanskogho-pobieriezhia"
-        ],
-        "metrics": [
-          "3",
-          "3"
+          "10",
+          "7"
         ]
       },
       {
@@ -377,6 +350,42 @@
         "metrics": [
           "2",
           "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "/blog/atrani-samyi-siekrietnyi-ugholok-amalfitanskogho-pobieriezhia"
+        ],
+        "metrics": [
+          "2",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "/blog/new-year-2020"
+        ],
+        "metrics": [
+          "2",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
+        ],
+        "metrics": [
+          "2",
+          "3"
+        ]
+      },
+      {
+        "dimensions": [
+          "/blog/travermar-timetables-winter-2020"
+        ],
+        "metrics": [
+          "2",
+          "1"
         ]
       },
       {
@@ -441,15 +450,6 @@
           "1",
           "1"
         ]
-      },
-      {
-        "dimensions": [
-          "/contacts"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
       }
     ],
     "sources": [
@@ -458,8 +458,8 @@
           "(direct)"
         ],
         "metrics": [
-          "65",
-          "37"
+          "50",
+          "26"
         ]
       },
       {
@@ -532,8 +532,8 @@
           "Italy"
         ],
         "metrics": [
-          "47",
-          "19"
+          "39",
+          "17"
         ]
       },
       {
@@ -541,22 +541,13 @@
           "Russia"
         ],
         "metrics": [
-          "18",
-          "15"
+          "16",
+          "11"
         ]
       },
       {
         "dimensions": [
           "(not set)"
-        ],
-        "metrics": [
-          "3",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
-          "United States"
         ],
         "metrics": [
           "2",
@@ -583,24 +574,6 @@
       },
       {
         "dimensions": [
-          "Germany"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
-          "India"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
           "Netherlands"
         ],
         "metrics": [
@@ -616,27 +589,54 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "Portugal"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "Singapore"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "United States"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
       }
     ],
     "summary7d": {
-      "sessions": 79,
-      "users": 48,
-      "pageViews": 240,
-      "avgSessionDuration": 477,
-      "bounceRate": 0.6
+      "sessions": 64,
+      "users": 37,
+      "pageViews": 125,
+      "avgSessionDuration": 316,
+      "bounceRate": 0.7
     },
     "summary30d": {
-      "sessions": 368,
-      "users": 306,
-      "pageViews": 746,
-      "avgSessionDuration": 191,
+      "sessions": 364,
+      "users": 299,
+      "pageViews": 744,
+      "avgSessionDuration": 193,
       "bounceRate": 0.7
     }
   },
   "Cinereo.it": {
     "name": "Cinereo.it",
     "propertyId": "properties/362803366",
-    "updatedAt": "2026-11-30T16:42:17.833Z",
+    "updatedAt": "2026-12-01T23:37:13.121Z",
     "trend": [
       {
         "dimensions": [
@@ -837,7 +837,7 @@
   "amalfi.day": {
     "name": "amalfi.day",
     "propertyId": "properties/306713351",
-    "updatedAt": "2026-11-30T16:42:18.719Z",
+    "updatedAt": "2026-12-01T23:37:13.646Z",
     "trend": [
       {
         "dimensions": [
@@ -891,6 +891,16 @@
       },
       {
         "dimensions": [
+          "20261130"
+        ],
+        "metrics": [
+          "7",
+          "6",
+          "7"
+        ]
+      },
+      {
+        "dimensions": [
           "20261115"
         ],
         "metrics": [
@@ -907,16 +917,6 @@
           "6",
           "4",
           "7"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261031"
-        ],
-        "metrics": [
-          "5",
-          "5",
-          "12"
         ]
       },
       {
@@ -1041,7 +1041,7 @@
       },
       {
         "dimensions": [
-          "20261130"
+          "20261201"
         ],
         "metrics": [
           "3",
@@ -1146,8 +1146,8 @@
           "/timetables/"
         ],
         "metrics": [
-          "18",
-          "12"
+          "21",
+          "15"
         ]
       },
       {
@@ -1161,7 +1161,7 @@
       },
       {
         "dimensions": [
-          "/parking/"
+          "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
         ],
         "metrics": [
           "6",
@@ -1170,10 +1170,10 @@
       },
       {
         "dimensions": [
-          "/photoshootings/couple-photoshoot/"
+          "/parking/"
         ],
         "metrics": [
-          "6",
+          "5",
           "3"
         ]
       },
@@ -1188,29 +1188,20 @@
       },
       {
         "dimensions": [
-          "/apartments/"
-        ],
-        "metrics": [
-          "4",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
-          "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
-        ],
-        "metrics": [
-          "4",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
           "/photoshootings/"
         ],
         "metrics": [
           "4",
           "3"
+        ]
+      },
+      {
+        "dimensions": [
+          "/apartments/"
+        ],
+        "metrics": [
+          "3",
+          "2"
         ]
       },
       {
@@ -1224,7 +1215,25 @@
       },
       {
         "dimensions": [
+          "/photoshootings/couple-photoshoot/"
+        ],
+        "metrics": [
+          "3",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
           "/blog/"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/blog/easter-in-amalfi-2026-torchlit-processions-sacred-music-and-ancient-rituals/"
         ],
         "metrics": [
           "1",
@@ -1266,15 +1275,6 @@
           "1",
           "1"
         ]
-      },
-      {
-        "dimensions": [
-          "/photoshootings/proposal-photographer/"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
       }
     ],
     "sources": [
@@ -1283,8 +1283,8 @@
           "google"
         ],
         "metrics": [
-          "17",
-          "16"
+          "19",
+          "18"
         ]
       },
       {
@@ -1301,7 +1301,7 @@
           "chatgpt.com"
         ],
         "metrics": [
-          "5",
+          "4",
           "3"
         ]
       },
@@ -1322,7 +1322,7 @@
         ],
         "metrics": [
           "20",
-          "11"
+          "12"
         ]
       },
       {
@@ -1330,17 +1330,8 @@
           "United States"
         ],
         "metrics": [
-          "6",
-          "5"
-        ]
-      },
-      {
-        "dimensions": [
-          "India"
-        ],
-        "metrics": [
-          "3",
-          "2"
+          "7",
+          "7"
         ]
       },
       {
@@ -1348,8 +1339,17 @@
           "Netherlands"
         ],
         "metrics": [
+          "4",
+          "3"
+        ]
+      },
+      {
+        "dimensions": [
+          "India"
+        ],
+        "metrics": [
           "2",
-          "2"
+          "1"
         ]
       },
       {
@@ -1408,24 +1408,24 @@
       }
     ],
     "summary7d": {
-      "sessions": 39,
-      "users": 27,
+      "sessions": 40,
+      "users": 29,
       "pageViews": 72,
-      "avgSessionDuration": 342,
+      "avgSessionDuration": 363,
       "bounceRate": 0.4
     },
     "summary30d": {
-      "sessions": 137,
+      "sessions": 139,
       "users": 95,
-      "pageViews": 346,
-      "avgSessionDuration": 888,
+      "pageViews": 341,
+      "avgSessionDuration": 882,
       "bounceRate": 0.3
     }
   },
   "guide.amalfi.day": {
     "name": "guide.amalfi.day",
     "propertyId": "properties/533587112",
-    "updatedAt": "2026-11-30T16:42:19.169Z",
+    "updatedAt": "2026-12-01T23:37:15.341Z",
     "trend": [
       {
         "dimensions": [
@@ -1435,6 +1435,16 @@
           "4",
           "3",
           "22"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261130"
+        ],
+        "metrics": [
+          "1",
+          "1",
+          "7"
         ]
       }
     ],
@@ -1477,6 +1487,24 @@
       },
       {
         "dimensions": [
+          "/ru"
+        ],
+        "metrics": [
+          "2",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/ru/places"
+        ],
+        "metrics": [
+          "2",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
           "/info"
         ],
         "metrics": [
@@ -1492,6 +1520,33 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "/ru/days"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/ru/list"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/ru/place/church-of-saint-mary-magdalene"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
       }
     ],
     "sources": [
@@ -1500,8 +1555,8 @@
           "(direct)"
         ],
         "metrics": [
-          "4",
-          "3"
+          "5",
+          "4"
         ]
       }
     ],
@@ -1511,30 +1566,30 @@
           "Italy"
         ],
         "metrics": [
-          "4",
-          "3"
+          "5",
+          "4"
         ]
       }
     ],
     "summary7d": {
-      "sessions": 4,
-      "users": 3,
-      "pageViews": 22,
-      "avgSessionDuration": 559,
+      "sessions": 5,
+      "users": 4,
+      "pageViews": 29,
+      "avgSessionDuration": 453,
       "bounceRate": 0
     },
     "summary30d": {
-      "sessions": 4,
-      "users": 3,
-      "pageViews": 22,
-      "avgSessionDuration": 559,
+      "sessions": 5,
+      "users": 4,
+      "pageViews": 29,
+      "avgSessionDuration": 453,
       "bounceRate": 0
     }
   },
   "find.amalfi.day": {
     "name": "find.amalfi.day",
     "propertyId": "properties/531159837",
-    "updatedAt": "2026-11-30T16:42:19.704Z",
+    "updatedAt": "2026-12-01T23:37:16.909Z",
     "trend": [
       {
         "dimensions": [
@@ -1543,16 +1598,6 @@
         "metrics": [
           "4",
           "3",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261031"
-        ],
-        "metrics": [
-          "3",
-          "1",
           "3"
         ]
       },
@@ -1574,6 +1619,16 @@
           "2",
           "1",
           "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261201"
+        ],
+        "metrics": [
+          "2",
+          "2",
+          "3"
         ]
       },
       {
@@ -1683,8 +1738,17 @@
           "/"
         ],
         "metrics": [
-          "4",
-          "4"
+          "3",
+          "3"
+        ]
+      },
+      {
+        "dimensions": [
+          "/a/"
+        ],
+        "metrics": [
+          "3",
+          "2"
         ]
       }
     ],
@@ -1694,8 +1758,8 @@
           "(direct)"
         ],
         "metrics": [
-          "4",
-          "2"
+          "5",
+          "4"
         ]
       }
     ],
@@ -1705,8 +1769,8 @@
           "United States"
         ],
         "metrics": [
-          "3",
-          "1"
+          "4",
+          "3"
         ]
       },
       {
@@ -1720,18 +1784,18 @@
       }
     ],
     "summary7d": {
-      "sessions": 4,
-      "users": 2,
-      "pageViews": 4,
+      "sessions": 5,
+      "users": 4,
+      "pageViews": 6,
       "avgSessionDuration": 1,
-      "bounceRate": 1
+      "bounceRate": 0.8
     },
     "summary30d": {
-      "sessions": 21,
-      "users": 13,
+      "sessions": 20,
+      "users": 14,
       "pageViews": 17,
       "avgSessionDuration": 2,
-      "bounceRate": 1
+      "bounceRate": 0.9
     }
   }
 }
