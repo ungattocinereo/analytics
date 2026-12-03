@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-01T23:37:11.875Z",
+  "updatedAt": "2026-12-03T04:44:05.476Z",
   "trend": [
     {
       "dimensions": [
@@ -105,16 +105,6 @@
     },
     {
       "dimensions": [
-        "20261101"
-      ],
-      "metrics": [
-        "14",
-        "12",
-        "21"
-      ]
-    },
-    {
-      "dimensions": [
         "20261108"
       ],
       "metrics": [
@@ -161,16 +151,6 @@
         "11",
         "11",
         "11"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261102"
-      ],
-      "metrics": [
-        "10",
-        "8",
-        "10"
       ]
     },
     {
@@ -312,6 +292,16 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261202"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -320,8 +310,8 @@
         "/"
       ],
       "metrics": [
-        "79",
-        "44"
+        "26",
+        "17"
       ]
     },
     {
@@ -329,26 +319,8 @@
         "/apartments"
       ],
       "metrics": [
-        "15",
-        "13"
-      ]
-    },
-    {
-      "dimensions": [
-        "/experience"
-      ],
-      "metrics": [
-        "10",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog"
-      ],
-      "metrics": [
-        "2",
-        "2"
+        "3",
+        "3"
       ]
     },
     {
@@ -371,15 +343,6 @@
     },
     {
       "dimensions": [
-        "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
-      ],
-      "metrics": [
-        "2",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
         "/blog/travermar-timetables-winter-2020"
       ],
       "metrics": [
@@ -389,16 +352,7 @@
     },
     {
       "dimensions": [
-        "/concept-atrani-blender/"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/2019-2-20-old-photos-of-amalfi"
+        "/blog"
       ],
       "metrics": [
         "1",
@@ -407,7 +361,7 @@
     },
     {
       "dimensions": [
-        "/blog/atrani-na-dva-dnia-stal-ghorodom-knigh-i-skulptur-u-moria"
+        "/blog/2019-2-20-old-photos-of-amalfi"
       ],
       "metrics": [
         "1",
@@ -434,7 +388,7 @@
     },
     {
       "dimensions": [
-        "/blog/lift-k-kladbishchu-amalfi-zakryt-uzhie-nieskolko-miesiatsiev"
+        "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
       ],
       "metrics": [
         "1",
@@ -443,7 +397,34 @@
     },
     {
       "dimensions": [
-        "/blog/riekordnyi-rassviet-nad-atrani-k-santa-maria-del-bando-podnialis-turisty-iz-9-stran"
+        "/blog/winter-amalfi-coast"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/experience"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/orel-i-reshka-amalfi"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/tours-moto"
       ],
       "metrics": [
         "1",
@@ -457,8 +438,8 @@
         "(direct)"
       ],
       "metrics": [
-        "50",
-        "26"
+        "16",
+        "3"
       ]
     },
     {
@@ -466,17 +447,8 @@
         "google"
       ],
       "metrics": [
-        "8",
-        "6"
-      ]
-    },
-    {
-      "dimensions": [
-        "(not set)"
-      ],
-      "metrics": [
-        "1",
-        "1"
+        "5",
+        "4"
       ]
     },
     {
@@ -531,8 +503,8 @@
         "Italy"
       ],
       "metrics": [
-        "39",
-        "17"
+        "14",
+        "4"
       ]
     },
     {
@@ -540,44 +512,8 @@
         "Russia"
       ],
       "metrics": [
-        "16",
-        "11"
-      ]
-    },
-    {
-      "dimensions": [
-        "(not set)"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "Albania"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "Colombia"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "Netherlands"
-      ],
-      "metrics": [
-        "1",
-        "1"
+        "9",
+        "5"
       ]
     },
     {
@@ -600,15 +536,6 @@
     },
     {
       "dimensions": [
-        "Singapore"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "United States"
       ],
       "metrics": [
@@ -618,17 +545,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 64,
-    "users": 37,
-    "pageViews": 125,
-    "avgSessionDuration": 316,
+    "sessions": 26,
+    "users": 12,
+    "pageViews": 44,
+    "avgSessionDuration": 143,
     "bounceRate": 0.7
   },
   "summary30d": {
-    "sessions": 364,
-    "users": 299,
-    "pageViews": 744,
-    "avgSessionDuration": 193,
+    "sessions": 339,
+    "users": 280,
+    "pageViews": 714,
+    "avgSessionDuration": 204,
     "bounceRate": 0.7
   }
 }
