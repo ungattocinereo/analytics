@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-03T04:44:05.476Z",
+  "updatedAt": "2026-12-04T05:48:37.096Z",
   "trend": [
     {
       "dimensions": [
@@ -205,16 +205,6 @@
     },
     {
       "dimensions": [
-        "20261103"
-      ],
-      "metrics": [
-        "7",
-        "6",
-        "6"
-      ]
-    },
-    {
-      "dimensions": [
         "20261125"
       ],
       "metrics": [
@@ -310,8 +300,8 @@
         "/"
       ],
       "metrics": [
-        "26",
-        "17"
+        "20",
+        "13"
       ]
     },
     {
@@ -353,15 +343,6 @@
     {
       "dimensions": [
         "/blog"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/2019-2-20-old-photos-of-amalfi"
       ],
       "metrics": [
         "1",
@@ -438,7 +419,7 @@
         "(direct)"
       ],
       "metrics": [
-        "16",
+        "13",
         "3"
       ]
     },
@@ -447,8 +428,17 @@
         "google"
       ],
       "metrics": [
-        "5",
-        "4"
+        "4",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "(not set)"
+      ],
+      "metrics": [
+        "1",
+        "1"
       ]
     },
     {
@@ -462,25 +452,7 @@
     },
     {
       "dimensions": [
-        "l.instagram.com"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "l.threads.com"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "m.facebook.com"
       ],
       "metrics": [
         "1",
@@ -503,8 +475,8 @@
         "Italy"
       ],
       "metrics": [
-        "14",
-        "4"
+        "9",
+        "2"
       ]
     },
     {
@@ -545,17 +517,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 26,
-    "users": 12,
-    "pageViews": 44,
-    "avgSessionDuration": 143,
+    "sessions": 21,
+    "users": 10,
+    "pageViews": 37,
+    "avgSessionDuration": 174,
     "bounceRate": 0.7
   },
   "summary30d": {
-    "sessions": 339,
-    "users": 280,
-    "pageViews": 714,
-    "avgSessionDuration": 204,
+    "sessions": 332,
+    "users": 274,
+    "pageViews": 708,
+    "avgSessionDuration": 208,
     "bounceRate": 0.7
   }
 }

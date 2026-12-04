@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-03T04:44:06.600Z",
+  "updatedAt": "2026-12-04T05:48:38.098Z",
   "trend": [
     {
       "dimensions": [
@@ -115,6 +115,16 @@
     },
     {
       "dimensions": [
+        "20261203"
+      ],
+      "metrics": [
+        "5",
+        "4",
+        "6"
+      ]
+    },
+    {
+      "dimensions": [
         "20261108"
       ],
       "metrics": [
@@ -215,16 +225,6 @@
     },
     {
       "dimensions": [
-        "20261103"
-      ],
-      "metrics": [
-        "2",
-        "1",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "20261104"
       ],
       "metrics": [
@@ -310,8 +310,8 @@
         "/timetables/"
       ],
       "metrics": [
-        "16",
-        "13"
+        "18",
+        "14"
       ]
     },
     {
@@ -321,6 +321,15 @@
       "metrics": [
         "6",
         "5"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
+      ],
+      "metrics": [
+        "6",
+        "6"
       ]
     },
     {
@@ -343,28 +352,10 @@
     },
     {
       "dimensions": [
-        "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
-      ],
-      "metrics": [
-        "4",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
         "/apartments/"
       ],
       "metrics": [
         "3",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/ferry-timetables/"
-      ],
-      "metrics": [
-        "2",
         "2"
       ]
     },
@@ -388,7 +379,7 @@
     },
     {
       "dimensions": [
-        "/blog/frana-sulla-statale-amalfitana-strada-chiusa-a-vietri-sul-mare/"
+        "/book/vintage/"
       ],
       "metrics": [
         "1",
@@ -397,7 +388,16 @@
     },
     {
       "dimensions": [
-        "/book/vintage/"
+        "/contact/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/ferry-timetables/"
       ],
       "metrics": [
         "1",
@@ -448,7 +448,7 @@
       ],
       "metrics": [
         "16",
-        "15"
+        "14"
       ]
     },
     {
@@ -456,8 +456,8 @@
         "(direct)"
       ],
       "metrics": [
-        "9",
-        "5"
+        "10",
+        "6"
       ]
     },
     {
@@ -465,8 +465,8 @@
         "chatgpt.com"
       ],
       "metrics": [
-        "5",
-        "4"
+        "6",
+        "5"
       ]
     },
     {
@@ -485,8 +485,8 @@
         "Italy"
       ],
       "metrics": [
-        "13",
-        "9"
+        "12",
+        "8"
       ]
     },
     {
@@ -494,13 +494,22 @@
         "United States"
       ],
       "metrics": [
-        "5",
-        "5"
+        "7",
+        "6"
       ]
     },
     {
       "dimensions": [
         "Netherlands"
+      ],
+      "metrics": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Spain"
       ],
       "metrics": [
         "3",
@@ -527,29 +536,11 @@
     },
     {
       "dimensions": [
-        "Spain"
+        "United Kingdom"
       ],
       "metrics": [
         "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "Argentina"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "Japan"
-      ],
-      "metrics": [
-        "1",
-        "1"
+        "2"
       ]
     },
     {
@@ -572,17 +563,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 31,
-    "users": 25,
-    "pageViews": 52,
-    "avgSessionDuration": 295,
-    "bounceRate": 0.3
+    "sessions": 33,
+    "users": 26,
+    "pageViews": 55,
+    "avgSessionDuration": 278,
+    "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 135,
-    "users": 93,
-    "pageViews": 342,
-    "avgSessionDuration": 908,
+    "sessions": 138,
+    "users": 96,
+    "pageViews": 346,
+    "avgSessionDuration": 890,
     "bounceRate": 0.3
   }
 }

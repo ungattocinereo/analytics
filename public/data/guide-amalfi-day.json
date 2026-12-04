@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-03T04:44:07.082Z",
+  "updatedAt": "2026-12-04T05:48:38.515Z",
   "trend": [
     {
       "dimensions": [
@@ -22,6 +22,16 @@
         "1",
         "7"
       ]
+    },
+    {
+      "dimensions": [
+        "20261203"
+      ],
+      "metrics": [
+        "1",
+        "0",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -30,8 +40,8 @@
         "/"
       ],
       "metrics": [
-        "9",
-        "4"
+        "10",
+        "5"
       ]
     },
     {
@@ -131,7 +141,7 @@
         "(direct)"
       ],
       "metrics": [
-        "5",
+        "6",
         "4"
       ]
     }
@@ -142,23 +152,23 @@
         "Italy"
       ],
       "metrics": [
-        "5",
+        "6",
         "4"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 5,
+    "sessions": 6,
     "users": 4,
-    "pageViews": 29,
-    "avgSessionDuration": 453,
-    "bounceRate": 0
+    "pageViews": 30,
+    "avgSessionDuration": 377,
+    "bounceRate": 0.2
   },
   "summary30d": {
-    "sessions": 5,
+    "sessions": 6,
     "users": 4,
-    "pageViews": 29,
-    "avgSessionDuration": 453,
-    "bounceRate": 0
+    "pageViews": 30,
+    "avgSessionDuration": 377,
+    "bounceRate": 0.2
   }
 }
