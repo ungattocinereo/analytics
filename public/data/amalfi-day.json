@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-04T05:48:38.098Z",
+  "updatedAt": "2026-12-05T14:06:18.518Z",
   "trend": [
     {
       "dimensions": [
@@ -31,6 +31,16 @@
         "8",
         "7",
         "18"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261204"
+      ],
+      "metrics": [
+        "8",
+        "4",
+        "56"
       ]
     },
     {
@@ -225,12 +235,12 @@
     },
     {
       "dimensions": [
-        "20261104"
+        "20261205"
       ],
       "metrics": [
+        "3",
         "2",
-        "2",
-        "3"
+        "14"
       ]
     },
     {
@@ -307,29 +317,38 @@
   "topPages": [
     {
       "dimensions": [
-        "/timetables/"
-      ],
-      "metrics": [
-        "18",
-        "14"
-      ]
-    },
-    {
-      "dimensions": [
         "/"
       ],
       "metrics": [
-        "6",
-        "5"
+        "28",
+        "10"
       ]
     },
     {
       "dimensions": [
-        "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
+        "/timetables/"
+      ],
+      "metrics": [
+        "21",
+        "16"
+      ]
+    },
+    {
+      "dimensions": [
+        "/apartments/"
+      ],
+      "metrics": [
+        "10",
+        "6"
+      ]
+    },
+    {
+      "dimensions": [
+        "/book/vintage/"
       ],
       "metrics": [
         "6",
-        "6"
+        "3"
       ]
     },
     {
@@ -343,6 +362,15 @@
     },
     {
       "dimensions": [
+        "/photoshootings/"
+      ],
+      "metrics": [
+        "5",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
         "/photoshootings/ravello-photographer/"
       ],
       "metrics": [
@@ -352,7 +380,61 @@
     },
     {
       "dimensions": [
-        "/apartments/"
+        "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
+      ],
+      "metrics": [
+        "4",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
+        "/contact/"
+      ],
+      "metrics": [
+        "4",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "/ferry-timetables/"
+      ],
+      "metrics": [
+        "4",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/couple-photoshoot/"
+      ],
+      "metrics": [
+        "4",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/book/orange/"
+      ],
+      "metrics": [
+        "3",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/family-photoshoot/"
+      ],
+      "metrics": [
+        "3",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/proposal-photographer/"
       ],
       "metrics": [
         "3",
@@ -364,100 +446,28 @@
         "/blog/"
       ],
       "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/easter-in-amalfi-2026-torchlit-processions-sacred-music-and-ancient-rituals/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/book/vintage/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/contact/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/ferry-timetables/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/couple-photoshoot/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/jassi-conca-proposal/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/proposal-photographer/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/regan-tay-ravello/"
-      ],
-      "metrics": [
-        "1",
-        "1"
+        "2",
+        "2"
       ]
     }
   ],
   "sources": [
     {
       "dimensions": [
-        "google"
+        "(direct)"
       ],
       "metrics": [
-        "16",
-        "14"
+        "17",
+        "7"
       ]
     },
     {
       "dimensions": [
-        "(direct)"
+        "google"
       ],
       "metrics": [
-        "10",
-        "6"
+        "16",
+        "13"
       ]
     },
     {
@@ -465,8 +475,8 @@
         "chatgpt.com"
       ],
       "metrics": [
-        "6",
-        "5"
+        "8",
+        "7"
       ]
     },
     {
@@ -485,8 +495,8 @@
         "Italy"
       ],
       "metrics": [
-        "12",
-        "8"
+        "16",
+        "6"
       ]
     },
     {
@@ -494,8 +504,17 @@
         "United States"
       ],
       "metrics": [
-        "7",
-        "6"
+        "9",
+        "8"
+      ]
+    },
+    {
+      "dimensions": [
+        "Spain"
+      ],
+      "metrics": [
+        "4",
+        "3"
       ]
     },
     {
@@ -509,7 +528,7 @@
     },
     {
       "dimensions": [
-        "Spain"
+        "Romania"
       ],
       "metrics": [
         "3",
@@ -551,29 +570,20 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "Romania"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "summary7d": {
-    "sessions": 33,
-    "users": 26,
-    "pageViews": 55,
-    "avgSessionDuration": 278,
+    "sessions": 42,
+    "users": 28,
+    "pageViews": 123,
+    "avgSessionDuration": 544,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 138,
-    "users": 96,
-    "pageViews": 346,
-    "avgSessionDuration": 890,
+    "sessions": 147,
+    "users": 98,
+    "pageViews": 413,
+    "avgSessionDuration": 928,
     "bounceRate": 0.3
   }
 }

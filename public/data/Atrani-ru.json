@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-04T05:48:37.096Z",
+  "updatedAt": "2026-12-05T14:06:16.983Z",
   "trend": [
     {
       "dimensions": [
@@ -145,16 +145,6 @@
     },
     {
       "dimensions": [
-        "20261104"
-      ],
-      "metrics": [
-        "11",
-        "11",
-        "11"
-      ]
-    },
-    {
-      "dimensions": [
         "20261107"
       ],
       "metrics": [
@@ -265,6 +255,16 @@
     },
     {
       "dimensions": [
+        "20261204"
+      ],
+      "metrics": [
+        "3",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
         "20261201"
       ],
       "metrics": [
@@ -292,6 +292,16 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261205"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -300,8 +310,8 @@
         "/"
       ],
       "metrics": [
-        "20",
-        "13"
+        "22",
+        "14"
       ]
     },
     {
@@ -316,6 +326,15 @@
     {
       "dimensions": [
         "/blog/atrani-samyi-siekrietnyi-ugholok-amalfitanskogho-pobieriezhia"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/kagharun-v-viertiepie-samaia-strannaia-rozhdiestvienskaia-traditsiia-iuzhnoi-italii"
       ],
       "metrics": [
         "2",
@@ -428,8 +447,17 @@
         "google"
       ],
       "metrics": [
-        "4",
-        "3"
+        "6",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
+        "yandex.ru"
+      ],
+      "metrics": [
+        "3",
+        "2"
       ]
     },
     {
@@ -449,27 +477,18 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "l.threads.com"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "yandex.ru"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "countries": [
+    {
+      "dimensions": [
+        "Russia"
+      ],
+      "metrics": [
+        "11",
+        "6"
+      ]
+    },
     {
       "dimensions": [
         "Italy"
@@ -481,25 +500,16 @@
     },
     {
       "dimensions": [
-        "Russia"
+        "Estonia"
       ],
       "metrics": [
-        "9",
-        "5"
-      ]
-    },
-    {
-      "dimensions": [
-        "New Zealand"
-      ],
-      "metrics": [
-        "1",
+        "2",
         "1"
       ]
     },
     {
       "dimensions": [
-        "Portugal"
+        "New Zealand"
       ],
       "metrics": [
         "1",
@@ -517,17 +527,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 21,
-    "users": 10,
-    "pageViews": 37,
+    "sessions": 24,
+    "users": 11,
+    "pageViews": 41,
     "avgSessionDuration": 174,
-    "bounceRate": 0.7
+    "bounceRate": 0.6
   },
   "summary30d": {
-    "sessions": 332,
-    "users": 274,
-    "pageViews": 708,
-    "avgSessionDuration": 208,
+    "sessions": 325,
+    "users": 265,
+    "pageViews": 702,
+    "avgSessionDuration": 214,
     "bounceRate": 0.7
   }
 }
