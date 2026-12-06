@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-05T14:06:16.983Z",
+  "updatedAt": "2026-12-06T14:16:14.375Z",
   "trend": [
     {
       "dimensions": [
@@ -205,16 +205,6 @@
     },
     {
       "dimensions": [
-        "20261105"
-      ],
-      "metrics": [
-        "6",
-        "6",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
         "20261106"
       ],
       "metrics": [
@@ -241,6 +231,16 @@
         "5",
         "3",
         "12"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261205"
+      ],
+      "metrics": [
+        "4",
+        "2",
+        "7"
       ]
     },
     {
@@ -292,16 +292,6 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "20261205"
-      ],
-      "metrics": [
-        "1",
-        "1",
-        "1"
-      ]
     }
   ],
   "topPages": [
@@ -310,8 +300,8 @@
         "/"
       ],
       "metrics": [
-        "22",
-        "14"
+        "23",
+        "15"
       ]
     },
     {
@@ -319,8 +309,8 @@
         "/apartments"
       ],
       "metrics": [
-        "3",
-        "3"
+        "5",
+        "4"
       ]
     },
     {
@@ -379,25 +369,16 @@
     },
     {
       "dimensions": [
-        "/blog/colatura-di-alici-di-cetara"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "/blog/winter-amalfi-coast"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/book/vintage-room"
       ],
       "metrics": [
         "1",
@@ -438,7 +419,7 @@
         "(direct)"
       ],
       "metrics": [
-        "13",
+        "14",
         "3"
       ]
     },
@@ -447,8 +428,8 @@
         "google"
       ],
       "metrics": [
-        "6",
-        "4"
+        "5",
+        "3"
       ]
     },
     {
@@ -482,20 +463,20 @@
   "countries": [
     {
       "dimensions": [
-        "Russia"
+        "Italy"
       ],
       "metrics": [
-        "11",
-        "6"
+        "10",
+        "2"
       ]
     },
     {
       "dimensions": [
-        "Italy"
+        "Russia"
       ],
       "metrics": [
-        "9",
-        "2"
+        "10",
+        "5"
       ]
     },
     {
@@ -528,16 +509,16 @@
   ],
   "summary7d": {
     "sessions": 24,
-    "users": 11,
-    "pageViews": 41,
-    "avgSessionDuration": 174,
-    "bounceRate": 0.6
+    "users": 10,
+    "pageViews": 43,
+    "avgSessionDuration": 162,
+    "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 325,
-    "users": 265,
-    "pageViews": 702,
-    "avgSessionDuration": 214,
+    "sessions": 322,
+    "users": 259,
+    "pageViews": 701,
+    "avgSessionDuration": 218,
     "bounceRate": 0.7
   }
 }

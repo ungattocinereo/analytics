@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-05T14:06:18.518Z",
+  "updatedAt": "2026-12-06T14:16:15.617Z",
   "trend": [
     {
       "dimensions": [
@@ -61,6 +61,16 @@
         "7",
         "6",
         "7"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261205"
+      ],
+      "metrics": [
+        "7",
+        "6",
+        "21"
       ]
     },
     {
@@ -235,22 +245,12 @@
     },
     {
       "dimensions": [
-        "20261205"
+        "20261206"
       ],
       "metrics": [
         "3",
-        "2",
-        "14"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261105"
-      ],
-      "metrics": [
-        "2",
-        "2",
-        "5"
+        "3",
+        "3"
       ]
     },
     {
@@ -320,8 +320,8 @@
         "/"
       ],
       "metrics": [
-        "28",
-        "10"
+        "27",
+        "9"
       ]
     },
     {
@@ -329,8 +329,17 @@
         "/timetables/"
       ],
       "metrics": [
-        "21",
-        "16"
+        "23",
+        "18"
+      ]
+    },
+    {
+      "dimensions": [
+        "/ferry-timetables/"
+      ],
+      "metrics": [
+        "9",
+        "5"
       ]
     },
     {
@@ -338,17 +347,8 @@
         "/apartments/"
       ],
       "metrics": [
-        "10",
-        "6"
-      ]
-    },
-    {
-      "dimensions": [
-        "/book/vintage/"
-      ],
-      "metrics": [
-        "6",
-        "3"
+        "8",
+        "5"
       ]
     },
     {
@@ -357,6 +357,15 @@
       ],
       "metrics": [
         "6",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/book/vintage/"
+      ],
+      "metrics": [
+        "5",
         "2"
       ]
     },
@@ -371,15 +380,6 @@
     },
     {
       "dimensions": [
-        "/photoshootings/ravello-photographer/"
-      ],
-      "metrics": [
-        "5",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
       ],
       "metrics": [
@@ -390,15 +390,6 @@
     {
       "dimensions": [
         "/contact/"
-      ],
-      "metrics": [
-        "4",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "/ferry-timetables/"
       ],
       "metrics": [
         "4",
@@ -434,40 +425,49 @@
     },
     {
       "dimensions": [
-        "/photoshootings/proposal-photographer/"
-      ],
-      "metrics": [
-        "3",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "/blog/"
       ],
       "metrics": [
         "2",
         "2"
       ]
+    },
+    {
+      "dimensions": [
+        "/book/awesome/"
+      ],
+      "metrics": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/proposal-photographer/"
+      ],
+      "metrics": [
+        "2",
+        "1"
+      ]
     }
   ],
   "sources": [
     {
       "dimensions": [
-        "(direct)"
+        "google"
       ],
       "metrics": [
         "17",
-        "7"
+        "13"
       ]
     },
     {
       "dimensions": [
-        "google"
+        "(direct)"
       ],
       "metrics": [
         "16",
-        "13"
+        "7"
       ]
     },
     {
@@ -476,12 +476,21 @@
       ],
       "metrics": [
         "8",
-        "7"
+        "8"
       ]
     },
     {
       "dimensions": [
         "m.facebook.com"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "bing"
       ],
       "metrics": [
         "1",
@@ -495,7 +504,7 @@
         "Italy"
       ],
       "metrics": [
-        "16",
+        "15",
         "6"
       ]
     },
@@ -504,17 +513,8 @@
         "United States"
       ],
       "metrics": [
-        "9",
-        "8"
-      ]
-    },
-    {
-      "dimensions": [
-        "Spain"
-      ],
-      "metrics": [
-        "4",
-        "3"
+        "13",
+        "12"
       ]
     },
     {
@@ -555,11 +555,29 @@
     },
     {
       "dimensions": [
+        "Spain"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "United Kingdom"
       ],
       "metrics": [
         "2",
         "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Czechia"
+      ],
+      "metrics": [
+        "1",
+        "1"
       ]
     },
     {
@@ -573,17 +591,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 42,
-    "users": 28,
-    "pageViews": 123,
-    "avgSessionDuration": 544,
+    "sessions": 44,
+    "users": 31,
+    "pageViews": 119,
+    "avgSessionDuration": 441,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 147,
-    "users": 98,
-    "pageViews": 413,
-    "avgSessionDuration": 928,
+    "sessions": 152,
+    "users": 102,
+    "pageViews": 418,
+    "avgSessionDuration": 897,
     "bounceRate": 0.3
   }
 }
