@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-06T14:16:14.375Z",
+  "updatedAt": "2026-12-07T16:46:01.519Z",
   "trend": [
     {
       "dimensions": [
@@ -205,12 +205,12 @@
     },
     {
       "dimensions": [
-        "20261106"
+        "20261206"
       ],
       "metrics": [
-        "6",
-        "6",
-        "7"
+        "7",
+        "4",
+        "9"
       ]
     },
     {
@@ -275,6 +275,16 @@
     },
     {
       "dimensions": [
+        "20261207"
+      ],
+      "metrics": [
+        "2",
+        "2",
+        "6"
+      ]
+    },
+    {
+      "dimensions": [
         "20261127"
       ],
       "metrics": [
@@ -300,8 +310,8 @@
         "/"
       ],
       "metrics": [
-        "23",
-        "15"
+        "14",
+        "12"
       ]
     },
     {
@@ -309,17 +319,8 @@
         "/apartments"
       ],
       "metrics": [
-        "5",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/atrani-samyi-siekrietnyi-ugholok-amalfitanskogho-pobieriezhia"
-      ],
-      "metrics": [
-        "2",
-        "2"
+        "14",
+        "9"
       ]
     },
     {
@@ -360,7 +361,7 @@
     },
     {
       "dimensions": [
-        "/blog/biesplatnyie-muziei-dlia-zhienshchin-8-marta-spisok-v-nieapolie-i-kampanii"
+        "/blog/winter-amalfi-coast"
       ],
       "metrics": [
         "1",
@@ -369,11 +370,20 @@
     },
     {
       "dimensions": [
-        "/blog/winter-amalfi-coast"
+        "/book/central-room"
       ],
       "metrics": [
         "1",
         "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/book/orange-room"
+      ],
+      "metrics": [
+        "1",
+        "2"
       ]
     },
     {
@@ -396,15 +406,6 @@
     },
     {
       "dimensions": [
-        "/orel-i-reshka-amalfi"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "/tours-moto"
       ],
       "metrics": [
@@ -419,8 +420,17 @@
         "(direct)"
       ],
       "metrics": [
-        "14",
-        "3"
+        "13",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
+        "l.instagram.com"
+      ],
+      "metrics": [
+        "4",
+        "2"
       ]
     },
     {
@@ -428,8 +438,8 @@
         "google"
       ],
       "metrics": [
-        "5",
-        "3"
+        "3",
+        "2"
       ]
     },
     {
@@ -449,15 +459,6 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "chatgpt.com"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "countries": [
@@ -467,7 +468,7 @@
       ],
       "metrics": [
         "10",
-        "2"
+        "3"
       ]
     },
     {
@@ -475,8 +476,8 @@
         "Russia"
       ],
       "metrics": [
-        "10",
-        "5"
+        "8",
+        "4"
       ]
     },
     {
@@ -490,7 +491,16 @@
     },
     {
       "dimensions": [
-        "New Zealand"
+        "Sweden"
+      ],
+      "metrics": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "Ukraine"
       ],
       "metrics": [
         "1",
@@ -509,15 +519,15 @@
   ],
   "summary7d": {
     "sessions": 24,
-    "users": 10,
-    "pageViews": 43,
-    "avgSessionDuration": 162,
+    "users": 11,
+    "pageViews": 41,
+    "avgSessionDuration": 102,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 322,
-    "users": 259,
-    "pageViews": 701,
+    "sessions": 325,
+    "users": 256,
+    "pageViews": 709,
     "avgSessionDuration": 218,
     "bounceRate": 0.7
   }

@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-06T14:16:16.053Z",
+  "updatedAt": "2026-12-07T16:46:04.153Z",
   "trend": [
     {
       "dimensions": [
@@ -37,42 +37,6 @@
   "topPages": [
     {
       "dimensions": [
-        "/"
-      ],
-      "metrics": [
-        "10",
-        "5"
-      ]
-    },
-    {
-      "dimensions": [
-        "/days"
-      ],
-      "metrics": [
-        "5",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "/places"
-      ],
-      "metrics": [
-        "4",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/list"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "/ru"
       ],
       "metrics": [
@@ -91,16 +55,7 @@
     },
     {
       "dimensions": [
-        "/info"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/place/waterfall-of-atrani"
+        "/"
       ],
       "metrics": [
         "1",
@@ -141,8 +96,8 @@
         "(direct)"
       ],
       "metrics": [
-        "6",
-        "4"
+        "2",
+        "1"
       ]
     }
   ],
@@ -152,17 +107,17 @@
         "Italy"
       ],
       "metrics": [
-        "6",
-        "4"
+        "2",
+        "1"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 6,
-    "users": 4,
-    "pageViews": 30,
-    "avgSessionDuration": 377,
-    "bounceRate": 0.2
+    "sessions": 2,
+    "users": 1,
+    "pageViews": 8,
+    "avgSessionDuration": 14,
+    "bounceRate": 0.5
   },
   "summary30d": {
     "sessions": 6,

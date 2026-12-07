@@ -1,7 +1,7 @@
 {
   "name": "find.amalfi.day",
   "propertyId": "properties/531159837",
-  "updatedAt": "2026-12-06T14:16:16.918Z",
+  "updatedAt": "2026-12-07T16:46:04.762Z",
   "trend": [
     {
       "dimensions": [
@@ -41,6 +41,16 @@
         "2",
         "1",
         "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261207"
+      ],
+      "metrics": [
+        "2",
+        "2",
+        "2"
       ]
     },
     {
@@ -132,6 +142,16 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261206"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -149,7 +169,16 @@
         "/"
       ],
       "metrics": [
-        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "/route/amalfi-house.html"
+      ],
+      "metrics": [
+        "2",
         "2"
       ]
     },
@@ -169,8 +198,8 @@
         "(direct)"
       ],
       "metrics": [
-        "4",
-        "3"
+        "7",
+        "6"
       ]
     },
     {
@@ -184,6 +213,24 @@
     }
   ],
   "countries": [
+    {
+      "dimensions": [
+        "Argentina"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Germany"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
     {
       "dimensions": [
         "United States"
@@ -204,15 +251,6 @@
     },
     {
       "dimensions": [
-        "Germany"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "Italy"
       ],
       "metrics": [
@@ -222,17 +260,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 5,
-    "users": 4,
-    "pageViews": 5,
-    "avgSessionDuration": 0,
-    "bounceRate": 0.8
-  },
-  "summary30d": {
-    "sessions": 17,
-    "users": 12,
-    "pageViews": 14,
+    "sessions": 8,
+    "users": 7,
+    "pageViews": 8,
     "avgSessionDuration": 0,
     "bounceRate": 0.9
+  },
+  "summary30d": {
+    "sessions": 20,
+    "users": 15,
+    "pageViews": 17,
+    "avgSessionDuration": 0,
+    "bounceRate": 1
   }
 }
