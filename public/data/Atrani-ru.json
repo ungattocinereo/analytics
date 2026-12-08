@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-07T16:46:01.519Z",
+  "updatedAt": "2026-12-08T16:26:08.711Z",
   "trend": [
     {
       "dimensions": [
@@ -145,16 +145,6 @@
     },
     {
       "dimensions": [
-        "20261107"
-      ],
-      "metrics": [
-        "10",
-        "10",
-        "12"
-      ]
-    },
-    {
-      "dimensions": [
         "20261109"
       ],
       "metrics": [
@@ -211,6 +201,16 @@
         "7",
         "4",
         "9"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261207"
+      ],
+      "metrics": [
+        "7",
+        "4",
+        "16"
       ]
     },
     {
@@ -275,16 +275,6 @@
     },
     {
       "dimensions": [
-        "20261207"
-      ],
-      "metrics": [
-        "2",
-        "2",
-        "6"
-      ]
-    },
-    {
-      "dimensions": [
         "20261127"
       ],
       "metrics": [
@@ -307,20 +297,20 @@
   "topPages": [
     {
       "dimensions": [
-        "/"
+        "/apartments"
       ],
       "metrics": [
-        "14",
-        "12"
+        "16",
+        "10"
       ]
     },
     {
       "dimensions": [
-        "/apartments"
+        "/"
       ],
       "metrics": [
         "14",
-        "9"
+        "13"
       ]
     },
     {
@@ -334,34 +324,16 @@
     },
     {
       "dimensions": [
-        "/blog/new-year-2020"
+        "/experience"
       ],
       "metrics": [
         "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/travermar-timetables-winter-2020"
-      ],
-      "metrics": [
-        "2",
-        "1"
+        "2"
       ]
     },
     {
       "dimensions": [
         "/blog"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/winter-amalfi-coast"
       ],
       "metrics": [
         "1",
@@ -397,16 +369,7 @@
     },
     {
       "dimensions": [
-        "/experience"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/tours-moto"
+        "/transport"
       ],
       "metrics": [
         "1",
@@ -420,8 +383,8 @@
         "(direct)"
       ],
       "metrics": [
-        "13",
-        "4"
+        "14",
+        "5"
       ]
     },
     {
@@ -429,7 +392,7 @@
         "l.instagram.com"
       ],
       "metrics": [
-        "4",
+        "5",
         "2"
       ]
     },
@@ -438,8 +401,8 @@
         "google"
       ],
       "metrics": [
-        "3",
-        "2"
+        "2",
+        "1"
       ]
     },
     {
@@ -447,8 +410,8 @@
         "yandex.ru"
       ],
       "metrics": [
-        "3",
-        "2"
+        "2",
+        "1"
       ]
     },
     {
@@ -467,7 +430,7 @@
         "Italy"
       ],
       "metrics": [
-        "10",
+        "11",
         "3"
       ]
     },
@@ -476,8 +439,17 @@
         "Russia"
       ],
       "metrics": [
-        "8",
-        "4"
+        "5",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Sweden"
+      ],
+      "metrics": [
+        "3",
+        "1"
       ]
     },
     {
@@ -491,10 +463,10 @@
     },
     {
       "dimensions": [
-        "Sweden"
+        "Netherlands"
       ],
       "metrics": [
-        "2",
+        "1",
         "1"
       ]
     },
@@ -519,16 +491,16 @@
   ],
   "summary7d": {
     "sessions": 24,
-    "users": 11,
-    "pageViews": 41,
-    "avgSessionDuration": 102,
+    "users": 10,
+    "pageViews": 39,
+    "avgSessionDuration": 162,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 325,
-    "users": 256,
-    "pageViews": 709,
-    "avgSessionDuration": 218,
+    "sessions": 320,
+    "users": 248,
+    "pageViews": 707,
+    "avgSessionDuration": 226,
     "bounceRate": 0.7
   }
 }

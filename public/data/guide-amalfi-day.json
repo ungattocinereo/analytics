@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-07T16:46:04.153Z",
+  "updatedAt": "2026-12-08T16:26:11.560Z",
   "trend": [
     {
       "dimensions": [
@@ -37,52 +37,7 @@
   "topPages": [
     {
       "dimensions": [
-        "/ru"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/ru/places"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/ru/days"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/ru/list"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/ru/place/church-of-saint-mary-magdalene"
       ],
       "metrics": [
         "1",
@@ -96,8 +51,8 @@
         "(direct)"
       ],
       "metrics": [
-        "2",
-        "1"
+        "1",
+        "0"
       ]
     }
   ],
@@ -107,17 +62,17 @@
         "Italy"
       ],
       "metrics": [
-        "2",
-        "1"
+        "1",
+        "0"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 2,
-    "users": 1,
-    "pageViews": 8,
-    "avgSessionDuration": 14,
-    "bounceRate": 0.5
+    "sessions": 1,
+    "users": 0,
+    "pageViews": 1,
+    "avgSessionDuration": 0,
+    "bounceRate": 1
   },
   "summary30d": {
     "sessions": 6,

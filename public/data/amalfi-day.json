@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-07T16:46:03.636Z",
+  "updatedAt": "2026-12-08T16:26:09.892Z",
   "trend": [
     {
       "dimensions": [
@@ -136,6 +136,16 @@
     {
       "dimensions": [
         "20261203"
+      ],
+      "metrics": [
+        "5",
+        "4",
+        "6"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261207"
       ],
       "metrics": [
         "5",
@@ -285,12 +295,12 @@
     },
     {
       "dimensions": [
-        "20261107"
+        "20261208"
       ],
       "metrics": [
-        "1",
-        "1",
-        "2"
+        "2",
+        "2",
+        "4"
       ]
     },
     {
@@ -310,8 +320,8 @@
         "/"
       ],
       "metrics": [
-        "24",
-        "7"
+        "23",
+        "6"
       ]
     },
     {
@@ -319,8 +329,8 @@
         "/timetables/"
       ],
       "metrics": [
-        "18",
-        "15"
+        "15",
+        "13"
       ]
     },
     {
@@ -328,8 +338,8 @@
         "/ferry-timetables/"
       ],
       "metrics": [
-        "8",
-        "4"
+        "13",
+        "7"
       ]
     },
     {
@@ -346,8 +356,8 @@
         "/parking/"
       ],
       "metrics": [
-        "6",
-        "2"
+        "7",
+        "3"
       ]
     },
     {
@@ -388,16 +398,16 @@
     },
     {
       "dimensions": [
-        "/photoshootings/couple-photoshoot/"
+        "/book/orange/"
       ],
       "metrics": [
-        "4",
-        "2"
+        "3",
+        "1"
       ]
     },
     {
       "dimensions": [
-        "/book/orange/"
+        "/photoshootings/couple-photoshoot/"
       ],
       "metrics": [
         "3",
@@ -447,8 +457,8 @@
         "google"
       ],
       "metrics": [
-        "17",
-        "13"
+        "14",
+        "11"
       ]
     },
     {
@@ -456,7 +466,7 @@
         "(direct)"
       ],
       "metrics": [
-        "11",
+        "10",
         "5"
       ]
     },
@@ -465,22 +475,22 @@
         "chatgpt.com"
       ],
       "metrics": [
-        "7",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
-        "m.facebook.com"
-      ],
-      "metrics": [
-        "2",
-        "2"
+        "8",
+        "8"
       ]
     },
     {
       "dimensions": [
         "bing"
+      ],
+      "metrics": [
+        "5",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "m.facebook.com"
       ],
       "metrics": [
         "1",
@@ -494,8 +504,8 @@
         "United States"
       ],
       "metrics": [
-        "13",
-        "12"
+        "14",
+        "11"
       ]
     },
     {
@@ -503,17 +513,8 @@
         "Italy"
       ],
       "metrics": [
-        "10",
+        "9",
         "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "Netherlands"
-      ],
-      "metrics": [
-        "4",
-        "3"
       ]
     },
     {
@@ -528,6 +529,15 @@
     {
       "dimensions": [
         "Greece"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Netherlands"
       ],
       "metrics": [
         "2",
@@ -554,6 +564,15 @@
     },
     {
       "dimensions": [
+        "Argentina"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "Czechia"
       ],
       "metrics": [
@@ -574,15 +593,15 @@
   "summary7d": {
     "sessions": 38,
     "users": 28,
-    "pageViews": 106,
-    "avgSessionDuration": 430,
-    "bounceRate": 0.4
+    "pageViews": 109,
+    "avgSessionDuration": 436,
+    "bounceRate": 0.3
   },
   "summary30d": {
-    "sessions": 150,
-    "users": 100,
-    "pageViews": 416,
-    "avgSessionDuration": 907,
+    "sessions": 156,
+    "users": 102,
+    "pageViews": 424,
+    "avgSessionDuration": 878,
     "bounceRate": 0.3
   }
 }
