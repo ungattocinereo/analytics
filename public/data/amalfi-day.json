@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-08T16:26:09.892Z",
+  "updatedAt": "2026-12-09T18:45:38.793Z",
   "trend": [
     {
       "dimensions": [
@@ -155,16 +155,6 @@
     },
     {
       "dimensions": [
-        "20261108"
-      ],
-      "metrics": [
-        "4",
-        "4",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
         "20261110"
       ],
       "metrics": [
@@ -255,6 +245,16 @@
     },
     {
       "dimensions": [
+        "20261208"
+      ],
+      "metrics": [
+        "3",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "dimensions": [
         "20261111"
       ],
       "metrics": [
@@ -295,22 +295,22 @@
     },
     {
       "dimensions": [
-        "20261208"
-      ],
-      "metrics": [
-        "2",
-        "2",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
         "20261121"
       ],
       "metrics": [
         "1",
         "1",
         "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261209"
+      ],
+      "metrics": [
+        "1",
+        "0",
+        "1"
       ]
     }
   ],
@@ -329,8 +329,8 @@
         "/timetables/"
       ],
       "metrics": [
-        "15",
-        "13"
+        "14",
+        "12"
       ]
     },
     {
@@ -344,20 +344,20 @@
     },
     {
       "dimensions": [
+        "/parking/"
+      ],
+      "metrics": [
+        "9",
+        "5"
+      ]
+    },
+    {
+      "dimensions": [
         "/apartments/"
       ],
       "metrics": [
         "7",
         "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "/parking/"
-      ],
-      "metrics": [
-        "7",
-        "3"
       ]
     },
     {
@@ -376,15 +376,6 @@
       "metrics": [
         "5",
         "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
-      ],
-      "metrics": [
-        "4",
-        "4"
       ]
     },
     {
@@ -425,6 +416,15 @@
     },
     {
       "dimensions": [
+        "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "/book/awesome/"
       ],
       "metrics": [
@@ -457,8 +457,8 @@
         "google"
       ],
       "metrics": [
-        "14",
-        "11"
+        "13",
+        "10"
       ]
     },
     {
@@ -504,8 +504,8 @@
         "United States"
       ],
       "metrics": [
-        "14",
-        "11"
+        "13",
+        "10"
       ]
     },
     {
@@ -528,6 +528,15 @@
     },
     {
       "dimensions": [
+        "United Kingdom"
+      ],
+      "metrics": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "Greece"
       ],
       "metrics": [
@@ -537,25 +546,7 @@
     },
     {
       "dimensions": [
-        "Netherlands"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "Spain"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "United Kingdom"
       ],
       "metrics": [
         "2",
@@ -582,6 +573,15 @@
     },
     {
       "dimensions": [
+        "Netherlands"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "Poland"
       ],
       "metrics": [
@@ -591,17 +591,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 38,
-    "users": 28,
-    "pageViews": 109,
-    "avgSessionDuration": 436,
-    "bounceRate": 0.3
+    "sessions": 37,
+    "users": 27,
+    "pageViews": 108,
+    "avgSessionDuration": 418,
+    "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 156,
-    "users": 102,
-    "pageViews": 424,
-    "avgSessionDuration": 878,
+    "sessions": 154,
+    "users": 99,
+    "pageViews": 419,
+    "avgSessionDuration": 885,
     "bounceRate": 0.3
   }
 }
