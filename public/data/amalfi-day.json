@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-09T18:45:38.793Z",
+  "updatedAt": "2026-12-10T20:41:06.828Z",
   "trend": [
     {
       "dimensions": [
@@ -91,6 +91,16 @@
         "6",
         "4",
         "7"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261209"
+      ],
+      "metrics": [
+        "6",
+        "5",
+        "12"
       ]
     },
     {
@@ -195,16 +205,6 @@
     },
     {
       "dimensions": [
-        "20261109"
-      ],
-      "metrics": [
-        "3",
-        "3",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
         "20261114"
       ],
       "metrics": [
@@ -250,6 +250,16 @@
       "metrics": [
         "3",
         "3",
+        "5"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261210"
+      ],
+      "metrics": [
+        "3",
+        "2",
         "5"
       ]
     },
@@ -302,16 +312,6 @@
         "1",
         "2"
       ]
-    },
-    {
-      "dimensions": [
-        "20261209"
-      ],
-      "metrics": [
-        "1",
-        "0",
-        "1"
-      ]
     }
   ],
   "topPages": [
@@ -320,17 +320,8 @@
         "/"
       ],
       "metrics": [
-        "23",
-        "6"
-      ]
-    },
-    {
-      "dimensions": [
-        "/timetables/"
-      ],
-      "metrics": [
-        "14",
-        "12"
+        "25",
+        "8"
       ]
     },
     {
@@ -338,17 +329,17 @@
         "/ferry-timetables/"
       ],
       "metrics": [
-        "13",
-        "7"
+        "16",
+        "8"
       ]
     },
     {
       "dimensions": [
-        "/parking/"
+        "/timetables/"
       ],
       "metrics": [
-        "9",
-        "5"
+        "13",
+        "12"
       ]
     },
     {
@@ -356,7 +347,16 @@
         "/apartments/"
       ],
       "metrics": [
-        "7",
+        "10",
+        "5"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/"
+      ],
+      "metrics": [
+        "6",
         "4"
       ]
     },
@@ -371,11 +371,11 @@
     },
     {
       "dimensions": [
-        "/photoshootings/"
+        "/book/awesome/"
       ],
       "metrics": [
-        "5",
-        "3"
+        "4",
+        "2"
       ]
     },
     {
@@ -394,6 +394,15 @@
       "metrics": [
         "3",
         "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/parking/"
+      ],
+      "metrics": [
+        "3",
+        "3"
       ]
     },
     {
@@ -425,25 +434,16 @@
     },
     {
       "dimensions": [
-        "/book/awesome/"
+        "/directions/"
       ],
       "metrics": [
         "2",
-        "1"
+        "2"
       ]
     },
     {
       "dimensions": [
         "/photoshootings/proposal-photographer/"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/shifa/"
       ],
       "metrics": [
         "2",
@@ -457,8 +457,8 @@
         "google"
       ],
       "metrics": [
-        "13",
-        "10"
+        "14",
+        "11"
       ]
     },
     {
@@ -466,7 +466,7 @@
         "(direct)"
       ],
       "metrics": [
-        "10",
+        "11",
         "5"
       ]
     },
@@ -490,6 +490,15 @@
     },
     {
       "dimensions": [
+        "yahoo"
+      ],
+      "metrics": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "m.facebook.com"
       ],
       "metrics": [
@@ -504,8 +513,8 @@
         "United States"
       ],
       "metrics": [
-        "13",
-        "10"
+        "15",
+        "12"
       ]
     },
     {
@@ -513,17 +522,8 @@
         "Italy"
       ],
       "metrics": [
-        "9",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "Romania"
-      ],
-      "metrics": [
-        "3",
-        "2"
+        "13",
+        "6"
       ]
     },
     {
@@ -537,11 +537,11 @@
     },
     {
       "dimensions": [
-        "Greece"
+        "Romania"
       ],
       "metrics": [
         "2",
-        "2"
+        "1"
       ]
     },
     {
@@ -564,7 +564,25 @@
     },
     {
       "dimensions": [
+        "Australia"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "Czechia"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "Israel"
       ],
       "metrics": [
         "1",
@@ -579,29 +597,20 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "Poland"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "summary7d": {
-    "sessions": 37,
-    "users": 27,
-    "pageViews": 108,
-    "avgSessionDuration": 418,
+    "sessions": 41,
+    "users": 29,
+    "pageViews": 115,
+    "avgSessionDuration": 439,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 154,
-    "users": 99,
-    "pageViews": 419,
-    "avgSessionDuration": 885,
+    "sessions": 159,
+    "users": 102,
+    "pageViews": 431,
+    "avgSessionDuration": 874,
     "bounceRate": 0.3
   }
 }

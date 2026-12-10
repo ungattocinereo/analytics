@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-09T18:45:37.032Z",
+  "updatedAt": "2026-12-10T20:41:05.243Z",
   "trend": [
     {
       "dimensions": [
@@ -131,16 +131,6 @@
         "12",
         "10",
         "17"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261109"
-      ],
-      "metrics": [
-        "9",
-        "9",
-        "9"
       ]
     },
     {
@@ -342,15 +332,6 @@
     },
     {
       "dimensions": [
-        "/blog"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "/book/central-room"
       ],
       "metrics": [
@@ -422,15 +403,6 @@
         "2",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "(not set)"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "countries": [
@@ -487,29 +459,20 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "United States"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "summary7d": {
-    "sessions": 23,
-    "users": 11,
-    "pageViews": 39,
-    "avgSessionDuration": 173,
+    "sessions": 22,
+    "users": 10,
+    "pageViews": 38,
+    "avgSessionDuration": 181,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 307,
-    "users": 235,
-    "pageViews": 694,
-    "avgSessionDuration": 232,
+    "sessions": 298,
+    "users": 226,
+    "pageViews": 685,
+    "avgSessionDuration": 239,
     "bounceRate": 0.7
   }
 }
