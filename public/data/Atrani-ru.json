@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-10T20:41:05.243Z",
+  "updatedAt": "2026-12-11T21:49:06.387Z",
   "trend": [
     {
       "dimensions": [
@@ -111,16 +111,6 @@
         "13",
         "13",
         "14"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261110"
-      ],
-      "metrics": [
-        "12",
-        "12",
-        "12"
       ]
     },
     {
@@ -255,6 +245,16 @@
     },
     {
       "dimensions": [
+        "20261211"
+      ],
+      "metrics": [
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "20261127"
       ],
       "metrics": [
@@ -281,6 +281,16 @@
         "1",
         "1",
         "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261210"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
       ]
     }
   ],
@@ -332,6 +342,24 @@
     },
     {
       "dimensions": [
+        "/blog/10-faktov-o-kampanii-ot-samogho-malienkogho-ghorodka-italii-do-posliedniegho-izvierzhieniia-viezuviia"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/ti-voglio-bene-kak-na-iughie-italii-ghovoriat-o-liubvi-biez-pafosa"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "/book/central-room"
       ],
       "metrics": [
@@ -359,6 +387,15 @@
     },
     {
       "dimensions": [
+        "/contacts"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "/transport"
       ],
       "metrics": [
@@ -373,8 +410,8 @@
         "(direct)"
       ],
       "metrics": [
-        "12",
-        "5"
+        "13",
+        "6"
       ]
     },
     {
@@ -391,8 +428,8 @@
         "yandex.ru"
       ],
       "metrics": [
-        "3",
-        "2"
+        "4",
+        "3"
       ]
     },
     {
@@ -400,8 +437,8 @@
         "google"
       ],
       "metrics": [
-        "2",
-        "1"
+        "3",
+        "2"
       ]
     }
   ],
@@ -420,8 +457,8 @@
         "Russia"
       ],
       "metrics": [
-        "4",
-        "3"
+        "7",
+        "6"
       ]
     },
     {
@@ -462,17 +499,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 22,
-    "users": 10,
-    "pageViews": 38,
-    "avgSessionDuration": 181,
+    "sessions": 25,
+    "users": 13,
+    "pageViews": 41,
+    "avgSessionDuration": 169,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 298,
-    "users": 226,
-    "pageViews": 685,
-    "avgSessionDuration": 239,
+    "sessions": 289,
+    "users": 217,
+    "pageViews": 676,
+    "avgSessionDuration": 245,
     "bounceRate": 0.7
   }
 }

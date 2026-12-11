@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-10T20:41:06.828Z",
+  "updatedAt": "2026-12-11T21:49:07.558Z",
   "trend": [
     {
       "dimensions": [
@@ -21,6 +21,16 @@
         "15",
         "9",
         "152"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261211"
+      ],
+      "metrics": [
+        "14",
+        "7",
+        "44"
       ]
     },
     {
@@ -105,6 +115,16 @@
     },
     {
       "dimensions": [
+        "20261210"
+      ],
+      "metrics": [
+        "6",
+        "5",
+        "9"
+      ]
+    },
+    {
+      "dimensions": [
         "20261113"
       ],
       "metrics": [
@@ -161,16 +181,6 @@
         "5",
         "4",
         "6"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261110"
-      ],
-      "metrics": [
-        "4",
-        "2",
-        "4"
       ]
     },
     {
@@ -255,16 +265,6 @@
     },
     {
       "dimensions": [
-        "20261210"
-      ],
-      "metrics": [
-        "3",
-        "2",
-        "5"
-      ]
-    },
-    {
-      "dimensions": [
         "20261111"
       ],
       "metrics": [
@@ -320,8 +320,8 @@
         "/"
       ],
       "metrics": [
-        "25",
-        "8"
+        "36",
+        "17"
       ]
     },
     {
@@ -329,8 +329,8 @@
         "/ferry-timetables/"
       ],
       "metrics": [
-        "16",
-        "8"
+        "24",
+        "15"
       ]
     },
     {
@@ -338,8 +338,8 @@
         "/timetables/"
       ],
       "metrics": [
-        "13",
-        "12"
+        "14",
+        "13"
       ]
     },
     {
@@ -347,8 +347,8 @@
         "/apartments/"
       ],
       "metrics": [
-        "10",
-        "5"
+        "12",
+        "7"
       ]
     },
     {
@@ -356,7 +356,16 @@
         "/photoshootings/"
       ],
       "metrics": [
-        "6",
+        "8",
+        "5"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/proposal-photographer/"
+      ],
+      "metrics": [
+        "7",
         "4"
       ]
     },
@@ -380,20 +389,20 @@
     },
     {
       "dimensions": [
-        "/contact/"
-      ],
-      "metrics": [
-        "4",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
         "/book/orange/"
       ],
       "metrics": [
         "3",
         "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/contact/"
+      ],
+      "metrics": [
+        "3",
+        "2"
       ]
     },
     {
@@ -425,49 +434,40 @@
     },
     {
       "dimensions": [
-        "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
+        "/photoshootings/solo-photoshoot/"
       ],
       "metrics": [
-        "2",
-        "2"
+        "3",
+        "3"
       ]
     },
     {
       "dimensions": [
-        "/directions/"
+        "/blog/"
       ],
       "metrics": [
         "2",
         "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/proposal-photographer/"
-      ],
-      "metrics": [
-        "2",
-        "1"
       ]
     }
   ],
   "sources": [
     {
       "dimensions": [
-        "google"
+        "(direct)"
       ],
       "metrics": [
-        "14",
-        "11"
+        "19",
+        "7"
       ]
     },
     {
       "dimensions": [
-        "(direct)"
+        "google"
       ],
       "metrics": [
-        "11",
-        "5"
+        "13",
+        "11"
       ]
     },
     {
@@ -475,8 +475,8 @@
         "chatgpt.com"
       ],
       "metrics": [
-        "8",
-        "8"
+        "10",
+        "9"
       ]
     },
     {
@@ -493,7 +493,16 @@
         "yahoo"
       ],
       "metrics": [
-        "2",
+        "4",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "(not set)"
+      ],
+      "metrics": [
+        "1",
         "1"
       ]
     },
@@ -510,29 +519,29 @@
   "countries": [
     {
       "dimensions": [
-        "United States"
-      ],
-      "metrics": [
-        "15",
-        "12"
-      ]
-    },
-    {
-      "dimensions": [
         "Italy"
       ],
       "metrics": [
-        "13",
-        "6"
+        "23",
+        "10"
       ]
     },
     {
       "dimensions": [
-        "United Kingdom"
+        "United States"
       ],
       "metrics": [
-        "3",
-        "2"
+        "16",
+        "13"
+      ]
+    },
+    {
+      "dimensions": [
+        "Israel"
+      ],
+      "metrics": [
+        "2",
+        "1"
       ]
     },
     {
@@ -542,15 +551,6 @@
       "metrics": [
         "2",
         "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "Spain"
-      ],
-      "metrics": [
-        "2",
-        "2"
       ]
     },
     {
@@ -573,7 +573,7 @@
     },
     {
       "dimensions": [
-        "Czechia"
+        "Colombia"
       ],
       "metrics": [
         "1",
@@ -582,7 +582,7 @@
     },
     {
       "dimensions": [
-        "Israel"
+        "Czechia"
       ],
       "metrics": [
         "1",
@@ -597,20 +597,29 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "Puerto Rico"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "summary7d": {
-    "sessions": 41,
-    "users": 29,
-    "pageViews": 115,
-    "avgSessionDuration": 439,
+    "sessions": 53,
+    "users": 34,
+    "pageViews": 157,
+    "avgSessionDuration": 455,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 159,
-    "users": 102,
-    "pageViews": 431,
-    "avgSessionDuration": 874,
+    "sessions": 172,
+    "users": 109,
+    "pageViews": 475,
+    "avgSessionDuration": 840,
     "bounceRate": 0.3
   }
 }
