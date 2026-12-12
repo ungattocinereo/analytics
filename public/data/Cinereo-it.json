@@ -1,7 +1,7 @@
 {
   "name": "Cinereo.it",
   "propertyId": "properties/362803366",
-  "updatedAt": "2026-12-11T21:49:06.989Z",
+  "updatedAt": "2026-12-12T20:31:27.835Z",
   "trend": [
     {
       "dimensions": [
@@ -20,16 +20,6 @@
       "metrics": [
         "4",
         "0",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261111"
-      ],
-      "metrics": [
-        "3",
-        "1",
         "4"
       ]
     },
@@ -102,6 +92,16 @@
         "1",
         "2"
       ]
+    },
+    {
+      "dimensions": [
+        "20261212"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -122,9 +122,27 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "/projects/anna-amalfi-tours/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "sources": [
+    {
+      "dimensions": [
+        "chatgpt.com"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
     {
       "dimensions": [
         "ig"
@@ -141,23 +159,23 @@
         "Italy"
       ],
       "metrics": [
-        "1",
-        "1"
+        "2",
+        "2"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 1,
-    "users": 1,
-    "pageViews": 2,
-    "avgSessionDuration": 16,
+    "sessions": 2,
+    "users": 2,
+    "pageViews": 3,
+    "avgSessionDuration": 78,
     "bounceRate": 0
   },
   "summary30d": {
-    "sessions": 22,
-    "users": 10,
-    "pageViews": 24,
-    "avgSessionDuration": 4,
+    "sessions": 20,
+    "users": 11,
+    "pageViews": 21,
+    "avgSessionDuration": 8,
     "bounceRate": 0.9
   }
 }

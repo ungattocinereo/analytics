@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-11T21:49:06.387Z",
+  "updatedAt": "2026-12-12T20:31:26.722Z",
   "trend": [
     {
       "dimensions": [
@@ -125,16 +125,6 @@
     },
     {
       "dimensions": [
-        "20261111"
-      ],
-      "metrics": [
-        "9",
-        "9",
-        "10"
-      ]
-    },
-    {
-      "dimensions": [
         "20261115"
       ],
       "metrics": [
@@ -215,6 +205,16 @@
     },
     {
       "dimensions": [
+        "20261212"
+      ],
+      "metrics": [
+        "4",
+        "2",
+        "6"
+      ]
+    },
+    {
+      "dimensions": [
         "20261128"
       ],
       "metrics": [
@@ -235,21 +235,21 @@
     },
     {
       "dimensions": [
+        "20261211"
+      ],
+      "metrics": [
+        "3",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
         "20261201"
       ],
       "metrics": [
         "2",
         "0",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261211"
-      ],
-      "metrics": [
-        "2",
-        "2",
         "2"
       ]
     },
@@ -309,17 +309,17 @@
         "/"
       ],
       "metrics": [
-        "12",
-        "11"
+        "14",
+        "13"
       ]
     },
     {
       "dimensions": [
-        "/blog/kagharun-v-viertiepie-samaia-strannaia-rozhdiestvienskaia-traditsiia-iuzhnoi-italii"
+        "/blog/colatura-di-alici-di-cetara"
       ],
       "metrics": [
         "2",
-        "2"
+        "1"
       ]
     },
     {
@@ -343,6 +343,15 @@
     {
       "dimensions": [
         "/blog/10-faktov-o-kampanii-ot-samogho-malienkogho-ghorodka-italii-do-posliedniegho-izvierzhieniia-viezuviia"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/kagharun-v-viertiepie-samaia-strannaia-rozhdiestvienskaia-traditsiia-iuzhnoi-italii"
       ],
       "metrics": [
         "1",
@@ -410,7 +419,7 @@
         "(direct)"
       ],
       "metrics": [
-        "13",
+        "17",
         "6"
       ]
     },
@@ -428,7 +437,7 @@
         "yandex.ru"
       ],
       "metrics": [
-        "4",
+        "3",
         "3"
       ]
     },
@@ -437,7 +446,7 @@
         "google"
       ],
       "metrics": [
-        "3",
+        "2",
         "2"
       ]
     }
@@ -448,7 +457,7 @@
         "Italy"
       ],
       "metrics": [
-        "11",
+        "14",
         "3"
       ]
     },
@@ -475,7 +484,7 @@
         "Estonia"
       ],
       "metrics": [
-        "2",
+        "1",
         "1"
       ]
     },
@@ -499,16 +508,16 @@
     }
   ],
   "summary7d": {
-    "sessions": 25,
+    "sessions": 27,
     "users": 13,
-    "pageViews": 41,
-    "avgSessionDuration": 169,
+    "pageViews": 44,
+    "avgSessionDuration": 138,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 289,
-    "users": 217,
-    "pageViews": 676,
+    "sessions": 285,
+    "users": 209,
+    "pageViews": 673,
     "avgSessionDuration": 245,
     "bounceRate": 0.7
   }

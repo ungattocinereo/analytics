@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-11T21:49:07.558Z",
+  "updatedAt": "2026-12-12T20:31:28.671Z",
   "trend": [
     {
       "dimensions": [
@@ -185,6 +185,16 @@
     },
     {
       "dimensions": [
+        "20261212"
+      ],
+      "metrics": [
+        "5",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "dimensions": [
         "20261116"
       ],
       "metrics": [
@@ -265,16 +275,6 @@
     },
     {
       "dimensions": [
-        "20261111"
-      ],
-      "metrics": [
-        "2",
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "20261112"
       ],
       "metrics": [
@@ -317,20 +317,20 @@
   "topPages": [
     {
       "dimensions": [
-        "/"
+        "/ferry-timetables/"
       ],
       "metrics": [
-        "36",
-        "17"
+        "25",
+        "16"
       ]
     },
     {
       "dimensions": [
-        "/ferry-timetables/"
+        "/"
       ],
       "metrics": [
-        "24",
-        "15"
+        "18",
+        "13"
       ]
     },
     {
@@ -338,8 +338,8 @@
         "/timetables/"
       ],
       "metrics": [
-        "14",
-        "13"
+        "15",
+        "15"
       ]
     },
     {
@@ -347,17 +347,8 @@
         "/apartments/"
       ],
       "metrics": [
-        "12",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/"
-      ],
-      "metrics": [
-        "8",
-        "5"
+        "6",
+        "4"
       ]
     },
     {
@@ -365,8 +356,8 @@
         "/photoshootings/proposal-photographer/"
       ],
       "metrics": [
-        "7",
-        "4"
+        "5",
+        "3"
       ]
     },
     {
@@ -374,35 +365,17 @@
         "/book/vintage/"
       ],
       "metrics": [
-        "5",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/book/awesome/"
-      ],
-      "metrics": [
         "4",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/book/orange/"
-      ],
-      "metrics": [
-        "3",
         "1"
       ]
     },
     {
       "dimensions": [
-        "/contact/"
+        "/photoshootings/"
       ],
       "metrics": [
-        "3",
-        "2"
+        "4",
+        "3"
       ]
     },
     {
@@ -416,20 +389,29 @@
     },
     {
       "dimensions": [
-        "/photoshootings/couple-photoshoot/"
+        "/book/awesome/"
       ],
       "metrics": [
-        "3",
+        "2",
         "1"
       ]
     },
     {
       "dimensions": [
-        "/photoshootings/family-photoshoot/"
+        "/directions/"
       ],
       "metrics": [
-        "3",
-        "1"
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/regan-tay-ravello/"
+      ],
+      "metrics": [
+        "2",
+        "2"
       ]
     },
     {
@@ -437,8 +419,26 @@
         "/photoshootings/solo-photoshoot/"
       ],
       "metrics": [
-        "3",
-        "3"
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/admin/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/beaches/"
+      ],
+      "metrics": [
+        "1",
+        "1"
       ]
     },
     {
@@ -446,28 +446,28 @@
         "/blog/"
       ],
       "metrics": [
-        "2",
-        "2"
+        "1",
+        "1"
       ]
     }
   ],
   "sources": [
     {
       "dimensions": [
-        "(direct)"
+        "google"
       ],
       "metrics": [
-        "19",
-        "7"
+        "15",
+        "12"
       ]
     },
     {
       "dimensions": [
-        "google"
+        "(direct)"
       ],
       "metrics": [
         "13",
-        "11"
+        "6"
       ]
     },
     {
@@ -514,6 +514,15 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "uk.search.yahoo.com"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "countries": [
@@ -522,7 +531,7 @@
         "Italy"
       ],
       "metrics": [
-        "23",
+        "18",
         "10"
       ]
     },
@@ -531,22 +540,22 @@
         "United States"
       ],
       "metrics": [
-        "16",
-        "13"
+        "15",
+        "12"
+      ]
+    },
+    {
+      "dimensions": [
+        "United Kingdom"
+      ],
+      "metrics": [
+        "4",
+        "2"
       ]
     },
     {
       "dimensions": [
         "Israel"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "Romania"
       ],
       "metrics": [
         "2",
@@ -591,7 +600,7 @@
     },
     {
       "dimensions": [
-        "Netherlands"
+        "Indonesia"
       ],
       "metrics": [
         "1",
@@ -600,7 +609,7 @@
     },
     {
       "dimensions": [
-        "Puerto Rico"
+        "Japan"
       ],
       "metrics": [
         "1",
@@ -609,17 +618,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 53,
-    "users": 34,
-    "pageViews": 157,
-    "avgSessionDuration": 455,
+    "sessions": 50,
+    "users": 35,
+    "pageViews": 106,
+    "avgSessionDuration": 296,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 172,
-    "users": 109,
-    "pageViews": 475,
-    "avgSessionDuration": 840,
+    "sessions": 175,
+    "users": 111,
+    "pageViews": 478,
+    "avgSessionDuration": 826,
     "bounceRate": 0.3
   }
 }
