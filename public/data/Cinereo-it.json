@@ -1,7 +1,7 @@
 {
   "name": "Cinereo.it",
   "propertyId": "properties/362803366",
-  "updatedAt": "2026-12-12T20:31:27.835Z",
+  "updatedAt": "2026-12-13T19:47:47.628Z",
   "trend": [
     {
       "dimensions": [
@@ -51,16 +51,6 @@
         "2",
         "2",
         "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261112"
-      ],
-      "metrics": [
-        "1",
-        "0",
-        "1"
       ]
     },
     {
@@ -172,9 +162,9 @@
     "bounceRate": 0
   },
   "summary30d": {
-    "sessions": 20,
+    "sessions": 19,
     "users": 11,
-    "pageViews": 21,
+    "pageViews": 20,
     "avgSessionDuration": 8,
     "bounceRate": 0.9
   }

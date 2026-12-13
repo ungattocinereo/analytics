@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-12T20:31:26.722Z",
+  "updatedAt": "2026-12-13T19:47:46.713Z",
   "trend": [
     {
       "dimensions": [
@@ -81,16 +81,6 @@
         "16",
         "16",
         "16"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261112"
-      ],
-      "metrics": [
-        "15",
-        "11",
-        "48"
       ]
     },
     {
@@ -300,8 +290,8 @@
         "/apartments"
       ],
       "metrics": [
-        "16",
-        "10"
+        "14",
+        "9"
       ]
     },
     {
@@ -309,8 +299,8 @@
         "/"
       ],
       "metrics": [
-        "14",
-        "13"
+        "11",
+        "10"
       ]
     },
     {
@@ -351,15 +341,6 @@
     },
     {
       "dimensions": [
-        "/blog/kagharun-v-viertiepie-samaia-strannaia-rozhdiestvienskaia-traditsiia-iuzhnoi-italii"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "/blog/ti-voglio-bene-kak-na-iughie-italii-ghovoriat-o-liubvi-biez-pafosa"
       ],
       "metrics": [
@@ -387,15 +368,6 @@
     },
     {
       "dimensions": [
-        "/book/vintage-room"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "/contacts"
       ],
       "metrics": [
@@ -419,7 +391,7 @@
         "(direct)"
       ],
       "metrics": [
-        "17",
+        "14",
         "6"
       ]
     },
@@ -446,8 +418,8 @@
         "google"
       ],
       "metrics": [
-        "2",
-        "2"
+        "1",
+        "1"
       ]
     }
   ],
@@ -457,7 +429,7 @@
         "Italy"
       ],
       "metrics": [
-        "14",
+        "11",
         "3"
       ]
     },
@@ -481,15 +453,6 @@
     },
     {
       "dimensions": [
-        "Estonia"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "Netherlands"
       ],
       "metrics": [
@@ -508,17 +471,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 27,
-    "users": 13,
-    "pageViews": 44,
-    "avgSessionDuration": 138,
+    "sessions": 23,
+    "users": 12,
+    "pageViews": 37,
+    "avgSessionDuration": 132,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 285,
-    "users": 209,
-    "pageViews": 673,
-    "avgSessionDuration": 245,
+    "sessions": 270,
+    "users": 199,
+    "pageViews": 625,
+    "avgSessionDuration": 240,
     "bounceRate": 0.7
   }
 }

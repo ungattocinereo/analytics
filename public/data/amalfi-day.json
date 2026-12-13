@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-12T20:31:28.671Z",
+  "updatedAt": "2026-12-13T19:47:50.470Z",
   "trend": [
     {
       "dimensions": [
@@ -31,6 +31,16 @@
         "14",
         "7",
         "44"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261212"
+      ],
+      "metrics": [
+        "12",
+        "9",
+        "12"
       ]
     },
     {
@@ -125,6 +135,16 @@
     },
     {
       "dimensions": [
+        "20261213"
+      ],
+      "metrics": [
+        "6",
+        "3",
+        "7"
+      ]
+    },
+    {
+      "dimensions": [
         "20261113"
       ],
       "metrics": [
@@ -181,16 +201,6 @@
         "5",
         "4",
         "6"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261212"
-      ],
-      "metrics": [
-        "5",
-        "4",
-        "5"
       ]
     },
     {
@@ -275,16 +285,6 @@
     },
     {
       "dimensions": [
-        "20261112"
-      ],
-      "metrics": [
-        "2",
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "20261122"
       ],
       "metrics": [
@@ -320,8 +320,8 @@
         "/ferry-timetables/"
       ],
       "metrics": [
-        "25",
-        "16"
+        "26",
+        "20"
       ]
     },
     {
@@ -329,8 +329,8 @@
         "/"
       ],
       "metrics": [
-        "18",
-        "13"
+        "16",
+        "14"
       ]
     },
     {
@@ -347,8 +347,8 @@
         "/apartments/"
       ],
       "metrics": [
-        "6",
-        "4"
+        "5",
+        "3"
       ]
     },
     {
@@ -362,11 +362,11 @@
     },
     {
       "dimensions": [
-        "/book/vintage/"
+        "/parking/"
       ],
       "metrics": [
-        "4",
-        "1"
+        "3",
+        "3"
       ]
     },
     {
@@ -374,17 +374,8 @@
         "/photoshootings/"
       ],
       "metrics": [
-        "4",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "/parking/"
-      ],
-      "metrics": [
         "3",
-        "3"
+        "2"
       ]
     },
     {
@@ -449,25 +440,34 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "/blog/amalfi-coast-launches-metro-style-bus-network/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "sources": [
     {
       "dimensions": [
-        "google"
+        "(direct)"
       ],
       "metrics": [
-        "15",
-        "12"
+        "17",
+        "8"
       ]
     },
     {
       "dimensions": [
-        "(direct)"
+        "google"
       ],
       "metrics": [
-        "13",
-        "6"
+        "17",
+        "13"
       ]
     },
     {
@@ -475,8 +475,8 @@
         "chatgpt.com"
       ],
       "metrics": [
-        "10",
-        "9"
+        "8",
+        "6"
       ]
     },
     {
@@ -493,22 +493,22 @@
         "yahoo"
       ],
       "metrics": [
-        "4",
+        "5",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "m.facebook.com"
+      ],
+      "metrics": [
+        "2",
         "2"
       ]
     },
     {
       "dimensions": [
         "(not set)"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "m.facebook.com"
       ],
       "metrics": [
         "1",
@@ -531,8 +531,8 @@
         "Italy"
       ],
       "metrics": [
-        "18",
-        "10"
+        "17",
+        "9"
       ]
     },
     {
@@ -540,8 +540,17 @@
         "United States"
       ],
       "metrics": [
-        "15",
+        "16",
         "12"
+      ]
+    },
+    {
+      "dimensions": [
+        "Brazil"
+      ],
+      "metrics": [
+        "6",
+        "2"
       ]
     },
     {
@@ -549,7 +558,7 @@
         "United Kingdom"
       ],
       "metrics": [
-        "4",
+        "5",
         "2"
       ]
     },
@@ -591,15 +600,6 @@
     },
     {
       "dimensions": [
-        "Czechia"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "Indonesia"
       ],
       "metrics": [
@@ -618,17 +618,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 50,
-    "users": 35,
-    "pageViews": 106,
-    "avgSessionDuration": 296,
-    "bounceRate": 0.4
+    "sessions": 56,
+    "users": 36,
+    "pageViews": 99,
+    "avgSessionDuration": 222,
+    "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 175,
-    "users": 111,
-    "pageViews": 478,
-    "avgSessionDuration": 826,
-    "bounceRate": 0.3
+    "sessions": 186,
+    "users": 115,
+    "pageViews": 490,
+    "avgSessionDuration": 787,
+    "bounceRate": 0.4
   }
 }
