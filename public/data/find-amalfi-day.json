@@ -1,7 +1,7 @@
 {
   "name": "find.amalfi.day",
   "propertyId": "properties/531159837",
-  "updatedAt": "2026-12-13T19:47:51.730Z",
+  "updatedAt": "2026-12-14T22:09:09.854Z",
   "trend": [
     {
       "dimensions": [
@@ -142,6 +142,16 @@
         "1",
         "2"
       ]
+    },
+    {
+      "dimensions": [
+        "20261214"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -159,13 +169,22 @@
         "/route/amalfi-house.html"
       ],
       "metrics": [
-        "3",
-        "3"
+        "2",
+        "2"
       ]
     },
     {
       "dimensions": [
         "/a/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/route/atrani-house.html"
       ],
       "metrics": [
         "1",
@@ -190,8 +209,8 @@
         "United States"
       ],
       "metrics": [
-        "4",
-        "4"
+        "5",
+        "5"
       ]
     },
     {
@@ -214,15 +233,6 @@
     },
     {
       "dimensions": [
-        "Germany"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "India"
       ],
       "metrics": [
@@ -239,9 +249,9 @@
     "bounceRate": 0.6
   },
   "summary30d": {
-    "sessions": 22,
-    "users": 18,
-    "pageViews": 22,
+    "sessions": 23,
+    "users": 19,
+    "pageViews": 23,
     "avgSessionDuration": 5,
     "bounceRate": 0.8
   }

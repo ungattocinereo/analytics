@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-13T19:47:50.470Z",
+  "updatedAt": "2026-12-14T22:09:08.857Z",
   "trend": [
     {
       "dimensions": [
@@ -41,6 +41,16 @@
         "12",
         "9",
         "12"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261213"
+      ],
+      "metrics": [
+        "12",
+        "8",
+        "15"
       ]
     },
     {
@@ -131,26 +141,6 @@
         "6",
         "5",
         "9"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261213"
-      ],
-      "metrics": [
-        "6",
-        "3",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261113"
-      ],
-      "metrics": [
-        "5",
-        "3",
-        "4"
       ]
     },
     {
@@ -305,6 +295,16 @@
     },
     {
       "dimensions": [
+        "20261214"
+      ],
+      "metrics": [
+        "2",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "20261121"
       ],
       "metrics": [
@@ -320,8 +320,8 @@
         "/ferry-timetables/"
       ],
       "metrics": [
-        "26",
-        "20"
+        "34",
+        "27"
       ]
     },
     {
@@ -329,8 +329,8 @@
         "/"
       ],
       "metrics": [
-        "16",
-        "14"
+        "15",
+        "13"
       ]
     },
     {
@@ -339,7 +339,7 @@
       ],
       "metrics": [
         "15",
-        "15"
+        "14"
       ]
     },
     {
@@ -457,8 +457,8 @@
         "(direct)"
       ],
       "metrics": [
-        "17",
-        "8"
+        "19",
+        "9"
       ]
     },
     {
@@ -466,8 +466,8 @@
         "google"
       ],
       "metrics": [
-        "17",
-        "13"
+        "16",
+        "12"
       ]
     },
     {
@@ -475,8 +475,8 @@
         "chatgpt.com"
       ],
       "metrics": [
-        "8",
-        "6"
+        "12",
+        "9"
       ]
     },
     {
@@ -485,7 +485,7 @@
       ],
       "metrics": [
         "5",
-        "3"
+        "4"
       ]
     },
     {
@@ -499,16 +499,16 @@
     },
     {
       "dimensions": [
-        "m.facebook.com"
+        "(not set)"
       ],
       "metrics": [
-        "2",
-        "2"
+        "1",
+        "1"
       ]
     },
     {
       "dimensions": [
-        "(not set)"
+        "m.facebook.com"
       ],
       "metrics": [
         "1",
@@ -540,8 +540,8 @@
         "United States"
       ],
       "metrics": [
-        "16",
-        "12"
+        "13",
+        "10"
       ]
     },
     {
@@ -549,8 +549,8 @@
         "Brazil"
       ],
       "metrics": [
-        "6",
-        "2"
+        "8",
+        "3"
       ]
     },
     {
@@ -564,7 +564,25 @@
     },
     {
       "dimensions": [
+        "Japan"
+      ],
+      "metrics": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "Israel"
+      ],
+      "metrics": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "Puerto Rico"
       ],
       "metrics": [
         "2",
@@ -597,38 +615,20 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "Indonesia"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "Japan"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "summary7d": {
-    "sessions": 56,
-    "users": 36,
-    "pageViews": 99,
-    "avgSessionDuration": 222,
+    "sessions": 60,
+    "users": 38,
+    "pageViews": 105,
+    "avgSessionDuration": 249,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 186,
-    "users": 115,
-    "pageViews": 490,
-    "avgSessionDuration": 787,
+    "sessions": 189,
+    "users": 117,
+    "pageViews": 496,
+    "avgSessionDuration": 786,
     "bounceRate": 0.4
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "Cinereo.it",
   "propertyId": "properties/362803366",
-  "updatedAt": "2026-12-13T19:47:47.628Z",
+  "updatedAt": "2026-12-14T22:09:08.411Z",
   "trend": [
     {
       "dimensions": [
@@ -21,16 +21,6 @@
         "4",
         "0",
         "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261113"
-      ],
-      "metrics": [
-        "2",
-        "1",
-        "2"
       ]
     },
     {
@@ -92,6 +82,16 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261213"
+      ],
+      "metrics": [
+        "1",
+        "0",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -100,8 +100,8 @@
         "/"
       ],
       "metrics": [
-        "1",
-        "1"
+        "2",
+        "2"
       ]
     },
     {
@@ -124,6 +124,15 @@
     }
   ],
   "sources": [
+    {
+      "dimensions": [
+        "(direct)"
+      ],
+      "metrics": [
+        "1",
+        "0"
+      ]
+    },
     {
       "dimensions": [
         "chatgpt.com"
@@ -149,23 +158,23 @@
         "Italy"
       ],
       "metrics": [
-        "2",
+        "3",
         "2"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 2,
+    "sessions": 3,
     "users": 2,
-    "pageViews": 3,
-    "avgSessionDuration": 78,
-    "bounceRate": 0
+    "pageViews": 4,
+    "avgSessionDuration": 52,
+    "bounceRate": 0.3
   },
   "summary30d": {
-    "sessions": 19,
+    "sessions": 18,
     "users": 11,
-    "pageViews": 20,
-    "avgSessionDuration": 8,
+    "pageViews": 19,
+    "avgSessionDuration": 9,
     "bounceRate": 0.9
   }
 }

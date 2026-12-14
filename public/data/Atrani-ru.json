@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-13T19:47:46.713Z",
+  "updatedAt": "2026-12-14T22:09:07.869Z",
   "trend": [
     {
       "dimensions": [
@@ -101,16 +101,6 @@
         "13",
         "13",
         "14"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261113"
-      ],
-      "metrics": [
-        "12",
-        "10",
-        "17"
       ]
     },
     {
@@ -287,20 +277,20 @@
   "topPages": [
     {
       "dimensions": [
-        "/apartments"
+        "/"
       ],
       "metrics": [
-        "14",
+        "10",
         "9"
       ]
     },
     {
       "dimensions": [
-        "/"
+        "/apartments"
       ],
       "metrics": [
-        "11",
-        "10"
+        "7",
+        "4"
       ]
     },
     {
@@ -359,15 +349,6 @@
     },
     {
       "dimensions": [
-        "/book/orange-room"
-      ],
-      "metrics": [
-        "1",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "/contacts"
       ],
       "metrics": [
@@ -391,17 +372,8 @@
         "(direct)"
       ],
       "metrics": [
-        "14",
-        "6"
-      ]
-    },
-    {
-      "dimensions": [
-        "l.instagram.com"
-      ],
-      "metrics": [
-        "5",
-        "2"
+        "10",
+        "5"
       ]
     },
     {
@@ -411,6 +383,15 @@
       "metrics": [
         "3",
         "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "l.instagram.com"
+      ],
+      "metrics": [
+        "2",
+        "1"
       ]
     },
     {
@@ -426,15 +407,6 @@
   "countries": [
     {
       "dimensions": [
-        "Italy"
-      ],
-      "metrics": [
-        "11",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
         "Russia"
       ],
       "metrics": [
@@ -444,10 +416,19 @@
     },
     {
       "dimensions": [
+        "Italy"
+      ],
+      "metrics": [
+        "6",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "Sweden"
       ],
       "metrics": [
-        "3",
+        "2",
         "1"
       ]
     },
@@ -459,29 +440,20 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "Ukraine"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "summary7d": {
-    "sessions": 23,
-    "users": 12,
-    "pageViews": 37,
-    "avgSessionDuration": 132,
-    "bounceRate": 0.4
+    "sessions": 16,
+    "users": 10,
+    "pageViews": 28,
+    "avgSessionDuration": 183,
+    "bounceRate": 0.3
   },
   "summary30d": {
-    "sessions": 270,
-    "users": 199,
-    "pageViews": 625,
-    "avgSessionDuration": 240,
+    "sessions": 258,
+    "users": 190,
+    "pageViews": 608,
+    "avgSessionDuration": 249,
     "bounceRate": 0.7
   }
 }

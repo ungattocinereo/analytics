@@ -2,7 +2,7 @@
   "Atrani.ru": {
     "name": "Atrani.ru",
     "propertyId": "properties/353046676",
-    "updatedAt": "2026-12-13T19:47:46.713Z",
+    "updatedAt": "2026-12-14T22:09:07.869Z",
     "trend": [
       {
         "dimensions": [
@@ -102,16 +102,6 @@
           "13",
           "13",
           "14"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261113"
-        ],
-        "metrics": [
-          "12",
-          "10",
-          "17"
         ]
       },
       {
@@ -288,20 +278,20 @@
     "topPages": [
       {
         "dimensions": [
-          "/apartments"
+          "/"
         ],
         "metrics": [
-          "14",
+          "10",
           "9"
         ]
       },
       {
         "dimensions": [
-          "/"
+          "/apartments"
         ],
         "metrics": [
-          "11",
-          "10"
+          "7",
+          "4"
         ]
       },
       {
@@ -360,15 +350,6 @@
       },
       {
         "dimensions": [
-          "/book/orange-room"
-        ],
-        "metrics": [
-          "1",
-          "2"
-        ]
-      },
-      {
-        "dimensions": [
           "/contacts"
         ],
         "metrics": [
@@ -392,17 +373,8 @@
           "(direct)"
         ],
         "metrics": [
-          "14",
-          "6"
-        ]
-      },
-      {
-        "dimensions": [
-          "l.instagram.com"
-        ],
-        "metrics": [
-          "5",
-          "2"
+          "10",
+          "5"
         ]
       },
       {
@@ -412,6 +384,15 @@
         "metrics": [
           "3",
           "3"
+        ]
+      },
+      {
+        "dimensions": [
+          "l.instagram.com"
+        ],
+        "metrics": [
+          "2",
+          "1"
         ]
       },
       {
@@ -427,15 +408,6 @@
     "countries": [
       {
         "dimensions": [
-          "Italy"
-        ],
-        "metrics": [
-          "11",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
           "Russia"
         ],
         "metrics": [
@@ -445,10 +417,19 @@
       },
       {
         "dimensions": [
+          "Italy"
+        ],
+        "metrics": [
+          "6",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
           "Sweden"
         ],
         "metrics": [
-          "3",
+          "2",
           "1"
         ]
       },
@@ -460,36 +441,27 @@
           "1",
           "1"
         ]
-      },
-      {
-        "dimensions": [
-          "Ukraine"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
       }
     ],
     "summary7d": {
-      "sessions": 23,
-      "users": 12,
-      "pageViews": 37,
-      "avgSessionDuration": 132,
-      "bounceRate": 0.4
+      "sessions": 16,
+      "users": 10,
+      "pageViews": 28,
+      "avgSessionDuration": 183,
+      "bounceRate": 0.3
     },
     "summary30d": {
-      "sessions": 270,
-      "users": 199,
-      "pageViews": 625,
-      "avgSessionDuration": 240,
+      "sessions": 258,
+      "users": 190,
+      "pageViews": 608,
+      "avgSessionDuration": 249,
       "bounceRate": 0.7
     }
   },
   "Cinereo.it": {
     "name": "Cinereo.it",
     "propertyId": "properties/362803366",
-    "updatedAt": "2026-12-13T19:47:47.628Z",
+    "updatedAt": "2026-12-14T22:09:08.411Z",
     "trend": [
       {
         "dimensions": [
@@ -509,16 +481,6 @@
           "4",
           "0",
           "4"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261113"
-        ],
-        "metrics": [
-          "2",
-          "1",
-          "2"
         ]
       },
       {
@@ -580,6 +542,16 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "20261213"
+        ],
+        "metrics": [
+          "1",
+          "0",
+          "1"
+        ]
       }
     ],
     "topPages": [
@@ -588,8 +560,8 @@
           "/"
         ],
         "metrics": [
-          "1",
-          "1"
+          "2",
+          "2"
         ]
       },
       {
@@ -612,6 +584,15 @@
       }
     ],
     "sources": [
+      {
+        "dimensions": [
+          "(direct)"
+        ],
+        "metrics": [
+          "1",
+          "0"
+        ]
+      },
       {
         "dimensions": [
           "chatgpt.com"
@@ -637,30 +618,30 @@
           "Italy"
         ],
         "metrics": [
-          "2",
+          "3",
           "2"
         ]
       }
     ],
     "summary7d": {
-      "sessions": 2,
+      "sessions": 3,
       "users": 2,
-      "pageViews": 3,
-      "avgSessionDuration": 78,
-      "bounceRate": 0
+      "pageViews": 4,
+      "avgSessionDuration": 52,
+      "bounceRate": 0.3
     },
     "summary30d": {
-      "sessions": 19,
+      "sessions": 18,
       "users": 11,
-      "pageViews": 20,
-      "avgSessionDuration": 8,
+      "pageViews": 19,
+      "avgSessionDuration": 9,
       "bounceRate": 0.9
     }
   },
   "amalfi.day": {
     "name": "amalfi.day",
     "propertyId": "properties/306713351",
-    "updatedAt": "2026-12-13T19:47:50.470Z",
+    "updatedAt": "2026-12-14T22:09:08.857Z",
     "trend": [
       {
         "dimensions": [
@@ -700,6 +681,16 @@
           "12",
           "9",
           "12"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261213"
+        ],
+        "metrics": [
+          "12",
+          "8",
+          "15"
         ]
       },
       {
@@ -790,26 +781,6 @@
           "6",
           "5",
           "9"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261213"
-        ],
-        "metrics": [
-          "6",
-          "3",
-          "7"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261113"
-        ],
-        "metrics": [
-          "5",
-          "3",
-          "4"
         ]
       },
       {
@@ -964,6 +935,16 @@
       },
       {
         "dimensions": [
+          "20261214"
+        ],
+        "metrics": [
+          "2",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
           "20261121"
         ],
         "metrics": [
@@ -979,8 +960,8 @@
           "/ferry-timetables/"
         ],
         "metrics": [
-          "26",
-          "20"
+          "34",
+          "27"
         ]
       },
       {
@@ -988,8 +969,8 @@
           "/"
         ],
         "metrics": [
-          "16",
-          "14"
+          "15",
+          "13"
         ]
       },
       {
@@ -998,7 +979,7 @@
         ],
         "metrics": [
           "15",
-          "15"
+          "14"
         ]
       },
       {
@@ -1116,8 +1097,8 @@
           "(direct)"
         ],
         "metrics": [
-          "17",
-          "8"
+          "19",
+          "9"
         ]
       },
       {
@@ -1125,8 +1106,8 @@
           "google"
         ],
         "metrics": [
-          "17",
-          "13"
+          "16",
+          "12"
         ]
       },
       {
@@ -1134,8 +1115,8 @@
           "chatgpt.com"
         ],
         "metrics": [
-          "8",
-          "6"
+          "12",
+          "9"
         ]
       },
       {
@@ -1144,7 +1125,7 @@
         ],
         "metrics": [
           "5",
-          "3"
+          "4"
         ]
       },
       {
@@ -1158,16 +1139,16 @@
       },
       {
         "dimensions": [
-          "m.facebook.com"
+          "(not set)"
         ],
         "metrics": [
-          "2",
-          "2"
+          "1",
+          "1"
         ]
       },
       {
         "dimensions": [
-          "(not set)"
+          "m.facebook.com"
         ],
         "metrics": [
           "1",
@@ -1199,8 +1180,8 @@
           "United States"
         ],
         "metrics": [
-          "16",
-          "12"
+          "13",
+          "10"
         ]
       },
       {
@@ -1208,8 +1189,8 @@
           "Brazil"
         ],
         "metrics": [
-          "6",
-          "2"
+          "8",
+          "3"
         ]
       },
       {
@@ -1223,7 +1204,25 @@
       },
       {
         "dimensions": [
+          "Japan"
+        ],
+        "metrics": [
+          "3",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
           "Israel"
+        ],
+        "metrics": [
+          "2",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "Puerto Rico"
         ],
         "metrics": [
           "2",
@@ -1256,45 +1255,27 @@
           "1",
           "1"
         ]
-      },
-      {
-        "dimensions": [
-          "Indonesia"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
-          "Japan"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
       }
     ],
     "summary7d": {
-      "sessions": 56,
-      "users": 36,
-      "pageViews": 99,
-      "avgSessionDuration": 222,
+      "sessions": 60,
+      "users": 38,
+      "pageViews": 105,
+      "avgSessionDuration": 249,
       "bounceRate": 0.5
     },
     "summary30d": {
-      "sessions": 186,
-      "users": 115,
-      "pageViews": 490,
-      "avgSessionDuration": 787,
+      "sessions": 189,
+      "users": 117,
+      "pageViews": 496,
+      "avgSessionDuration": 786,
       "bounceRate": 0.4
     }
   },
   "guide.amalfi.day": {
     "name": "guide.amalfi.day",
     "propertyId": "properties/533587112",
-    "updatedAt": "2026-12-13T19:47:51.068Z",
+    "updatedAt": "2026-12-14T22:09:09.322Z",
     "trend": [
       {
         "dimensions": [
@@ -1496,7 +1477,7 @@
   "find.amalfi.day": {
     "name": "find.amalfi.day",
     "propertyId": "properties/531159837",
-    "updatedAt": "2026-12-13T19:47:51.730Z",
+    "updatedAt": "2026-12-14T22:09:09.854Z",
     "trend": [
       {
         "dimensions": [
@@ -1637,6 +1618,16 @@
           "1",
           "2"
         ]
+      },
+      {
+        "dimensions": [
+          "20261214"
+        ],
+        "metrics": [
+          "1",
+          "1",
+          "1"
+        ]
       }
     ],
     "topPages": [
@@ -1654,13 +1645,22 @@
           "/route/amalfi-house.html"
         ],
         "metrics": [
-          "3",
-          "3"
+          "2",
+          "2"
         ]
       },
       {
         "dimensions": [
           "/a/"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/route/atrani-house.html"
         ],
         "metrics": [
           "1",
@@ -1685,8 +1685,8 @@
           "United States"
         ],
         "metrics": [
-          "4",
-          "4"
+          "5",
+          "5"
         ]
       },
       {
@@ -1709,15 +1709,6 @@
       },
       {
         "dimensions": [
-          "Germany"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
           "India"
         ],
         "metrics": [
@@ -1734,9 +1725,9 @@
       "bounceRate": 0.6
     },
     "summary30d": {
-      "sessions": 22,
-      "users": 18,
-      "pageViews": 22,
+      "sessions": 23,
+      "users": 19,
+      "pageViews": 23,
       "avgSessionDuration": 5,
       "bounceRate": 0.8
     }
