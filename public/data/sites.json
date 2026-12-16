@@ -2,7 +2,7 @@
   "Atrani.ru": {
     "name": "Atrani.ru",
     "propertyId": "properties/353046676",
-    "updatedAt": "2026-12-14T22:09:07.869Z",
+    "updatedAt": "2026-12-16T00:58:12.578Z",
     "trend": [
       {
         "dimensions": [
@@ -92,26 +92,6 @@
           "15",
           "15",
           "16"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261114"
-        ],
-        "metrics": [
-          "13",
-          "13",
-          "14"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261115"
-        ],
-        "metrics": [
-          "9",
-          "8",
-          "9"
         ]
       },
       {
@@ -236,6 +216,16 @@
       },
       {
         "dimensions": [
+          "20261215"
+        ],
+        "metrics": [
+          "2",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
           "20261127"
         ],
         "metrics": [
@@ -281,16 +271,7 @@
           "/"
         ],
         "metrics": [
-          "10",
-          "9"
-        ]
-      },
-      {
-        "dimensions": [
-          "/apartments"
-        ],
-        "metrics": [
-          "7",
+          "5",
           "4"
         ]
       },
@@ -305,7 +286,7 @@
       },
       {
         "dimensions": [
-          "/experience"
+          "/contacts"
         ],
         "metrics": [
           "2",
@@ -332,34 +313,16 @@
       },
       {
         "dimensions": [
+          "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
           "/blog/ti-voglio-bene-kak-na-iughie-italii-ghovoriat-o-liubvi-biez-pafosa"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
-          "/book/central-room"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
-          "/contacts"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
-          "/transport"
         ],
         "metrics": [
           "1",
@@ -373,8 +336,8 @@
           "(direct)"
         ],
         "metrics": [
-          "10",
-          "5"
+          "6",
+          "3"
         ]
       },
       {
@@ -382,17 +345,8 @@
           "yandex.ru"
         ],
         "metrics": [
-          "3",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
-          "l.instagram.com"
-        ],
-        "metrics": [
-          "2",
-          "1"
+          "4",
+          "4"
         ]
       },
       {
@@ -411,8 +365,8 @@
           "Russia"
         ],
         "metrics": [
-          "7",
-          "6"
+          "8",
+          "7"
         ]
       },
       {
@@ -420,59 +374,31 @@
           "Italy"
         ],
         "metrics": [
-          "6",
-          "2"
-        ]
-      },
-      {
-        "dimensions": [
-          "Sweden"
-        ],
-        "metrics": [
-          "2",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
-          "Netherlands"
-        ],
-        "metrics": [
-          "1",
+          "3",
           "1"
         ]
       }
     ],
     "summary7d": {
-      "sessions": 16,
-      "users": 10,
-      "pageViews": 28,
-      "avgSessionDuration": 183,
-      "bounceRate": 0.3
+      "sessions": 11,
+      "users": 8,
+      "pageViews": 14,
+      "avgSessionDuration": 35,
+      "bounceRate": 0.4
     },
     "summary30d": {
-      "sessions": 258,
-      "users": 190,
-      "pageViews": 608,
-      "avgSessionDuration": 249,
+      "sessions": 238,
+      "users": 172,
+      "pageViews": 587,
+      "avgSessionDuration": 268,
       "bounceRate": 0.7
     }
   },
   "Cinereo.it": {
     "name": "Cinereo.it",
     "propertyId": "properties/362803366",
-    "updatedAt": "2026-12-14T22:09:08.411Z",
+    "updatedAt": "2026-12-16T00:58:13.400Z",
     "trend": [
-      {
-        "dimensions": [
-          "20261115"
-        ],
-        "metrics": [
-          "5",
-          "3",
-          "5"
-        ]
-      },
       {
         "dimensions": [
           "20261119"
@@ -631,17 +557,17 @@
       "bounceRate": 0.3
     },
     "summary30d": {
-      "sessions": 18,
-      "users": 11,
-      "pageViews": 19,
-      "avgSessionDuration": 9,
-      "bounceRate": 0.9
+      "sessions": 13,
+      "users": 8,
+      "pageViews": 14,
+      "avgSessionDuration": 12,
+      "bounceRate": 0.8
     }
   },
   "amalfi.day": {
     "name": "amalfi.day",
     "propertyId": "properties/306713351",
-    "updatedAt": "2026-12-14T22:09:08.857Z",
+    "updatedAt": "2026-12-16T00:58:14.162Z",
     "trend": [
       {
         "dimensions": [
@@ -745,16 +671,6 @@
       },
       {
         "dimensions": [
-          "20261115"
-        ],
-        "metrics": [
-          "6",
-          "6",
-          "9"
-        ]
-      },
-      {
-        "dimensions": [
           "20261123"
         ],
         "metrics": [
@@ -781,6 +697,16 @@
           "6",
           "5",
           "9"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261214"
+        ],
+        "metrics": [
+          "6",
+          "4",
+          "5"
         ]
       },
       {
@@ -865,16 +791,6 @@
       },
       {
         "dimensions": [
-          "20261114"
-        ],
-        "metrics": [
-          "3",
-          "3",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
           "20261120"
         ],
         "metrics": [
@@ -915,6 +831,16 @@
       },
       {
         "dimensions": [
+          "20261215"
+        ],
+        "metrics": [
+          "3",
+          "3",
+          "5"
+        ]
+      },
+      {
+        "dimensions": [
           "20261122"
         ],
         "metrics": [
@@ -935,16 +861,6 @@
       },
       {
         "dimensions": [
-          "20261214"
-        ],
-        "metrics": [
-          "2",
-          "1",
-          "2"
-        ]
-      },
-      {
-        "dimensions": [
           "20261121"
         ],
         "metrics": [
@@ -960,8 +876,17 @@
           "/ferry-timetables/"
         ],
         "metrics": [
-          "34",
-          "27"
+          "32",
+          "26"
+        ]
+      },
+      {
+        "dimensions": [
+          "/timetables/"
+        ],
+        "metrics": [
+          "18",
+          "15"
         ]
       },
       {
@@ -971,15 +896,6 @@
         "metrics": [
           "15",
           "13"
-        ]
-      },
-      {
-        "dimensions": [
-          "/timetables/"
-        ],
-        "metrics": [
-          "15",
-          "14"
         ]
       },
       {
@@ -997,15 +913,6 @@
         ],
         "metrics": [
           "5",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
-          "/parking/"
-        ],
-        "metrics": [
-          "3",
           "3"
         ]
       },
@@ -1029,11 +936,11 @@
       },
       {
         "dimensions": [
-          "/directions/"
+          "/parking/"
         ],
         "metrics": [
           "2",
-          "2"
+          "3"
         ]
       },
       {
@@ -1089,6 +996,15 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "/blog/amalfis-scala-santa-caterina-reopens-above-the-port/"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
       }
     ],
     "sources": [
@@ -1097,8 +1013,8 @@
           "(direct)"
         ],
         "metrics": [
-          "19",
-          "9"
+          "18",
+          "8"
         ]
       },
       {
@@ -1106,8 +1022,8 @@
           "google"
         ],
         "metrics": [
-          "16",
-          "12"
+          "18",
+          "13"
         ]
       },
       {
@@ -1115,17 +1031,8 @@
           "chatgpt.com"
         ],
         "metrics": [
-          "12",
-          "9"
-        ]
-      },
-      {
-        "dimensions": [
-          "bing"
-        ],
-        "metrics": [
-          "5",
-          "4"
+          "13",
+          "10"
         ]
       },
       {
@@ -1134,6 +1041,15 @@
         ],
         "metrics": [
           "5",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "bing"
+        ],
+        "metrics": [
+          "2",
           "2"
         ]
       },
@@ -1180,8 +1096,8 @@
           "United States"
         ],
         "metrics": [
-          "13",
-          "10"
+          "10",
+          "8"
         ]
       },
       {
@@ -1191,6 +1107,15 @@
         "metrics": [
           "8",
           "3"
+        ]
+      },
+      {
+        "dimensions": [
+          "Germany"
+        ],
+        "metrics": [
+          "5",
+          "4"
         ]
       },
       {
@@ -1231,15 +1156,6 @@
       },
       {
         "dimensions": [
-          "Argentina"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
           "Australia"
         ],
         "metrics": [
@@ -1258,16 +1174,16 @@
       }
     ],
     "summary7d": {
-      "sessions": 60,
-      "users": 38,
-      "pageViews": 105,
-      "avgSessionDuration": 249,
+      "sessions": 59,
+      "users": 37,
+      "pageViews": 102,
+      "avgSessionDuration": 267,
       "bounceRate": 0.5
     },
     "summary30d": {
-      "sessions": 189,
-      "users": 117,
-      "pageViews": 496,
+      "sessions": 187,
+      "users": 115,
+      "pageViews": 492,
       "avgSessionDuration": 786,
       "bounceRate": 0.4
     }
@@ -1275,7 +1191,7 @@
   "guide.amalfi.day": {
     "name": "guide.amalfi.day",
     "propertyId": "properties/533587112",
-    "updatedAt": "2026-12-14T22:09:09.322Z",
+    "updatedAt": "2026-12-16T00:58:14.750Z",
     "trend": [
       {
         "dimensions": [
@@ -1316,6 +1232,16 @@
           "0",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "20261215"
+        ],
+        "metrics": [
+          "1",
+          "1",
+          "2"
+        ]
       }
     ],
     "topPages": [
@@ -1353,6 +1279,15 @@
         "metrics": [
           "2",
           "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "/es/place/la-rua-pizze-e-delizie-amalfi"
+        ],
+        "metrics": [
+          "2",
+          "1"
         ]
       },
       {
@@ -1437,6 +1372,15 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "google"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
       }
     ],
     "countries": [
@@ -1457,27 +1401,36 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "Netherlands"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
       }
     ],
     "summary7d": {
-      "sessions": 5,
-      "users": 4,
-      "pageViews": 26,
-      "avgSessionDuration": 230,
+      "sessions": 6,
+      "users": 5,
+      "pageViews": 28,
+      "avgSessionDuration": 304,
       "bounceRate": 0.2
     },
     "summary30d": {
-      "sessions": 11,
-      "users": 8,
-      "pageViews": 56,
-      "avgSessionDuration": 310,
+      "sessions": 12,
+      "users": 9,
+      "pageViews": 58,
+      "avgSessionDuration": 341,
       "bounceRate": 0.2
     }
   },
   "find.amalfi.day": {
     "name": "find.amalfi.day",
     "propertyId": "properties/531159837",
-    "updatedAt": "2026-12-14T22:09:09.854Z",
+    "updatedAt": "2026-12-16T00:58:15.253Z",
     "trend": [
       {
         "dimensions": [
@@ -1537,16 +1490,6 @@
           "2",
           "2",
           "3"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261115"
-        ],
-        "metrics": [
-          "1",
-          "1",
-          "0"
         ]
       },
       {
@@ -1636,17 +1579,8 @@
           "/"
         ],
         "metrics": [
-          "8",
-          "6"
-        ]
-      },
-      {
-        "dimensions": [
-          "/route/amalfi-house.html"
-        ],
-        "metrics": [
-          "2",
-          "2"
+          "6",
+          "4"
         ]
       },
       {
@@ -1674,8 +1608,8 @@
           "(direct)"
         ],
         "metrics": [
-          "10",
-          "10"
+          "6",
+          "6"
         ]
       }
     ],
@@ -1691,24 +1625,6 @@
       },
       {
         "dimensions": [
-          "Argentina"
-        ],
-        "metrics": [
-          "2",
-          "2"
-        ]
-      },
-      {
-        "dimensions": [
-          "Canada"
-        ],
-        "metrics": [
-          "2",
-          "2"
-        ]
-      },
-      {
-        "dimensions": [
           "India"
         ],
         "metrics": [
@@ -1718,15 +1634,15 @@
       }
     ],
     "summary7d": {
-      "sessions": 10,
-      "users": 10,
-      "pageViews": 12,
-      "avgSessionDuration": 11,
-      "bounceRate": 0.6
+      "sessions": 6,
+      "users": 6,
+      "pageViews": 8,
+      "avgSessionDuration": 18,
+      "bounceRate": 0.3
     },
     "summary30d": {
-      "sessions": 23,
-      "users": 19,
+      "sessions": 22,
+      "users": 18,
       "pageViews": 23,
       "avgSessionDuration": 5,
       "bounceRate": 0.8

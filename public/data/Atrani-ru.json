@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-14T22:09:07.869Z",
+  "updatedAt": "2026-12-16T00:58:12.578Z",
   "trend": [
     {
       "dimensions": [
@@ -91,26 +91,6 @@
         "15",
         "15",
         "16"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261114"
-      ],
-      "metrics": [
-        "13",
-        "13",
-        "14"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261115"
-      ],
-      "metrics": [
-        "9",
-        "8",
-        "9"
       ]
     },
     {
@@ -235,6 +215,16 @@
     },
     {
       "dimensions": [
+        "20261215"
+      ],
+      "metrics": [
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "20261127"
       ],
       "metrics": [
@@ -280,16 +270,7 @@
         "/"
       ],
       "metrics": [
-        "10",
-        "9"
-      ]
-    },
-    {
-      "dimensions": [
-        "/apartments"
-      ],
-      "metrics": [
-        "7",
+        "5",
         "4"
       ]
     },
@@ -304,7 +285,7 @@
     },
     {
       "dimensions": [
-        "/experience"
+        "/contacts"
       ],
       "metrics": [
         "2",
@@ -331,34 +312,16 @@
     },
     {
       "dimensions": [
+        "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "/blog/ti-voglio-bene-kak-na-iughie-italii-ghovoriat-o-liubvi-biez-pafosa"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/book/central-room"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/contacts"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/transport"
       ],
       "metrics": [
         "1",
@@ -372,8 +335,8 @@
         "(direct)"
       ],
       "metrics": [
-        "10",
-        "5"
+        "6",
+        "3"
       ]
     },
     {
@@ -381,17 +344,8 @@
         "yandex.ru"
       ],
       "metrics": [
-        "3",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "l.instagram.com"
-      ],
-      "metrics": [
-        "2",
-        "1"
+        "4",
+        "4"
       ]
     },
     {
@@ -410,8 +364,8 @@
         "Russia"
       ],
       "metrics": [
-        "7",
-        "6"
+        "8",
+        "7"
       ]
     },
     {
@@ -419,41 +373,23 @@
         "Italy"
       ],
       "metrics": [
-        "6",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "Sweden"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "Netherlands"
-      ],
-      "metrics": [
-        "1",
+        "3",
         "1"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 16,
-    "users": 10,
-    "pageViews": 28,
-    "avgSessionDuration": 183,
-    "bounceRate": 0.3
+    "sessions": 11,
+    "users": 8,
+    "pageViews": 14,
+    "avgSessionDuration": 35,
+    "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 258,
-    "users": 190,
-    "pageViews": 608,
-    "avgSessionDuration": 249,
+    "sessions": 238,
+    "users": 172,
+    "pageViews": 587,
+    "avgSessionDuration": 268,
     "bounceRate": 0.7
   }
 }

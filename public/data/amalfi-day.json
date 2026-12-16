@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-14T22:09:08.857Z",
+  "updatedAt": "2026-12-16T00:58:14.162Z",
   "trend": [
     {
       "dimensions": [
@@ -105,16 +105,6 @@
     },
     {
       "dimensions": [
-        "20261115"
-      ],
-      "metrics": [
-        "6",
-        "6",
-        "9"
-      ]
-    },
-    {
-      "dimensions": [
         "20261123"
       ],
       "metrics": [
@@ -141,6 +131,16 @@
         "6",
         "5",
         "9"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261214"
+      ],
+      "metrics": [
+        "6",
+        "4",
+        "5"
       ]
     },
     {
@@ -225,16 +225,6 @@
     },
     {
       "dimensions": [
-        "20261114"
-      ],
-      "metrics": [
-        "3",
-        "3",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
         "20261120"
       ],
       "metrics": [
@@ -275,6 +265,16 @@
     },
     {
       "dimensions": [
+        "20261215"
+      ],
+      "metrics": [
+        "3",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "dimensions": [
         "20261122"
       ],
       "metrics": [
@@ -295,16 +295,6 @@
     },
     {
       "dimensions": [
-        "20261214"
-      ],
-      "metrics": [
-        "2",
-        "1",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "20261121"
       ],
       "metrics": [
@@ -320,8 +310,17 @@
         "/ferry-timetables/"
       ],
       "metrics": [
-        "34",
-        "27"
+        "32",
+        "26"
+      ]
+    },
+    {
+      "dimensions": [
+        "/timetables/"
+      ],
+      "metrics": [
+        "18",
+        "15"
       ]
     },
     {
@@ -331,15 +330,6 @@
       "metrics": [
         "15",
         "13"
-      ]
-    },
-    {
-      "dimensions": [
-        "/timetables/"
-      ],
-      "metrics": [
-        "15",
-        "14"
       ]
     },
     {
@@ -357,15 +347,6 @@
       ],
       "metrics": [
         "5",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "/parking/"
-      ],
-      "metrics": [
-        "3",
         "3"
       ]
     },
@@ -389,11 +370,11 @@
     },
     {
       "dimensions": [
-        "/directions/"
+        "/parking/"
       ],
       "metrics": [
         "2",
-        "2"
+        "3"
       ]
     },
     {
@@ -449,6 +430,15 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "/blog/amalfis-scala-santa-caterina-reopens-above-the-port/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "sources": [
@@ -457,8 +447,8 @@
         "(direct)"
       ],
       "metrics": [
-        "19",
-        "9"
+        "18",
+        "8"
       ]
     },
     {
@@ -466,8 +456,8 @@
         "google"
       ],
       "metrics": [
-        "16",
-        "12"
+        "18",
+        "13"
       ]
     },
     {
@@ -475,17 +465,8 @@
         "chatgpt.com"
       ],
       "metrics": [
-        "12",
-        "9"
-      ]
-    },
-    {
-      "dimensions": [
-        "bing"
-      ],
-      "metrics": [
-        "5",
-        "4"
+        "13",
+        "10"
       ]
     },
     {
@@ -494,6 +475,15 @@
       ],
       "metrics": [
         "5",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "bing"
+      ],
+      "metrics": [
+        "2",
         "2"
       ]
     },
@@ -540,8 +530,8 @@
         "United States"
       ],
       "metrics": [
-        "13",
-        "10"
+        "10",
+        "8"
       ]
     },
     {
@@ -551,6 +541,15 @@
       "metrics": [
         "8",
         "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "Germany"
+      ],
+      "metrics": [
+        "5",
+        "4"
       ]
     },
     {
@@ -591,15 +590,6 @@
     },
     {
       "dimensions": [
-        "Argentina"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "Australia"
       ],
       "metrics": [
@@ -618,16 +608,16 @@
     }
   ],
   "summary7d": {
-    "sessions": 60,
-    "users": 38,
-    "pageViews": 105,
-    "avgSessionDuration": 249,
+    "sessions": 59,
+    "users": 37,
+    "pageViews": 102,
+    "avgSessionDuration": 267,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 189,
-    "users": 117,
-    "pageViews": 496,
+    "sessions": 187,
+    "users": 115,
+    "pageViews": 492,
     "avgSessionDuration": 786,
     "bounceRate": 0.4
   }
