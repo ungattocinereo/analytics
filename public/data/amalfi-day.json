@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-16T00:58:14.162Z",
+  "updatedAt": "2026-12-16T15:52:26.705Z",
   "trend": [
     {
       "dimensions": [
@@ -225,6 +225,16 @@
     },
     {
       "dimensions": [
+        "20261216"
+      ],
+      "metrics": [
+        "4",
+        "3",
+        "9"
+      ]
+    },
+    {
+      "dimensions": [
         "20261120"
       ],
       "metrics": [
@@ -310,8 +320,8 @@
         "/ferry-timetables/"
       ],
       "metrics": [
-        "32",
-        "26"
+        "33",
+        "27"
       ]
     },
     {
@@ -328,8 +338,8 @@
         "/"
       ],
       "metrics": [
-        "15",
-        "13"
+        "17",
+        "15"
       ]
     },
     {
@@ -352,11 +362,20 @@
     },
     {
       "dimensions": [
+        "/photoshootings/regan-tay-ravello/"
+      ],
+      "metrics": [
+        "5",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
         "/photoshootings/"
       ],
       "metrics": [
-        "3",
-        "2"
+        "4",
+        "3"
       ]
     },
     {
@@ -375,15 +394,6 @@
       "metrics": [
         "2",
         "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/regan-tay-ravello/"
-      ],
-      "metrics": [
-        "2",
-        "2"
       ]
     },
     {
@@ -447,8 +457,8 @@
         "(direct)"
       ],
       "metrics": [
-        "18",
-        "8"
+        "20",
+        "9"
       ]
     },
     {
@@ -456,8 +466,8 @@
         "google"
       ],
       "metrics": [
-        "18",
-        "13"
+        "20",
+        "15"
       ]
     },
     {
@@ -521,7 +531,7 @@
         "Italy"
       ],
       "metrics": [
-        "17",
+        "18",
         "9"
       ]
     },
@@ -545,6 +555,15 @@
     },
     {
       "dimensions": [
+        "United Kingdom"
+      ],
+      "metrics": [
+        "6",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
         "Germany"
       ],
       "metrics": [
@@ -554,10 +573,10 @@
     },
     {
       "dimensions": [
-        "United Kingdom"
+        "Israel"
       ],
       "metrics": [
-        "5",
+        "4",
         "2"
       ]
     },
@@ -568,15 +587,6 @@
       "metrics": [
         "3",
         "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "Israel"
-      ],
-      "metrics": [
-        "2",
-        "1"
       ]
     },
     {
@@ -608,17 +618,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 59,
-    "users": 37,
-    "pageViews": 102,
-    "avgSessionDuration": 267,
+    "sessions": 63,
+    "users": 39,
+    "pageViews": 111,
+    "avgSessionDuration": 265,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 187,
-    "users": 115,
-    "pageViews": 492,
-    "avgSessionDuration": 786,
+    "sessions": 191,
+    "users": 117,
+    "pageViews": 501,
+    "avgSessionDuration": 775,
     "bounceRate": 0.4
   }
 }

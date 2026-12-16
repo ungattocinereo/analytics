@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-16T00:58:14.750Z",
+  "updatedAt": "2026-12-16T15:52:27.122Z",
   "trend": [
     {
       "dimensions": [
@@ -51,6 +51,16 @@
         "1",
         "1",
         "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261216"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
       ]
     }
   ],
@@ -120,6 +130,15 @@
     },
     {
       "dimensions": [
+        "/es/place/valle-delle-ferriere"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "/greg"
       ],
       "metrics": [
@@ -176,16 +195,16 @@
     },
     {
       "dimensions": [
-        "chatgpt.com"
+        "google"
       ],
       "metrics": [
-        "1",
-        "1"
+        "2",
+        "2"
       ]
     },
     {
       "dimensions": [
-        "google"
+        "chatgpt.com"
       ],
       "metrics": [
         "1",
@@ -220,20 +239,29 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "Spain"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "summary7d": {
-    "sessions": 6,
-    "users": 5,
-    "pageViews": 28,
-    "avgSessionDuration": 304,
-    "bounceRate": 0.2
+    "sessions": 7,
+    "users": 6,
+    "pageViews": 29,
+    "avgSessionDuration": 268,
+    "bounceRate": 0.1
   },
   "summary30d": {
-    "sessions": 12,
-    "users": 9,
-    "pageViews": 58,
-    "avgSessionDuration": 341,
+    "sessions": 13,
+    "users": 10,
+    "pageViews": 59,
+    "avgSessionDuration": 319,
     "bounceRate": 0.2
   }
 }
