@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-16T15:52:26.705Z",
+  "updatedAt": "2026-12-17T11:30:53.417Z",
   "trend": [
     {
       "dimensions": [
@@ -105,6 +105,16 @@
     },
     {
       "dimensions": [
+        "20261216"
+      ],
+      "metrics": [
+        "7",
+        "4",
+        "12"
+      ]
+    },
+    {
+      "dimensions": [
         "20261123"
       ],
       "metrics": [
@@ -195,16 +205,6 @@
     },
     {
       "dimensions": [
-        "20261116"
-      ],
-      "metrics": [
-        "4",
-        "3",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
         "20261202"
       ],
       "metrics": [
@@ -225,12 +225,12 @@
     },
     {
       "dimensions": [
-        "20261216"
+        "20261217"
       ],
       "metrics": [
         "4",
-        "3",
-        "9"
+        "4",
+        "7"
       ]
     },
     {
@@ -320,8 +320,8 @@
         "/ferry-timetables/"
       ],
       "metrics": [
-        "33",
-        "27"
+        "35",
+        "28"
       ]
     },
     {
@@ -329,8 +329,8 @@
         "/timetables/"
       ],
       "metrics": [
-        "18",
-        "15"
+        "19",
+        "16"
       ]
     },
     {
@@ -374,26 +374,8 @@
         "/photoshootings/"
       ],
       "metrics": [
-        "4",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "/book/awesome/"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/parking/"
-      ],
-      "metrics": [
-        "2",
-        "3"
+        "3",
+        "2"
       ]
     },
     {
@@ -449,6 +431,24 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "/contact/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/experience/scooter/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "sources": [
@@ -499,16 +499,16 @@
     },
     {
       "dimensions": [
-        "(not set)"
+        "m.facebook.com"
       ],
       "metrics": [
-        "1",
-        "1"
+        "2",
+        "2"
       ]
     },
     {
       "dimensions": [
-        "m.facebook.com"
+        "(not set)"
       ],
       "metrics": [
         "1",
@@ -555,20 +555,20 @@
     },
     {
       "dimensions": [
-        "United Kingdom"
-      ],
-      "metrics": [
-        "6",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
         "Germany"
       ],
       "metrics": [
         "5",
         "4"
+      ]
+    },
+    {
+      "dimensions": [
+        "United Kingdom"
+      ],
+      "metrics": [
+        "5",
+        "3"
       ]
     },
     {
@@ -591,19 +591,19 @@
     },
     {
       "dimensions": [
-        "Puerto Rico"
+        "Australia"
       ],
       "metrics": [
         "2",
-        "1"
+        "2"
       ]
     },
     {
       "dimensions": [
-        "Australia"
+        "Puerto Rico"
       ],
       "metrics": [
-        "1",
+        "2",
         "1"
       ]
     },
@@ -618,17 +618,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 63,
-    "users": 39,
-    "pageViews": 111,
-    "avgSessionDuration": 265,
+    "sessions": 64,
+    "users": 41,
+    "pageViews": 109,
+    "avgSessionDuration": 282,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 191,
-    "users": 117,
-    "pageViews": 501,
-    "avgSessionDuration": 775,
+    "sessions": 194,
+    "users": 119,
+    "pageViews": 508,
+    "avgSessionDuration": 770,
     "bounceRate": 0.4
   }
 }

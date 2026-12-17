@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-16T15:52:25.242Z",
+  "updatedAt": "2026-12-17T11:30:51.716Z",
   "trend": [
     {
       "dimensions": [
@@ -80,16 +80,6 @@
       "metrics": [
         "16",
         "16",
-        "16"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261116"
-      ],
-      "metrics": [
-        "15",
-        "15",
         "16"
       ]
     },
@@ -262,6 +252,16 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261217"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -276,25 +276,16 @@
     },
     {
       "dimensions": [
-        "/blog/colatura-di-alici-di-cetara"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "/contacts"
       ],
       "metrics": [
-        "2",
-        "2"
+        "3",
+        "3"
       ]
     },
     {
       "dimensions": [
-        "/parking"
+        "/blog/colatura-di-alici-di-cetara"
       ],
       "metrics": [
         "2",
@@ -335,8 +326,8 @@
         "(direct)"
       ],
       "metrics": [
-        "6",
-        "3"
+        "7",
+        "4"
       ]
     },
     {
@@ -344,8 +335,8 @@
         "yandex.ru"
       ],
       "metrics": [
-        "4",
-        "4"
+        "3",
+        "3"
       ]
     },
     {
@@ -381,15 +372,15 @@
   "summary7d": {
     "sessions": 11,
     "users": 8,
-    "pageViews": 14,
-    "avgSessionDuration": 35,
+    "pageViews": 13,
+    "avgSessionDuration": 29,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 238,
-    "users": 172,
-    "pageViews": 587,
-    "avgSessionDuration": 268,
+    "sessions": 224,
+    "users": 158,
+    "pageViews": 572,
+    "avgSessionDuration": 285,
     "bounceRate": 0.7
   }
 }

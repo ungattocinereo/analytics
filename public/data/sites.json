@@ -2,7 +2,7 @@
   "Atrani.ru": {
     "name": "Atrani.ru",
     "propertyId": "properties/353046676",
-    "updatedAt": "2026-12-16T15:52:25.242Z",
+    "updatedAt": "2026-12-17T11:30:51.716Z",
     "trend": [
       {
         "dimensions": [
@@ -81,16 +81,6 @@
         "metrics": [
           "16",
           "16",
-          "16"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261116"
-        ],
-        "metrics": [
-          "15",
-          "15",
           "16"
         ]
       },
@@ -263,6 +253,16 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "20261217"
+        ],
+        "metrics": [
+          "1",
+          "1",
+          "1"
+        ]
       }
     ],
     "topPages": [
@@ -277,25 +277,16 @@
       },
       {
         "dimensions": [
-          "/blog/colatura-di-alici-di-cetara"
-        ],
-        "metrics": [
-          "2",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
           "/contacts"
         ],
         "metrics": [
-          "2",
-          "2"
+          "3",
+          "3"
         ]
       },
       {
         "dimensions": [
-          "/parking"
+          "/blog/colatura-di-alici-di-cetara"
         ],
         "metrics": [
           "2",
@@ -336,8 +327,8 @@
           "(direct)"
         ],
         "metrics": [
-          "6",
-          "3"
+          "7",
+          "4"
         ]
       },
       {
@@ -345,8 +336,8 @@
           "yandex.ru"
         ],
         "metrics": [
-          "4",
-          "4"
+          "3",
+          "3"
         ]
       },
       {
@@ -382,22 +373,22 @@
     "summary7d": {
       "sessions": 11,
       "users": 8,
-      "pageViews": 14,
-      "avgSessionDuration": 35,
+      "pageViews": 13,
+      "avgSessionDuration": 29,
       "bounceRate": 0.4
     },
     "summary30d": {
-      "sessions": 238,
-      "users": 172,
-      "pageViews": 587,
-      "avgSessionDuration": 268,
+      "sessions": 224,
+      "users": 158,
+      "pageViews": 572,
+      "avgSessionDuration": 285,
       "bounceRate": 0.7
     }
   },
   "Cinereo.it": {
     "name": "Cinereo.it",
     "propertyId": "properties/362803366",
-    "updatedAt": "2026-12-16T15:52:26.077Z",
+    "updatedAt": "2026-12-17T11:30:52.188Z",
     "trend": [
       {
         "dimensions": [
@@ -427,16 +418,6 @@
           "2",
           "2",
           "2"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261116"
-        ],
-        "metrics": [
-          "1",
-          "1",
-          "1"
         ]
       },
       {
@@ -478,6 +459,16 @@
           "0",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "20261217"
+        ],
+        "metrics": [
+          "1",
+          "1",
+          "1"
+        ]
       }
     ],
     "topPages": [
@@ -488,15 +479,6 @@
         "metrics": [
           "2",
           "2"
-        ]
-      },
-      {
-        "dimensions": [
-          "/about/"
-        ],
-        "metrics": [
-          "1",
-          "1"
         ]
       },
       {
@@ -530,7 +512,7 @@
       },
       {
         "dimensions": [
-          "ig"
+          "m.facebook.com"
         ],
         "metrics": [
           "1",
@@ -544,17 +526,26 @@
           "Italy"
         ],
         "metrics": [
-          "3",
-          "2"
+          "2",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "United States"
+        ],
+        "metrics": [
+          "1",
+          "1"
         ]
       }
     ],
     "summary7d": {
       "sessions": 3,
       "users": 2,
-      "pageViews": 4,
-      "avgSessionDuration": 52,
-      "bounceRate": 0.3
+      "pageViews": 3,
+      "avgSessionDuration": 47,
+      "bounceRate": 0.7
     },
     "summary30d": {
       "sessions": 13,
@@ -567,7 +558,7 @@
   "amalfi.day": {
     "name": "amalfi.day",
     "propertyId": "properties/306713351",
-    "updatedAt": "2026-12-16T15:52:26.705Z",
+    "updatedAt": "2026-12-17T11:30:53.417Z",
     "trend": [
       {
         "dimensions": [
@@ -671,6 +662,16 @@
       },
       {
         "dimensions": [
+          "20261216"
+        ],
+        "metrics": [
+          "7",
+          "4",
+          "12"
+        ]
+      },
+      {
+        "dimensions": [
           "20261123"
         ],
         "metrics": [
@@ -761,16 +762,6 @@
       },
       {
         "dimensions": [
-          "20261116"
-        ],
-        "metrics": [
-          "4",
-          "3",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
           "20261202"
         ],
         "metrics": [
@@ -791,12 +782,12 @@
       },
       {
         "dimensions": [
-          "20261216"
+          "20261217"
         ],
         "metrics": [
           "4",
-          "3",
-          "9"
+          "4",
+          "7"
         ]
       },
       {
@@ -886,8 +877,8 @@
           "/ferry-timetables/"
         ],
         "metrics": [
-          "33",
-          "27"
+          "35",
+          "28"
         ]
       },
       {
@@ -895,8 +886,8 @@
           "/timetables/"
         ],
         "metrics": [
-          "18",
-          "15"
+          "19",
+          "16"
         ]
       },
       {
@@ -940,26 +931,8 @@
           "/photoshootings/"
         ],
         "metrics": [
-          "4",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
-          "/book/awesome/"
-        ],
-        "metrics": [
-          "2",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
-          "/parking/"
-        ],
-        "metrics": [
-          "2",
-          "3"
+          "3",
+          "2"
         ]
       },
       {
@@ -1015,6 +988,24 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "/contact/"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/experience/scooter/"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
       }
     ],
     "sources": [
@@ -1065,16 +1056,16 @@
       },
       {
         "dimensions": [
-          "(not set)"
+          "m.facebook.com"
         ],
         "metrics": [
-          "1",
-          "1"
+          "2",
+          "2"
         ]
       },
       {
         "dimensions": [
-          "m.facebook.com"
+          "(not set)"
         ],
         "metrics": [
           "1",
@@ -1121,20 +1112,20 @@
       },
       {
         "dimensions": [
-          "United Kingdom"
-        ],
-        "metrics": [
-          "6",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
           "Germany"
         ],
         "metrics": [
           "5",
           "4"
+        ]
+      },
+      {
+        "dimensions": [
+          "United Kingdom"
+        ],
+        "metrics": [
+          "5",
+          "3"
         ]
       },
       {
@@ -1157,19 +1148,19 @@
       },
       {
         "dimensions": [
-          "Puerto Rico"
+          "Australia"
         ],
         "metrics": [
           "2",
-          "1"
+          "2"
         ]
       },
       {
         "dimensions": [
-          "Australia"
+          "Puerto Rico"
         ],
         "metrics": [
-          "1",
+          "2",
           "1"
         ]
       },
@@ -1184,24 +1175,24 @@
       }
     ],
     "summary7d": {
-      "sessions": 63,
-      "users": 39,
-      "pageViews": 111,
-      "avgSessionDuration": 265,
+      "sessions": 64,
+      "users": 41,
+      "pageViews": 109,
+      "avgSessionDuration": 282,
       "bounceRate": 0.5
     },
     "summary30d": {
-      "sessions": 191,
-      "users": 117,
-      "pageViews": 501,
-      "avgSessionDuration": 775,
+      "sessions": 194,
+      "users": 119,
+      "pageViews": 508,
+      "avgSessionDuration": 770,
       "bounceRate": 0.4
     }
   },
   "guide.amalfi.day": {
     "name": "guide.amalfi.day",
     "propertyId": "properties/533587112",
-    "updatedAt": "2026-12-16T15:52:27.122Z",
+    "updatedAt": "2026-12-17T11:30:53.951Z",
     "trend": [
       {
         "dimensions": [
@@ -1468,7 +1459,7 @@
   "find.amalfi.day": {
     "name": "find.amalfi.day",
     "propertyId": "properties/531159837",
-    "updatedAt": "2026-12-16T15:52:27.586Z",
+    "updatedAt": "2026-12-17T11:30:54.706Z",
     "trend": [
       {
         "dimensions": [
@@ -1478,6 +1469,16 @@
           "4",
           "4",
           "4"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261216"
+        ],
+        "metrics": [
+          "3",
+          "3",
+          "3"
         ]
       },
       {
@@ -1609,6 +1610,16 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "20261217"
+        ],
+        "metrics": [
+          "1",
+          "0",
+          "1"
+        ]
       }
     ],
     "topPages": [
@@ -1617,13 +1628,13 @@
           "/"
         ],
         "metrics": [
-          "6",
-          "4"
+          "8",
+          "6"
         ]
       },
       {
         "dimensions": [
-          "/a/"
+          "/route/amalfi-house.html"
         ],
         "metrics": [
           "1",
@@ -1646,43 +1657,43 @@
           "(direct)"
         ],
         "metrics": [
-          "6",
-          "6"
+          "8",
+          "7"
         ]
       }
     ],
     "countries": [
       {
         "dimensions": [
-          "United States"
+          "India"
         ],
         "metrics": [
-          "5",
-          "5"
+          "4",
+          "4"
         ]
       },
       {
         "dimensions": [
-          "India"
+          "United States"
         ],
         "metrics": [
-          "1",
-          "1"
+          "4",
+          "3"
         ]
       }
     ],
     "summary7d": {
-      "sessions": 6,
-      "users": 6,
-      "pageViews": 8,
-      "avgSessionDuration": 18,
-      "bounceRate": 0.3
+      "sessions": 8,
+      "users": 7,
+      "pageViews": 10,
+      "avgSessionDuration": 9,
+      "bounceRate": 0.8
     },
     "summary30d": {
-      "sessions": 22,
-      "users": 18,
-      "pageViews": 23,
-      "avgSessionDuration": 5,
+      "sessions": 26,
+      "users": 21,
+      "pageViews": 27,
+      "avgSessionDuration": 4,
       "bounceRate": 0.8
     }
   }
