@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-17T11:30:53.417Z",
+  "updatedAt": "2026-12-18T11:01:59.460Z",
   "trend": [
     {
       "dimensions": [
@@ -11,16 +11,6 @@
         "17",
         "9",
         "27"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261117"
-      ],
-      "metrics": [
-        "15",
-        "9",
-        "152"
       ]
     },
     {
@@ -155,6 +145,16 @@
     },
     {
       "dimensions": [
+        "20261217"
+      ],
+      "metrics": [
+        "6",
+        "6",
+        "10"
+      ]
+    },
+    {
+      "dimensions": [
         "20261119"
       ],
       "metrics": [
@@ -221,16 +221,6 @@
         "4",
         "4",
         "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261217"
-      ],
-      "metrics": [
-        "4",
-        "4",
-        "7"
       ]
     },
     {
@@ -321,16 +311,7 @@
       ],
       "metrics": [
         "35",
-        "28"
-      ]
-    },
-    {
-      "dimensions": [
-        "/timetables/"
-      ],
-      "metrics": [
-        "19",
-        "16"
+        "29"
       ]
     },
     {
@@ -344,20 +325,11 @@
     },
     {
       "dimensions": [
-        "/apartments/"
+        "/timetables/"
       ],
       "metrics": [
-        "5",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/proposal-photographer/"
-      ],
-      "metrics": [
-        "5",
-        "3"
+        "16",
+        "13"
       ]
     },
     {
@@ -371,7 +343,25 @@
     },
     {
       "dimensions": [
+        "/apartments/"
+      ],
+      "metrics": [
+        "4",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "/photoshootings/"
+      ],
+      "metrics": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/proposal-photographer/"
       ],
       "metrics": [
         "3",
@@ -457,8 +447,8 @@
         "(direct)"
       ],
       "metrics": [
-        "20",
-        "9"
+        "19",
+        "8"
       ]
     },
     {
@@ -466,8 +456,8 @@
         "google"
       ],
       "metrics": [
-        "20",
-        "15"
+        "19",
+        "14"
       ]
     },
     {
@@ -484,8 +474,8 @@
         "yahoo"
       ],
       "metrics": [
-        "5",
-        "2"
+        "3",
+        "1"
       ]
     },
     {
@@ -531,8 +521,8 @@
         "Italy"
       ],
       "metrics": [
-        "18",
-        "9"
+        "16",
+        "8"
       ]
     },
     {
@@ -591,15 +581,6 @@
     },
     {
       "dimensions": [
-        "Australia"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "Puerto Rico"
       ],
       "metrics": [
@@ -609,7 +590,16 @@
     },
     {
       "dimensions": [
-        "Colombia"
+        "Romania"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Australia"
       ],
       "metrics": [
         "1",
@@ -618,17 +608,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 64,
-    "users": 41,
-    "pageViews": 109,
-    "avgSessionDuration": 282,
+    "sessions": 60,
+    "users": 38,
+    "pageViews": 103,
+    "avgSessionDuration": 253,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 194,
-    "users": 119,
-    "pageViews": 508,
-    "avgSessionDuration": 770,
+    "sessions": 182,
+    "users": 116,
+    "pageViews": 359,
+    "avgSessionDuration": 718,
     "bounceRate": 0.4
   }
 }

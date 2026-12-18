@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-17T11:30:51.716Z",
+  "updatedAt": "2026-12-18T11:01:58.403Z",
   "trend": [
     {
       "dimensions": [
@@ -61,16 +61,6 @@
         "17",
         "16",
         "16"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261117"
-      ],
-      "metrics": [
-        "16",
-        "16",
-        "19"
       ]
     },
     {
@@ -165,6 +155,16 @@
     },
     {
       "dimensions": [
+        "20261217"
+      ],
+      "metrics": [
+        "4",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
         "20261128"
       ],
       "metrics": [
@@ -252,16 +252,6 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "20261217"
-      ],
-      "metrics": [
-        "1",
-        "1",
-        "1"
-      ]
     }
   ],
   "topPages": [
@@ -294,7 +284,25 @@
     },
     {
       "dimensions": [
+        "/blog/positano-steibek"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "/blog/10-faktov-o-kampanii-ot-samogho-malienkogho-ghorodka-italii-do-posliedniegho-izvierzhieniia-viezuviia"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/indiana-jones-napoletano-v-atrani-ghrot-mazaniello-i-sviatilishchie-santa-mariia-diel-bando"
       ],
       "metrics": [
         "1",
@@ -309,15 +317,6 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "/blog/ti-voglio-bene-kak-na-iughie-italii-ghovoriat-o-liubvi-biez-pafosa"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "sources": [
@@ -326,7 +325,7 @@
         "(direct)"
       ],
       "metrics": [
-        "7",
+        "8",
         "4"
       ]
     },
@@ -344,7 +343,7 @@
         "google"
       ],
       "metrics": [
-        "1",
+        "2",
         "1"
       ]
     }
@@ -355,8 +354,8 @@
         "Russia"
       ],
       "metrics": [
-        "8",
-        "7"
+        "7",
+        "6"
       ]
     },
     {
@@ -364,23 +363,23 @@
         "Italy"
       ],
       "metrics": [
-        "3",
-        "1"
+        "6",
+        "2"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 11,
+    "sessions": 13,
     "users": 8,
-    "pageViews": 13,
-    "avgSessionDuration": 29,
-    "bounceRate": 0.4
+    "pageViews": 15,
+    "avgSessionDuration": 149,
+    "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 224,
-    "users": 158,
-    "pageViews": 572,
-    "avgSessionDuration": 285,
+    "sessions": 211,
+    "users": 143,
+    "pageViews": 556,
+    "avgSessionDuration": 310,
     "bounceRate": 0.7
   }
 }

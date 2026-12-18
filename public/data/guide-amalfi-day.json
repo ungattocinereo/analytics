@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-17T11:30:53.951Z",
+  "updatedAt": "2026-12-18T11:02:00.198Z",
   "trend": [
     {
       "dimensions": [
@@ -67,61 +67,7 @@
   "topPages": [
     {
       "dimensions": [
-        "/"
-      ],
-      "metrics": [
-        "6",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "/places"
-      ],
-      "metrics": [
-        "5",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "/list"
-      ],
-      "metrics": [
-        "4",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "/days"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "/es/place/la-rua-pizze-e-delizie-amalfi"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/place/il-birecto-atrani"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/place/le-palme-atrani"
       ],
       "metrics": [
         "2",
@@ -136,63 +82,9 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "/greg"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/info"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/place/al-valico-di-chiunzi-tramonti"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/place/church-of-saint-mary-magdalene"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/ru"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "sources": [
-    {
-      "dimensions": [
-        "(direct)"
-      ],
-      "metrics": [
-        "4",
-        "3"
-      ]
-    },
     {
       "dimensions": [
         "google"
@@ -201,36 +93,9 @@
         "2",
         "2"
       ]
-    },
-    {
-      "dimensions": [
-        "chatgpt.com"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "countries": [
-    {
-      "dimensions": [
-        "Russia"
-      ],
-      "metrics": [
-        "4",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "Germany"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
     {
       "dimensions": [
         "Netherlands"
@@ -251,11 +116,11 @@
     }
   ],
   "summary7d": {
-    "sessions": 7,
-    "users": 6,
-    "pageViews": 29,
-    "avgSessionDuration": 268,
-    "bounceRate": 0.1
+    "sessions": 2,
+    "users": 2,
+    "pageViews": 3,
+    "avgSessionDuration": 364,
+    "bounceRate": 0
   },
   "summary30d": {
     "sessions": 13,
