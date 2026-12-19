@@ -1,18 +1,8 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-18T11:01:59.460Z",
+  "updatedAt": "2026-12-19T10:32:07.951Z",
   "trend": [
-    {
-      "dimensions": [
-        "20261118"
-      ],
-      "metrics": [
-        "17",
-        "9",
-        "27"
-      ]
-    },
     {
       "dimensions": [
         "20261211"
@@ -302,6 +292,26 @@
         "1",
         "2"
       ]
+    },
+    {
+      "dimensions": [
+        "20261218"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261219"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -310,17 +320,8 @@
         "/ferry-timetables/"
       ],
       "metrics": [
-        "35",
-        "29"
-      ]
-    },
-    {
-      "dimensions": [
-        "/"
-      ],
-      "metrics": [
-        "17",
-        "15"
+        "27",
+        "22"
       ]
     },
     {
@@ -328,8 +329,17 @@
         "/timetables/"
       ],
       "metrics": [
-        "16",
-        "13"
+        "14",
+        "12"
+      ]
+    },
+    {
+      "dimensions": [
+        "/"
+      ],
+      "metrics": [
+        "6",
+        "6"
       ]
     },
     {
@@ -337,8 +347,8 @@
         "/photoshootings/regan-tay-ravello/"
       ],
       "metrics": [
-        "5",
-        "4"
+        "4",
+        "3"
       ]
     },
     {
@@ -346,61 +356,7 @@
         "/apartments/"
       ],
       "metrics": [
-        "4",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/"
-      ],
-      "metrics": [
         "3",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/proposal-photographer/"
-      ],
-      "metrics": [
-        "3",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/solo-photoshoot/"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/admin/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/beaches/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/"
-      ],
-      "metrics": [
-        "1",
         "1"
       ]
     },
@@ -415,7 +371,7 @@
     },
     {
       "dimensions": [
-        "/blog/amalfis-scala-santa-caterina-reopens-above-the-port/"
+        "/blog/metro-del-mare-is-back-amalfi-coast-to-cilento-by-sea/"
       ],
       "metrics": [
         "1",
@@ -433,7 +389,34 @@
     },
     {
       "dimensions": [
-        "/experience/scooter/"
+        "/parking/"
+      ],
+      "metrics": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/couple-photoshoot/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/ravello-photographer/"
       ],
       "metrics": [
         "1",
@@ -442,15 +425,6 @@
     }
   ],
   "sources": [
-    {
-      "dimensions": [
-        "(direct)"
-      ],
-      "metrics": [
-        "19",
-        "8"
-      ]
-    },
     {
       "dimensions": [
         "google"
@@ -462,20 +436,20 @@
     },
     {
       "dimensions": [
-        "chatgpt.com"
+        "(direct)"
       ],
       "metrics": [
-        "13",
-        "10"
+        "11",
+        "5"
       ]
     },
     {
       "dimensions": [
-        "yahoo"
+        "chatgpt.com"
       ],
       "metrics": [
-        "3",
-        "1"
+        "11",
+        "9"
       ]
     },
     {
@@ -498,7 +472,7 @@
     },
     {
       "dimensions": [
-        "(not set)"
+        "facebook.com"
       ],
       "metrics": [
         "1",
@@ -513,27 +487,18 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "yahoo"
+      ],
+      "metrics": [
+        "1",
+        "0"
+      ]
     }
   ],
   "countries": [
-    {
-      "dimensions": [
-        "Italy"
-      ],
-      "metrics": [
-        "16",
-        "8"
-      ]
-    },
-    {
-      "dimensions": [
-        "United States"
-      ],
-      "metrics": [
-        "10",
-        "8"
-      ]
-    },
     {
       "dimensions": [
         "Brazil"
@@ -545,11 +510,29 @@
     },
     {
       "dimensions": [
+        "United States"
+      ],
+      "metrics": [
+        "8",
+        "7"
+      ]
+    },
+    {
+      "dimensions": [
+        "Italy"
+      ],
+      "metrics": [
+        "7",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
         "Germany"
       ],
       "metrics": [
-        "5",
-        "4"
+        "6",
+        "5"
       ]
     },
     {
@@ -566,7 +549,7 @@
         "Israel"
       ],
       "metrics": [
-        "4",
+        "3",
         "2"
       ]
     },
@@ -577,15 +560,6 @@
       "metrics": [
         "3",
         "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "Puerto Rico"
-      ],
-      "metrics": [
-        "2",
-        "1"
       ]
     },
     {
@@ -605,20 +579,29 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "Finland"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "summary7d": {
-    "sessions": 60,
-    "users": 38,
-    "pageViews": 103,
-    "avgSessionDuration": 253,
+    "sessions": 48,
+    "users": 34,
+    "pageViews": 61,
+    "avgSessionDuration": 201,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 182,
-    "users": 116,
-    "pageViews": 359,
-    "avgSessionDuration": 718,
+    "sessions": 167,
+    "users": 113,
+    "pageViews": 334,
+    "avgSessionDuration": 319,
     "bounceRate": 0.4
   }
 }

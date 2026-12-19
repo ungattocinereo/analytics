@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-18T11:01:58.403Z",
+  "updatedAt": "2026-12-19T10:32:06.678Z",
   "trend": [
     {
       "dimensions": [
@@ -41,16 +41,6 @@
         "18",
         "12",
         "147"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261118"
-      ],
-      "metrics": [
-        "17",
-        "17",
-        "17"
       ]
     },
     {
@@ -260,16 +250,7 @@
         "/"
       ],
       "metrics": [
-        "5",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "/contacts"
-      ],
-      "metrics": [
-        "3",
+        "4",
         "3"
       ]
     },
@@ -293,11 +274,11 @@
     },
     {
       "dimensions": [
-        "/blog/10-faktov-o-kampanii-ot-samogho-malienkogho-ghorodka-italii-do-posliedniegho-izvierzhieniia-viezuviia"
+        "/contacts"
       ],
       "metrics": [
-        "1",
-        "1"
+        "2",
+        "2"
       ]
     },
     {
@@ -325,16 +306,7 @@
         "(direct)"
       ],
       "metrics": [
-        "8",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "yandex.ru"
-      ],
-      "metrics": [
-        "3",
+        "6",
         "3"
       ]
     },
@@ -346,18 +318,18 @@
         "2",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "yandex.ru"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
     }
   ],
   "countries": [
-    {
-      "dimensions": [
-        "Russia"
-      ],
-      "metrics": [
-        "7",
-        "6"
-      ]
-    },
     {
       "dimensions": [
         "Italy"
@@ -366,20 +338,29 @@
         "6",
         "2"
       ]
+    },
+    {
+      "dimensions": [
+        "Russia"
+      ],
+      "metrics": [
+        "4",
+        "4"
+      ]
     }
   ],
   "summary7d": {
-    "sessions": 13,
-    "users": 8,
-    "pageViews": 15,
-    "avgSessionDuration": 149,
+    "sessions": 10,
+    "users": 6,
+    "pageViews": 12,
+    "avgSessionDuration": 185,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 211,
-    "users": 143,
-    "pageViews": 556,
-    "avgSessionDuration": 310,
-    "bounceRate": 0.7
+    "sessions": 194,
+    "users": 126,
+    "pageViews": 539,
+    "avgSessionDuration": 337,
+    "bounceRate": 0.6
   }
 }

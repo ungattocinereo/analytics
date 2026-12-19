@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-18T11:02:00.198Z",
+  "updatedAt": "2026-12-19T10:32:08.487Z",
   "trend": [
     {
       "dimensions": [
@@ -21,6 +21,26 @@
         "4",
         "3",
         "22"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261218"
+      ],
+      "metrics": [
+        "3",
+        "2",
+        "9"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261219"
+      ],
+      "metrics": [
+        "2",
+        "0",
+        "2"
       ]
     },
     {
@@ -67,6 +87,24 @@
   "topPages": [
     {
       "dimensions": [
+        "/"
+      ],
+      "metrics": [
+        "7",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "/days"
+      ],
+      "metrics": [
+        "4",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
         "/es/place/la-rua-pizze-e-delizie-amalfi"
       ],
       "metrics": [
@@ -87,6 +125,15 @@
   "sources": [
     {
       "dimensions": [
+        "(direct)"
+      ],
+      "metrics": [
+        "5",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "google"
       ],
       "metrics": [
@@ -96,6 +143,15 @@
     }
   ],
   "countries": [
+    {
+      "dimensions": [
+        "Italy"
+      ],
+      "metrics": [
+        "5",
+        "2"
+      ]
+    },
     {
       "dimensions": [
         "Netherlands"
@@ -116,17 +172,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 2,
-    "users": 2,
-    "pageViews": 3,
-    "avgSessionDuration": 364,
-    "bounceRate": 0
+    "sessions": 7,
+    "users": 4,
+    "pageViews": 14,
+    "avgSessionDuration": 304,
+    "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 13,
-    "users": 10,
-    "pageViews": 59,
-    "avgSessionDuration": 319,
-    "bounceRate": 0.2
+    "sessions": 18,
+    "users": 11,
+    "pageViews": 70,
+    "avgSessionDuration": 308,
+    "bounceRate": 0.3
   }
 }
