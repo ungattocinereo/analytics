@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-19T10:32:07.951Z",
+  "updatedAt": "2026-12-20T10:40:38.076Z",
   "trend": [
     {
       "dimensions": [
@@ -145,16 +145,6 @@
     },
     {
       "dimensions": [
-        "20261119"
-      ],
-      "metrics": [
-        "5",
-        "5",
-        "10"
-      ]
-    },
-    {
-      "dimensions": [
         "20261125"
       ],
       "metrics": [
@@ -265,6 +255,16 @@
     },
     {
       "dimensions": [
+        "20261220"
+      ],
+      "metrics": [
+        "3",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "20261122"
       ],
       "metrics": [
@@ -280,6 +280,16 @@
       "metrics": [
         "2",
         "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261219"
+      ],
+      "metrics": [
+        "2",
+        "1",
         "2"
       ]
     },
@@ -302,16 +312,6 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "20261219"
-      ],
-      "metrics": [
-        "1",
-        "1",
-        "1"
-      ]
     }
   ],
   "topPages": [
@@ -320,8 +320,8 @@
         "/ferry-timetables/"
       ],
       "metrics": [
-        "27",
-        "22"
+        "21",
+        "17"
       ]
     },
     {
@@ -329,8 +329,8 @@
         "/timetables/"
       ],
       "metrics": [
-        "14",
-        "12"
+        "10",
+        "8"
       ]
     },
     {
@@ -338,8 +338,8 @@
         "/"
       ],
       "metrics": [
-        "6",
-        "6"
+        "7",
+        "7"
       ]
     },
     {
@@ -362,11 +362,11 @@
     },
     {
       "dimensions": [
-        "/blog/amalfi-coast-launches-metro-style-bus-network/"
+        "/photoshootings/"
       ],
       "metrics": [
-        "1",
-        "1"
+        "2",
+        "2"
       ]
     },
     {
@@ -398,15 +398,6 @@
     },
     {
       "dimensions": [
-        "/photoshootings/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "/photoshootings/couple-photoshoot/"
       ],
       "metrics": [
@@ -430,17 +421,8 @@
         "google"
       ],
       "metrics": [
-        "19",
-        "14"
-      ]
-    },
-    {
-      "dimensions": [
-        "(direct)"
-      ],
-      "metrics": [
-        "11",
-        "5"
+        "15",
+        "11"
       ]
     },
     {
@@ -448,13 +430,31 @@
         "chatgpt.com"
       ],
       "metrics": [
-        "11",
-        "9"
+        "10",
+        "8"
+      ]
+    },
+    {
+      "dimensions": [
+        "(direct)"
+      ],
+      "metrics": [
+        "8",
+        "4"
       ]
     },
     {
       "dimensions": [
         "bing"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "facebook.com"
       ],
       "metrics": [
         "2",
@@ -472,24 +472,6 @@
     },
     {
       "dimensions": [
-        "facebook.com"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "uk.search.yahoo.com"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "yahoo"
       ],
       "metrics": [
@@ -501,20 +483,11 @@
   "countries": [
     {
       "dimensions": [
-        "Brazil"
-      ],
-      "metrics": [
-        "8",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
         "United States"
       ],
       "metrics": [
-        "8",
-        "7"
+        "9",
+        "8"
       ]
     },
     {
@@ -522,7 +495,7 @@
         "Italy"
       ],
       "metrics": [
-        "7",
+        "8",
         "4"
       ]
     },
@@ -537,11 +510,11 @@
     },
     {
       "dimensions": [
-        "United Kingdom"
+        "Brazil"
       ],
       "metrics": [
-        "5",
-        "3"
+        "4",
+        "2"
       ]
     },
     {
@@ -558,17 +531,17 @@
         "Japan"
       ],
       "metrics": [
-        "3",
-        "2"
+        "2",
+        "1"
       ]
     },
     {
       "dimensions": [
-        "Romania"
+        "United Kingdom"
       ],
       "metrics": [
         "2",
-        "2"
+        "1"
       ]
     },
     {
@@ -588,20 +561,29 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "France"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "summary7d": {
-    "sessions": 48,
-    "users": 34,
-    "pageViews": 61,
-    "avgSessionDuration": 201,
-    "bounceRate": 0.5
+    "sessions": 40,
+    "users": 29,
+    "pageViews": 52,
+    "avgSessionDuration": 217,
+    "bounceRate": 0.6
   },
   "summary30d": {
-    "sessions": 167,
-    "users": 113,
-    "pageViews": 334,
-    "avgSessionDuration": 319,
+    "sessions": 166,
+    "users": 111,
+    "pageViews": 327,
+    "avgSessionDuration": 316,
     "bounceRate": 0.4
   }
 }

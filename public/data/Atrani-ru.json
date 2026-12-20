@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-19T10:32:06.678Z",
+  "updatedAt": "2026-12-20T10:40:36.817Z",
   "trend": [
     {
       "dimensions": [
@@ -11,16 +11,6 @@
         "32",
         "26",
         "73"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261119"
-      ],
-      "metrics": [
-        "23",
-        "18",
-        "57"
       ]
     },
     {
@@ -205,6 +195,16 @@
     },
     {
       "dimensions": [
+        "20261219"
+      ],
+      "metrics": [
+        "2",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "20261127"
       ],
       "metrics": [
@@ -247,24 +247,6 @@
   "topPages": [
     {
       "dimensions": [
-        "/"
-      ],
-      "metrics": [
-        "4",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/colatura-di-alici-di-cetara"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "/blog/positano-steibek"
       ],
       "metrics": [
@@ -298,6 +280,15 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "/transport"
+      ],
+      "metrics": [
+        "1",
+        "2"
+      ]
     }
   ],
   "sources": [
@@ -306,8 +297,17 @@
         "(direct)"
       ],
       "metrics": [
-        "6",
-        "3"
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "yandex.ru"
+      ],
+      "metrics": [
+        "3",
+        "2"
       ]
     },
     {
@@ -318,49 +318,40 @@
         "2",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "yandex.ru"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
     }
   ],
   "countries": [
     {
       "dimensions": [
-        "Italy"
+        "Russia"
       ],
       "metrics": [
-        "6",
-        "2"
+        "5",
+        "4"
       ]
     },
     {
       "dimensions": [
-        "Russia"
+        "Italy"
       ],
       "metrics": [
-        "4",
-        "4"
+        "3",
+        "1"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 10,
-    "users": 6,
-    "pageViews": 12,
-    "avgSessionDuration": 185,
+    "sessions": 8,
+    "users": 5,
+    "pageViews": 7,
+    "avgSessionDuration": 254,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 194,
-    "users": 126,
-    "pageViews": 539,
-    "avgSessionDuration": 337,
+    "sessions": 173,
+    "users": 111,
+    "pageViews": 483,
+    "avgSessionDuration": 328,
     "bounceRate": 0.6
   }
 }
