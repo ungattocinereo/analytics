@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-20T10:40:38.076Z",
+  "updatedAt": "2026-12-21T12:47:04.502Z",
   "trend": [
     {
       "dimensions": [
@@ -51,6 +51,16 @@
         "8",
         "4",
         "56"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261220"
+      ],
+      "metrics": [
+        "8",
+        "6",
+        "7"
       ]
     },
     {
@@ -205,16 +215,6 @@
     },
     {
       "dimensions": [
-        "20261120"
-      ],
-      "metrics": [
-        "3",
-        "3",
-        "8"
-      ]
-    },
-    {
-      "dimensions": [
         "20261126"
       ],
       "metrics": [
@@ -251,16 +251,6 @@
         "3",
         "3",
         "5"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261220"
-      ],
-      "metrics": [
-        "3",
-        "2",
-        "2"
       ]
     },
     {
@@ -320,8 +310,8 @@
         "/ferry-timetables/"
       ],
       "metrics": [
-        "21",
-        "17"
+        "12",
+        "10"
       ]
     },
     {
@@ -329,8 +319,8 @@
         "/timetables/"
       ],
       "metrics": [
-        "10",
-        "8"
+        "8",
+        "7"
       ]
     },
     {
@@ -338,8 +328,8 @@
         "/"
       ],
       "metrics": [
-        "7",
-        "7"
+        "5",
+        "5"
       ]
     },
     {
@@ -358,6 +348,15 @@
       "metrics": [
         "3",
         "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/why-silver-moon-and-mar-di-cobalto-are-closed-in-amalfi/"
+      ],
+      "metrics": [
+        "3",
+        "3"
       ]
     },
     {
@@ -421,17 +420,8 @@
         "google"
       ],
       "metrics": [
-        "15",
-        "11"
-      ]
-    },
-    {
-      "dimensions": [
-        "chatgpt.com"
-      ],
-      "metrics": [
-        "10",
-        "8"
+        "12",
+        "9"
       ]
     },
     {
@@ -439,17 +429,17 @@
         "(direct)"
       ],
       "metrics": [
-        "8",
-        "4"
+        "6",
+        "2"
       ]
     },
     {
       "dimensions": [
-        "bing"
+        "chatgpt.com"
       ],
       "metrics": [
-        "2",
-        "2"
+        "6",
+        "6"
       ]
     },
     {
@@ -457,8 +447,35 @@
         "facebook.com"
       ],
       "metrics": [
-        "2",
-        "2"
+        "4",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
+        "ar.search.yahoo.com"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "bing"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "lm.facebook.com"
+      ],
+      "metrics": [
+        "1",
+        "1"
       ]
     },
     {
@@ -466,8 +483,8 @@
         "m.facebook.com"
       ],
       "metrics": [
-        "2",
-        "2"
+        "1",
+        "1"
       ]
     },
     {
@@ -487,7 +504,7 @@
       ],
       "metrics": [
         "9",
-        "8"
+        "7"
       ]
     },
     {
@@ -495,7 +512,7 @@
         "Italy"
       ],
       "metrics": [
-        "8",
+        "7",
         "4"
       ]
     },
@@ -504,17 +521,8 @@
         "Germany"
       ],
       "metrics": [
-        "6",
-        "5"
-      ]
-    },
-    {
-      "dimensions": [
-        "Brazil"
-      ],
-      "metrics": [
-        "4",
-        "2"
+        "5",
+        "4"
       ]
     },
     {
@@ -528,19 +536,19 @@
     },
     {
       "dimensions": [
-        "Japan"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "United Kingdom"
       ],
       "metrics": [
         "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Argentina"
+      ],
+      "metrics": [
+        "1",
         "1"
       ]
     },
@@ -551,6 +559,15 @@
       "metrics": [
         "1",
         "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "Brazil"
+      ],
+      "metrics": [
+        "1",
+        "0"
       ]
     },
     {
@@ -573,17 +590,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 40,
-    "users": 29,
-    "pageViews": 52,
-    "avgSessionDuration": 217,
-    "bounceRate": 0.6
+    "sessions": 33,
+    "users": 25,
+    "pageViews": 42,
+    "avgSessionDuration": 161,
+    "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 166,
-    "users": 111,
-    "pageViews": 327,
-    "avgSessionDuration": 316,
+    "sessions": 168,
+    "users": 113,
+    "pageViews": 324,
+    "avgSessionDuration": 311,
     "bounceRate": 0.4
   }
 }

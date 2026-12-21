@@ -2,7 +2,7 @@
   "Atrani.ru": {
     "name": "Atrani.ru",
     "propertyId": "properties/353046676",
-    "updatedAt": "2026-12-20T10:40:36.817Z",
+    "updatedAt": "2026-12-21T12:47:03.421Z",
     "trend": [
       {
         "dimensions": [
@@ -32,16 +32,6 @@
           "18",
           "12",
           "147"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261120"
-        ],
-        "metrics": [
-          "17",
-          "16",
-          "16"
         ]
       },
       {
@@ -243,21 +233,31 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "20261220"
+        ],
+        "metrics": [
+          "1",
+          "1",
+          "1"
+        ]
       }
     ],
     "topPages": [
       {
         "dimensions": [
-          "/blog/positano-steibek"
+          "/contacts"
         ],
         "metrics": [
-          "2",
-          "2"
+          "3",
+          "3"
         ]
       },
       {
         "dimensions": [
-          "/contacts"
+          "/blog/positano-steibek"
         ],
         "metrics": [
           "2",
@@ -298,8 +298,8 @@
           "(direct)"
         ],
         "metrics": [
-          "3",
-          "2"
+          "4",
+          "3"
         ]
       },
       {
@@ -327,8 +327,8 @@
           "Russia"
         ],
         "metrics": [
-          "5",
-          "4"
+          "6",
+          "5"
         ]
       },
       {
@@ -342,24 +342,24 @@
       }
     ],
     "summary7d": {
-      "sessions": 8,
-      "users": 5,
-      "pageViews": 7,
-      "avgSessionDuration": 254,
-      "bounceRate": 0.5
+      "sessions": 9,
+      "users": 6,
+      "pageViews": 8,
+      "avgSessionDuration": 229,
+      "bounceRate": 0.4
     },
     "summary30d": {
-      "sessions": 173,
-      "users": 111,
-      "pageViews": 483,
-      "avgSessionDuration": 328,
+      "sessions": 157,
+      "users": 96,
+      "pageViews": 468,
+      "avgSessionDuration": 361,
       "bounceRate": 0.6
     }
   },
   "Cinereo.it": {
     "name": "Cinereo.it",
     "propertyId": "properties/362803366",
-    "updatedAt": "2026-12-20T10:40:37.531Z",
+    "updatedAt": "2026-12-21T12:47:04.000Z",
     "trend": [
       {
         "dimensions": [
@@ -438,21 +438,12 @@
           "/"
         ],
         "metrics": [
-          "2",
-          "2"
+          "1",
+          "1"
         ]
       }
     ],
     "sources": [
-      {
-        "dimensions": [
-          "(direct)"
-        ],
-        "metrics": [
-          "1",
-          "0"
-        ]
-      },
       {
         "dimensions": [
           "m.facebook.com"
@@ -466,15 +457,6 @@
     "countries": [
       {
         "dimensions": [
-          "Italy"
-        ],
-        "metrics": [
-          "1",
-          "0"
-        ]
-      },
-      {
-        "dimensions": [
           "United States"
         ],
         "metrics": [
@@ -484,9 +466,9 @@
       }
     ],
     "summary7d": {
-      "sessions": 2,
+      "sessions": 1,
       "users": 1,
-      "pageViews": 2,
+      "pageViews": 1,
       "avgSessionDuration": 0,
       "bounceRate": 1
     },
@@ -501,7 +483,7 @@
   "amalfi.day": {
     "name": "amalfi.day",
     "propertyId": "properties/306713351",
-    "updatedAt": "2026-12-20T10:40:38.076Z",
+    "updatedAt": "2026-12-21T12:47:04.502Z",
     "trend": [
       {
         "dimensions": [
@@ -551,6 +533,16 @@
           "8",
           "4",
           "56"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261220"
+        ],
+        "metrics": [
+          "8",
+          "6",
+          "7"
         ]
       },
       {
@@ -705,16 +697,6 @@
       },
       {
         "dimensions": [
-          "20261120"
-        ],
-        "metrics": [
-          "3",
-          "3",
-          "8"
-        ]
-      },
-      {
-        "dimensions": [
           "20261126"
         ],
         "metrics": [
@@ -751,16 +733,6 @@
           "3",
           "3",
           "5"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261220"
-        ],
-        "metrics": [
-          "3",
-          "2",
-          "2"
         ]
       },
       {
@@ -820,8 +792,8 @@
           "/ferry-timetables/"
         ],
         "metrics": [
-          "21",
-          "17"
+          "12",
+          "10"
         ]
       },
       {
@@ -829,8 +801,8 @@
           "/timetables/"
         ],
         "metrics": [
-          "10",
-          "8"
+          "8",
+          "7"
         ]
       },
       {
@@ -838,8 +810,8 @@
           "/"
         ],
         "metrics": [
-          "7",
-          "7"
+          "5",
+          "5"
         ]
       },
       {
@@ -858,6 +830,15 @@
         "metrics": [
           "3",
           "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/blog/why-silver-moon-and-mar-di-cobalto-are-closed-in-amalfi/"
+        ],
+        "metrics": [
+          "3",
+          "3"
         ]
       },
       {
@@ -921,17 +902,8 @@
           "google"
         ],
         "metrics": [
-          "15",
-          "11"
-        ]
-      },
-      {
-        "dimensions": [
-          "chatgpt.com"
-        ],
-        "metrics": [
-          "10",
-          "8"
+          "12",
+          "9"
         ]
       },
       {
@@ -939,17 +911,17 @@
           "(direct)"
         ],
         "metrics": [
-          "8",
-          "4"
+          "6",
+          "2"
         ]
       },
       {
         "dimensions": [
-          "bing"
+          "chatgpt.com"
         ],
         "metrics": [
-          "2",
-          "2"
+          "6",
+          "6"
         ]
       },
       {
@@ -957,8 +929,35 @@
           "facebook.com"
         ],
         "metrics": [
-          "2",
-          "2"
+          "4",
+          "4"
+        ]
+      },
+      {
+        "dimensions": [
+          "ar.search.yahoo.com"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "bing"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "lm.facebook.com"
+        ],
+        "metrics": [
+          "1",
+          "1"
         ]
       },
       {
@@ -966,8 +965,8 @@
           "m.facebook.com"
         ],
         "metrics": [
-          "2",
-          "2"
+          "1",
+          "1"
         ]
       },
       {
@@ -987,7 +986,7 @@
         ],
         "metrics": [
           "9",
-          "8"
+          "7"
         ]
       },
       {
@@ -995,7 +994,7 @@
           "Italy"
         ],
         "metrics": [
-          "8",
+          "7",
           "4"
         ]
       },
@@ -1004,17 +1003,8 @@
           "Germany"
         ],
         "metrics": [
-          "6",
-          "5"
-        ]
-      },
-      {
-        "dimensions": [
-          "Brazil"
-        ],
-        "metrics": [
-          "4",
-          "2"
+          "5",
+          "4"
         ]
       },
       {
@@ -1028,19 +1018,19 @@
       },
       {
         "dimensions": [
-          "Japan"
-        ],
-        "metrics": [
-          "2",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
           "United Kingdom"
         ],
         "metrics": [
           "2",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "Argentina"
+        ],
+        "metrics": [
+          "1",
           "1"
         ]
       },
@@ -1051,6 +1041,15 @@
         "metrics": [
           "1",
           "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "Brazil"
+        ],
+        "metrics": [
+          "1",
+          "0"
         ]
       },
       {
@@ -1073,24 +1072,24 @@
       }
     ],
     "summary7d": {
-      "sessions": 40,
-      "users": 29,
-      "pageViews": 52,
-      "avgSessionDuration": 217,
-      "bounceRate": 0.6
+      "sessions": 33,
+      "users": 25,
+      "pageViews": 42,
+      "avgSessionDuration": 161,
+      "bounceRate": 0.5
     },
     "summary30d": {
-      "sessions": 166,
-      "users": 111,
-      "pageViews": 327,
-      "avgSessionDuration": 316,
+      "sessions": 168,
+      "users": 113,
+      "pageViews": 324,
+      "avgSessionDuration": 311,
       "bounceRate": 0.4
     }
   },
   "guide.amalfi.day": {
     "name": "guide.amalfi.day",
     "propertyId": "properties/533587112",
-    "updatedAt": "2026-12-20T10:40:38.670Z",
+    "updatedAt": "2026-12-21T12:47:04.993Z",
     "trend": [
       {
         "dimensions": [
@@ -1278,7 +1277,7 @@
   "find.amalfi.day": {
     "name": "find.amalfi.day",
     "propertyId": "properties/531159837",
-    "updatedAt": "2026-12-20T10:40:39.225Z",
+    "updatedAt": "2026-12-21T12:47:05.817Z",
     "trend": [
       {
         "dimensions": [
@@ -1429,6 +1428,16 @@
           "0",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "20261220"
+        ],
+        "metrics": [
+          "1",
+          "1",
+          "1"
+        ]
       }
     ],
     "topPages": [
@@ -1437,8 +1446,8 @@
           "/"
         ],
         "metrics": [
-          "3",
-          "3"
+          "4",
+          "4"
         ]
       },
       {
@@ -1466,8 +1475,8 @@
           "(direct)"
         ],
         "metrics": [
-          "5",
-          "4"
+          "6",
+          "5"
         ]
       }
     ],
@@ -1486,22 +1495,31 @@
           "United States"
         ],
         "metrics": [
-          "2",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "Australia"
+        ],
+        "metrics": [
+          "1",
           "1"
         ]
       }
     ],
     "summary7d": {
-      "sessions": 5,
-      "users": 4,
-      "pageViews": 5,
-      "avgSessionDuration": 0,
+      "sessions": 6,
+      "users": 5,
+      "pageViews": 6,
+      "avgSessionDuration": 1,
       "bounceRate": 1
     },
     "summary30d": {
-      "sessions": 25,
-      "users": 21,
-      "pageViews": 26,
+      "sessions": 26,
+      "users": 22,
+      "pageViews": 27,
       "avgSessionDuration": 5,
       "bounceRate": 0.8
     }

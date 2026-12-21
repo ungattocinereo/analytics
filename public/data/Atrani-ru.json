@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-20T10:40:36.817Z",
+  "updatedAt": "2026-12-21T12:47:03.421Z",
   "trend": [
     {
       "dimensions": [
@@ -31,16 +31,6 @@
         "18",
         "12",
         "147"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261120"
-      ],
-      "metrics": [
-        "17",
-        "16",
-        "16"
       ]
     },
     {
@@ -242,21 +232,31 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261220"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
     {
       "dimensions": [
-        "/blog/positano-steibek"
+        "/contacts"
       ],
       "metrics": [
-        "2",
-        "2"
+        "3",
+        "3"
       ]
     },
     {
       "dimensions": [
-        "/contacts"
+        "/blog/positano-steibek"
       ],
       "metrics": [
         "2",
@@ -297,8 +297,8 @@
         "(direct)"
       ],
       "metrics": [
-        "3",
-        "2"
+        "4",
+        "3"
       ]
     },
     {
@@ -326,8 +326,8 @@
         "Russia"
       ],
       "metrics": [
-        "5",
-        "4"
+        "6",
+        "5"
       ]
     },
     {
@@ -341,17 +341,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 8,
-    "users": 5,
-    "pageViews": 7,
-    "avgSessionDuration": 254,
-    "bounceRate": 0.5
+    "sessions": 9,
+    "users": 6,
+    "pageViews": 8,
+    "avgSessionDuration": 229,
+    "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 173,
-    "users": 111,
-    "pageViews": 483,
-    "avgSessionDuration": 328,
+    "sessions": 157,
+    "users": 96,
+    "pageViews": 468,
+    "avgSessionDuration": 361,
     "bounceRate": 0.6
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "find.amalfi.day",
   "propertyId": "properties/531159837",
-  "updatedAt": "2026-12-20T10:40:39.225Z",
+  "updatedAt": "2026-12-21T12:47:05.817Z",
   "trend": [
     {
       "dimensions": [
@@ -152,6 +152,16 @@
         "0",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261220"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -160,8 +170,8 @@
         "/"
       ],
       "metrics": [
-        "3",
-        "3"
+        "4",
+        "4"
       ]
     },
     {
@@ -189,8 +199,8 @@
         "(direct)"
       ],
       "metrics": [
-        "5",
-        "4"
+        "6",
+        "5"
       ]
     }
   ],
@@ -209,22 +219,31 @@
         "United States"
       ],
       "metrics": [
-        "2",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Australia"
+      ],
+      "metrics": [
+        "1",
         "1"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 5,
-    "users": 4,
-    "pageViews": 5,
-    "avgSessionDuration": 0,
+    "sessions": 6,
+    "users": 5,
+    "pageViews": 6,
+    "avgSessionDuration": 1,
     "bounceRate": 1
   },
   "summary30d": {
-    "sessions": 25,
-    "users": 21,
-    "pageViews": 26,
+    "sessions": 26,
+    "users": 22,
+    "pageViews": 27,
     "avgSessionDuration": 5,
     "bounceRate": 0.8
   }
