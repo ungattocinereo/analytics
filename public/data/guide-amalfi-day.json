@@ -1,8 +1,18 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-22T12:30:04.023Z",
+  "updatedAt": "2026-12-23T12:04:04.761Z",
   "trend": [
+    {
+      "dimensions": [
+        "20261222"
+      ],
+      "metrics": [
+        "23",
+        "7",
+        "117"
+      ]
+    },
     {
       "dimensions": [
         "20261210"
@@ -82,16 +92,6 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "20261222"
-      ],
-      "metrics": [
-        "1",
-        "1",
-        "2"
-      ]
     }
   ],
   "topPages": [
@@ -100,8 +100,35 @@
         "/"
       ],
       "metrics": [
-        "9",
-        "4"
+        "61",
+        "22"
+      ]
+    },
+    {
+      "dimensions": [
+        "/places"
+      ],
+      "metrics": [
+        "21",
+        "5"
+      ]
+    },
+    {
+      "dimensions": [
+        "/list"
+      ],
+      "metrics": [
+        "7",
+        "7"
+      ]
+    },
+    {
+      "dimensions": [
+        "/info"
+      ],
+      "metrics": [
+        "6",
+        "6"
       ]
     },
     {
@@ -109,22 +136,94 @@
         "/days"
       ],
       "metrics": [
+        "5",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
+        "/place/belvedere-of-san-lorenzo"
+      ],
+      "metrics": [
         "4",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/place/church-of-saint-mary-magdalene"
+      ],
+      "metrics": [
+        "3",
         "3"
       ]
     },
     {
       "dimensions": [
-        "/es/place/la-rua-pizze-e-delizie-amalfi"
+        "/place/le-arcate-atrani"
       ],
       "metrics": [
-        "2",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/place/le-palme-atrani"
+      ],
+      "metrics": [
+        "3",
         "1"
       ]
     },
     {
       "dimensions": [
-        "/es/place/valle-delle-ferriere"
+        "/place/the-lemon-path-sentiero-dei-limoni"
+      ],
+      "metrics": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/es/place/waterfall-of-atrani"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/place/duomo-di-santandrea-amalfi-cathedral"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/place/valle-delle-ferriere"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/place/waterfall-of-atrani"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/es"
       ],
       "metrics": [
         "1",
@@ -138,8 +237,8 @@
         "(direct)"
       ],
       "metrics": [
-        "6",
-        "2"
+        "28",
+        "7"
       ]
     },
     {
@@ -147,8 +246,8 @@
         "google"
       ],
       "metrics": [
-        "2",
-        "2"
+        "1",
+        "1"
       ]
     }
   ],
@@ -158,17 +257,8 @@
         "Italy"
       ],
       "metrics": [
-        "6",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "Netherlands"
-      ],
-      "metrics": [
-        "1",
-        "1"
+        "28",
+        "7"
       ]
     },
     {
@@ -182,17 +272,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 8,
-    "users": 4,
-    "pageViews": 16,
-    "avgSessionDuration": 266,
-    "bounceRate": 0.4
+    "sessions": 29,
+    "users": 8,
+    "pageViews": 129,
+    "avgSessionDuration": 304,
+    "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 19,
-    "users": 11,
-    "pageViews": 72,
-    "avgSessionDuration": 292,
-    "bounceRate": 0.3
+    "sessions": 41,
+    "users": 16,
+    "pageViews": 187,
+    "avgSessionDuration": 315,
+    "bounceRate": 0.4
   }
 }

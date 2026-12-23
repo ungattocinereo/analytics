@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-22T12:30:02.368Z",
+  "updatedAt": "2026-12-23T12:04:02.619Z",
   "trend": [
     {
       "dimensions": [
@@ -21,16 +21,6 @@
         "20",
         "13",
         "123"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261122"
-      ],
-      "metrics": [
-        "18",
-        "12",
-        "147"
       ]
     },
     {
@@ -247,15 +237,6 @@
   "topPages": [
     {
       "dimensions": [
-        "/contacts"
-      ],
-      "metrics": [
-        "3",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
         "/"
       ],
       "metrics": [
@@ -274,16 +255,16 @@
     },
     {
       "dimensions": [
-        "/blog/indiana-jones-napoletano-v-atrani-ghrot-mazaniello-i-sviatilishchie-santa-mariia-diel-bando"
+        "/contacts"
       ],
       "metrics": [
-        "1",
-        "1"
+        "2",
+        "2"
       ]
     },
     {
       "dimensions": [
-        "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
+        "/blog/indiana-jones-napoletano-v-atrani-ghrot-mazaniello-i-sviatilishchie-santa-mariia-diel-bando"
       ],
       "metrics": [
         "1",
@@ -306,17 +287,8 @@
         "(direct)"
       ],
       "metrics": [
-        "5",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "yandex.ru"
-      ],
-      "metrics": [
-        "3",
-        "2"
+        "4",
+        "3"
       ]
     },
     {
@@ -327,18 +299,18 @@
         "2",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "yandex.ru"
+      ],
+      "metrics": [
+        "2",
+        "1"
+      ]
     }
   ],
   "countries": [
-    {
-      "dimensions": [
-        "Russia"
-      ],
-      "metrics": [
-        "6",
-        "5"
-      ]
-    },
     {
       "dimensions": [
         "Italy"
@@ -347,20 +319,29 @@
         "4",
         "2"
       ]
+    },
+    {
+      "dimensions": [
+        "Russia"
+      ],
+      "metrics": [
+        "4",
+        "3"
+      ]
     }
   ],
   "summary7d": {
-    "sessions": 10,
-    "users": 7,
-    "pageViews": 10,
-    "avgSessionDuration": 370,
+    "sessions": 8,
+    "users": 5,
+    "pageViews": 8,
+    "avgSessionDuration": 459,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 142,
-    "users": 80,
-    "pageViews": 454,
-    "avgSessionDuration": 411,
+    "sessions": 125,
+    "users": 69,
+    "pageViews": 307,
+    "avgSessionDuration": 367,
     "bounceRate": 0.6
   }
 }

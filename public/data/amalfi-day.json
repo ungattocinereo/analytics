@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-22T12:30:03.526Z",
+  "updatedAt": "2026-12-23T12:04:04.069Z",
   "trend": [
     {
       "dimensions": [
@@ -101,6 +101,16 @@
         "7",
         "4",
         "12"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261222"
+      ],
+      "metrics": [
+        "7",
+        "5",
+        "7"
       ]
     },
     {
@@ -215,6 +225,16 @@
     },
     {
       "dimensions": [
+        "20261223"
+      ],
+      "metrics": [
+        "4",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
         "20261126"
       ],
       "metrics": [
@@ -255,16 +275,6 @@
     },
     {
       "dimensions": [
-        "20261122"
-      ],
-      "metrics": [
-        "2",
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "20261127"
       ],
       "metrics": [
@@ -295,16 +305,6 @@
     },
     {
       "dimensions": [
-        "20261222"
-      ],
-      "metrics": [
-        "2",
-        "1",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "20261218"
       ],
       "metrics": [
@@ -317,20 +317,20 @@
   "topPages": [
     {
       "dimensions": [
-        "/ferry-timetables/"
+        "/timetables/"
       ],
       "metrics": [
         "10",
-        "8"
+        "11"
       ]
     },
     {
       "dimensions": [
-        "/timetables/"
+        "/ferry-timetables/"
       ],
       "metrics": [
         "9",
-        "9"
+        "8"
       ]
     },
     {
@@ -338,8 +338,8 @@
         "/"
       ],
       "metrics": [
-        "5",
-        "5"
+        "7",
+        "7"
       ]
     },
     {
@@ -372,6 +372,15 @@
     {
       "dimensions": [
         "/photoshootings/"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/where-to-stay-in-atrani/"
       ],
       "metrics": [
         "2",
@@ -421,8 +430,8 @@
         "google"
       ],
       "metrics": [
-        "13",
-        "9"
+        "17",
+        "11"
       ]
     },
     {
@@ -430,16 +439,7 @@
         "(direct)"
       ],
       "metrics": [
-        "5",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "chatgpt.com"
-      ],
-      "metrics": [
-        "4",
+        "8",
         "4"
       ]
     },
@@ -450,6 +450,15 @@
       "metrics": [
         "4",
         "4"
+      ]
+    },
+    {
+      "dimensions": [
+        "chatgpt.com"
+      ],
+      "metrics": [
+        "3",
+        "3"
       ]
     },
     {
@@ -504,8 +513,8 @@
         "United States"
       ],
       "metrics": [
-        "11",
-        "8"
+        "14",
+        "10"
       ]
     },
     {
@@ -519,6 +528,15 @@
     },
     {
       "dimensions": [
+        "Germany"
+      ],
+      "metrics": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "Israel"
       ],
       "metrics": [
@@ -528,11 +546,11 @@
     },
     {
       "dimensions": [
-        "Germany"
+        "Hong Kong"
       ],
       "metrics": [
         "2",
-        "2"
+        "1"
       ]
     },
     {
@@ -579,29 +597,20 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "Ireland"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "summary7d": {
-    "sessions": 31,
-    "users": 23,
-    "pageViews": 40,
-    "avgSessionDuration": 169,
-    "bounceRate": 0.5
+    "sessions": 37,
+    "users": 26,
+    "pageViews": 44,
+    "avgSessionDuration": 100,
+    "bounceRate": 0.6
   },
   "summary30d": {
-    "sessions": 171,
-    "users": 114,
-    "pageViews": 325,
-    "avgSessionDuration": 305,
+    "sessions": 178,
+    "users": 117,
+    "pageViews": 332,
+    "avgSessionDuration": 281,
     "bounceRate": 0.5
   }
 }
