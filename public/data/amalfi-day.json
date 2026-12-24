@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-23T12:04:04.069Z",
+  "updatedAt": "2026-12-24T12:13:22.185Z",
   "trend": [
     {
       "dimensions": [
@@ -31,6 +31,16 @@
         "12",
         "8",
         "15"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261223"
+      ],
+      "metrics": [
+        "9",
+        "6",
+        "10"
       ]
     },
     {
@@ -110,16 +120,6 @@
       "metrics": [
         "7",
         "5",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261123"
-      ],
-      "metrics": [
-        "6",
-        "4",
         "7"
       ]
     },
@@ -225,16 +225,6 @@
     },
     {
       "dimensions": [
-        "20261223"
-      ],
-      "metrics": [
-        "4",
-        "2",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
         "20261126"
       ],
       "metrics": [
@@ -312,9 +302,28 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261224"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
+    {
+      "dimensions": [
+        "/ferry-timetables/"
+      ],
+      "metrics": [
+        "10",
+        "10"
+      ]
+    },
     {
       "dimensions": [
         "/timetables/"
@@ -326,29 +335,11 @@
     },
     {
       "dimensions": [
-        "/ferry-timetables/"
-      ],
-      "metrics": [
-        "9",
-        "8"
-      ]
-    },
-    {
-      "dimensions": [
         "/"
       ],
       "metrics": [
-        "7",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/regan-tay-ravello/"
-      ],
-      "metrics": [
         "4",
-        "3"
+        "4"
       ]
     },
     {
@@ -356,8 +347,8 @@
         "/apartments/"
       ],
       "metrics": [
-        "3",
-        "1"
+        "4",
+        "2"
       ]
     },
     {
@@ -371,7 +362,16 @@
     },
     {
       "dimensions": [
-        "/photoshootings/"
+        "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/contact/"
       ],
       "metrics": [
         "2",
@@ -398,25 +398,7 @@
     },
     {
       "dimensions": [
-        "/contact/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/couple-photoshoot/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/ravello-photographer/"
+        "/photoshootings/"
       ],
       "metrics": [
         "1",
@@ -430,7 +412,7 @@
         "google"
       ],
       "metrics": [
-        "17",
+        "16",
         "11"
       ]
     },
@@ -522,22 +504,22 @@
         "Italy"
       ],
       "metrics": [
-        "6",
-        "3"
+        "5",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
+        "Australia"
+      ],
+      "metrics": [
+        "3",
+        "1"
       ]
     },
     {
       "dimensions": [
         "Germany"
-      ],
-      "metrics": [
-        "3",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "Israel"
       ],
       "metrics": [
         "3",
@@ -564,25 +546,7 @@
     },
     {
       "dimensions": [
-        "United Kingdom"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "Argentina"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "Australia"
       ],
       "metrics": [
         "1",
@@ -597,20 +561,38 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "Ireland"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "Romania"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "summary7d": {
-    "sessions": 37,
+    "sessions": 36,
     "users": 26,
-    "pageViews": 44,
-    "avgSessionDuration": 100,
+    "pageViews": 39,
+    "avgSessionDuration": 38,
     "bounceRate": 0.6
   },
   "summary30d": {
     "sessions": 178,
-    "users": 117,
+    "users": 118,
     "pageViews": 332,
-    "avgSessionDuration": 281,
+    "avgSessionDuration": 279,
     "bounceRate": 0.5
   }
 }

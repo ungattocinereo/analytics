@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-23T12:04:04.761Z",
+  "updatedAt": "2026-12-24T12:13:22.849Z",
   "trend": [
     {
       "dimensions": [
@@ -41,6 +41,16 @@
         "3",
         "2",
         "9"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261223"
+      ],
+      "metrics": [
+        "3",
+        "2",
+        "13"
       ]
     },
     {
@@ -100,8 +110,8 @@
         "/"
       ],
       "metrics": [
-        "61",
-        "22"
+        "62",
+        "23"
       ]
     },
     {
@@ -109,8 +119,8 @@
         "/places"
       ],
       "metrics": [
-        "21",
-        "5"
+        "22",
+        "6"
       ]
     },
     {
@@ -151,11 +161,29 @@
     },
     {
       "dimensions": [
+        "/ru/places"
+      ],
+      "metrics": [
+        "4",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "/place/church-of-saint-mary-magdalene"
       ],
       "metrics": [
         "3",
         "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "/place/la-grande-mela-supermarket-deco-amalfi"
+      ],
+      "metrics": [
+        "3",
+        "1"
       ]
     },
     {
@@ -211,24 +239,6 @@
         "2",
         "2"
       ]
-    },
-    {
-      "dimensions": [
-        "/place/waterfall-of-atrani"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/es"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "sources": [
@@ -237,7 +247,7 @@
         "(direct)"
       ],
       "metrics": [
-        "28",
+        "30",
         "7"
       ]
     },
@@ -257,32 +267,23 @@
         "Italy"
       ],
       "metrics": [
-        "28",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
-        "Spain"
-      ],
-      "metrics": [
-        "1",
-        "1"
+        "31",
+        "8"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 29,
+    "sessions": 31,
     "users": 8,
-    "pageViews": 129,
-    "avgSessionDuration": 304,
+    "pageViews": 141,
+    "avgSessionDuration": 293,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 41,
-    "users": 16,
-    "pageViews": 187,
-    "avgSessionDuration": 315,
+    "sessions": 44,
+    "users": 17,
+    "pageViews": 200,
+    "avgSessionDuration": 301,
     "bounceRate": 0.4
   }
 }

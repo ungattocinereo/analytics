@@ -1,7 +1,7 @@
 {
   "name": "find.amalfi.day",
   "propertyId": "properties/531159837",
-  "updatedAt": "2026-12-23T12:04:05.264Z",
+  "updatedAt": "2026-12-24T12:13:23.348Z",
   "trend": [
     {
       "dimensions": [
@@ -81,16 +81,6 @@
         "2",
         "2",
         "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261123"
-      ],
-      "metrics": [
-        "1",
-        "0",
-        "1"
       ]
     },
     {
@@ -190,8 +180,8 @@
         "/"
       ],
       "metrics": [
-        "5",
-        "6"
+        "3",
+        "4"
       ]
     },
     {
@@ -202,15 +192,6 @@
         "2",
         "2"
       ]
-    },
-    {
-      "dimensions": [
-        "/route/amalfi-house.html"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "sources": [
@@ -219,8 +200,8 @@
         "(direct)"
       ],
       "metrics": [
-        "8",
-        "7"
+        "5",
+        "4"
       ]
     },
     {
@@ -228,8 +209,8 @@
         "(not set)"
       ],
       "metrics": [
-        "2",
-        "2"
+        "1",
+        "1"
       ]
     }
   ],
@@ -240,15 +221,6 @@
       ],
       "metrics": [
         "4",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "India"
-      ],
-      "metrics": [
-        "3",
         "3"
       ]
     },
@@ -281,17 +253,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 9,
-    "users": 8,
-    "pageViews": 8,
-    "avgSessionDuration": 1,
+    "sessions": 6,
+    "users": 5,
+    "pageViews": 5,
+    "avgSessionDuration": 3,
     "bounceRate": 1
   },
   "summary30d": {
-    "sessions": 29,
+    "sessions": 28,
     "users": 25,
-    "pageViews": 30,
-    "avgSessionDuration": 4,
+    "pageViews": 29,
+    "avgSessionDuration": 5,
     "bounceRate": 0.8
   }
 }
