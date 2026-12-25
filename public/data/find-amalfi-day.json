@@ -1,7 +1,7 @@
 {
   "name": "find.amalfi.day",
   "propertyId": "properties/531159837",
-  "updatedAt": "2026-12-24T12:13:23.348Z",
+  "updatedAt": "2026-12-25T12:00:19.844Z",
   "trend": [
     {
       "dimensions": [
@@ -85,16 +85,6 @@
     },
     {
       "dimensions": [
-        "20261124"
-      ],
-      "metrics": [
-        "1",
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "20261202"
       ],
       "metrics": [
@@ -172,6 +162,26 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261224"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261225"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -180,8 +190,8 @@
         "/"
       ],
       "metrics": [
-        "3",
-        "4"
+        "4",
+        "5"
       ]
     },
     {
@@ -200,8 +210,8 @@
         "(direct)"
       ],
       "metrics": [
-        "5",
-        "4"
+        "6",
+        "6"
       ]
     },
     {
@@ -217,25 +227,25 @@
   "countries": [
     {
       "dimensions": [
+        "China"
+      ],
+      "metrics": [
+        "3",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
         "United States"
       ],
       "metrics": [
-        "4",
+        "3",
         "3"
       ]
     },
     {
       "dimensions": [
         "Australia"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "China"
       ],
       "metrics": [
         "1",
@@ -253,17 +263,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 6,
-    "users": 5,
-    "pageViews": 5,
-    "avgSessionDuration": 3,
+    "sessions": 7,
+    "users": 7,
+    "pageViews": 6,
+    "avgSessionDuration": 2,
     "bounceRate": 1
   },
   "summary30d": {
-    "sessions": 28,
-    "users": 25,
-    "pageViews": 29,
-    "avgSessionDuration": 5,
+    "sessions": 29,
+    "users": 26,
+    "pageViews": 30,
+    "avgSessionDuration": 4,
     "bounceRate": 0.8
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-24T12:13:22.849Z",
+  "updatedAt": "2026-12-25T12:00:18.912Z",
   "trend": [
     {
       "dimensions": [
@@ -102,6 +102,16 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261224"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "9"
+      ]
     }
   ],
   "topPages": [
@@ -119,8 +129,8 @@
         "/places"
       ],
       "metrics": [
-        "22",
-        "6"
+        "25",
+        "7"
       ]
     },
     {
@@ -139,6 +149,15 @@
       "metrics": [
         "6",
         "6"
+      ]
+    },
+    {
+      "dimensions": [
+        "/place/dogi-market-amalfi"
+      ],
+      "metrics": [
+        "6",
+        "2"
       ]
     },
     {
@@ -230,15 +249,6 @@
         "2",
         "2"
       ]
-    },
-    {
-      "dimensions": [
-        "/place/valle-delle-ferriere"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
     }
   ],
   "sources": [
@@ -256,7 +266,7 @@
         "google"
       ],
       "metrics": [
-        "1",
+        "2",
         "1"
       ]
     }
@@ -270,20 +280,29 @@
         "31",
         "8"
       ]
+    },
+    {
+      "dimensions": [
+        "Denmark"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "summary7d": {
-    "sessions": 31,
+    "sessions": 32,
     "users": 8,
-    "pageViews": 141,
-    "avgSessionDuration": 293,
+    "pageViews": 150,
+    "avgSessionDuration": 288,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 44,
+    "sessions": 45,
     "users": 17,
-    "pageViews": 200,
-    "avgSessionDuration": 301,
+    "pageViews": 209,
+    "avgSessionDuration": 297,
     "bounceRate": 0.4
   }
 }

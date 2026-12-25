@@ -1,18 +1,8 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-24T12:13:21.080Z",
+  "updatedAt": "2026-12-25T12:00:16.969Z",
   "trend": [
-    {
-      "dimensions": [
-        "20261124"
-      ],
-      "metrics": [
-        "32",
-        "26",
-        "73"
-      ]
-    },
     {
       "dimensions": [
         "20261129"
@@ -51,6 +41,16 @@
         "7",
         "4",
         "16"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261224"
+      ],
+      "metrics": [
+        "7",
+        "3",
+        "14"
       ]
     },
     {
@@ -131,6 +131,16 @@
         "3",
         "2",
         "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261225"
+      ],
+      "metrics": [
+        "3",
+        "1",
+        "4"
       ]
     },
     {
@@ -230,31 +240,31 @@
         "/"
       ],
       "metrics": [
-        "2",
+        "18",
+        "10"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog"
+      ],
+      "metrics": [
+        "1",
         "1"
       ]
     },
     {
       "dimensions": [
-        "/blog/positano-steibek"
+        "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
       ],
       "metrics": [
-        "2",
-        "2"
+        "1",
+        "1"
       ]
     },
     {
       "dimensions": [
         "/contacts"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/indiana-jones-napoletano-v-atrani-ghrot-mazaniello-i-sviatilishchie-santa-mariia-diel-bando"
       ],
       "metrics": [
         "1",
@@ -277,17 +287,8 @@
         "(direct)"
       ],
       "metrics": [
-        "4",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "google"
-      ],
-      "metrics": [
-        "2",
-        "1"
+        "10",
+        "4"
       ]
     },
     {
@@ -295,7 +296,16 @@
         "yandex.ru"
       ],
       "metrics": [
-        "2",
+        "3",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "(not set)"
+      ],
+      "metrics": [
+        "1",
         "1"
       ]
     }
@@ -306,8 +316,8 @@
         "Italy"
       ],
       "metrics": [
-        "4",
-        "2"
+        "10",
+        "3"
       ]
     },
     {
@@ -316,22 +326,22 @@
       ],
       "metrics": [
         "4",
-        "3"
+        "2"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 8,
+    "sessions": 14,
     "users": 5,
-    "pageViews": 8,
-    "avgSessionDuration": 459,
-    "bounceRate": 0.4
+    "pageViews": 22,
+    "avgSessionDuration": 199,
+    "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 105,
-    "users": 56,
-    "pageViews": 184,
-    "avgSessionDuration": 268,
-    "bounceRate": 0.6
+    "sessions": 83,
+    "users": 32,
+    "pageViews": 129,
+    "avgSessionDuration": 200,
+    "bounceRate": 0.5
   }
 }

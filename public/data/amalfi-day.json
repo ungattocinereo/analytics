@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-24T12:13:22.185Z",
+  "updatedAt": "2026-12-25T12:00:18.117Z",
   "trend": [
     {
       "dimensions": [
@@ -41,16 +41,6 @@
         "9",
         "6",
         "10"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261124"
-      ],
-      "metrics": [
-        "8",
-        "7",
-        "18"
       ]
     },
     {
@@ -317,15 +307,6 @@
   "topPages": [
     {
       "dimensions": [
-        "/ferry-timetables/"
-      ],
-      "metrics": [
-        "10",
-        "10"
-      ]
-    },
-    {
-      "dimensions": [
         "/timetables/"
       ],
       "metrics": [
@@ -335,20 +316,20 @@
     },
     {
       "dimensions": [
-        "/"
+        "/ferry-timetables/"
       ],
       "metrics": [
-        "4",
-        "4"
+        "5",
+        "7"
       ]
     },
     {
       "dimensions": [
-        "/apartments/"
+        "/"
       ],
       "metrics": [
-        "4",
-        "2"
+        "3",
+        "3"
       ]
     },
     {
@@ -371,15 +352,6 @@
     },
     {
       "dimensions": [
-        "/contact/"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "/where-to-stay-in-atrani/"
       ],
       "metrics": [
@@ -389,7 +361,25 @@
     },
     {
       "dimensions": [
+        "/apartments/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "/blog/metro-del-mare-is-back-amalfi-coast-to-cilento-by-sea/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/contact/"
       ],
       "metrics": [
         "1",
@@ -412,8 +402,8 @@
         "google"
       ],
       "metrics": [
-        "16",
-        "11"
+        "15",
+        "10"
       ]
     },
     {
@@ -421,7 +411,7 @@
         "(direct)"
       ],
       "metrics": [
-        "8",
+        "7",
         "4"
       ]
     },
@@ -432,15 +422,6 @@
       "metrics": [
         "4",
         "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "chatgpt.com"
-      ],
-      "metrics": [
-        "3",
-        "3"
       ]
     },
     {
@@ -472,15 +453,6 @@
     },
     {
       "dimensions": [
-        "m.facebook.com"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "yahoo"
       ],
       "metrics": [
@@ -495,26 +467,8 @@
         "United States"
       ],
       "metrics": [
-        "14",
-        "10"
-      ]
-    },
-    {
-      "dimensions": [
-        "Italy"
-      ],
-      "metrics": [
-        "5",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "Australia"
-      ],
-      "metrics": [
-        "3",
-        "1"
+        "13",
+        "9"
       ]
     },
     {
@@ -524,6 +478,24 @@
       "metrics": [
         "3",
         "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Italy"
+      ],
+      "metrics": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Australia"
+      ],
+      "metrics": [
+        "2",
+        "1"
       ]
     },
     {
@@ -555,15 +527,6 @@
     },
     {
       "dimensions": [
-        "Finland"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "Ireland"
       ],
       "metrics": [
@@ -573,7 +536,16 @@
     },
     {
       "dimensions": [
-        "Romania"
+        "Spain"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "Switzerland"
       ],
       "metrics": [
         "1",
@@ -582,17 +554,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 36,
-    "users": 26,
-    "pageViews": 39,
-    "avgSessionDuration": 38,
-    "bounceRate": 0.6
+    "sessions": 30,
+    "users": 21,
+    "pageViews": 29,
+    "avgSessionDuration": 34,
+    "bounceRate": 0.7
   },
   "summary30d": {
-    "sessions": 178,
-    "users": 118,
-    "pageViews": 332,
-    "avgSessionDuration": 279,
+    "sessions": 170,
+    "users": 112,
+    "pageViews": 314,
+    "avgSessionDuration": 269,
     "bounceRate": 0.5
   }
 }
