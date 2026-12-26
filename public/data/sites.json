@@ -2,7 +2,7 @@
   "Atrani.ru": {
     "name": "Atrani.ru",
     "propertyId": "properties/353046676",
-    "updatedAt": "2026-12-25T12:00:16.969Z",
+    "updatedAt": "2026-12-26T11:31:20.536Z",
     "trend": [
       {
         "dimensions": [
@@ -12,16 +12,6 @@
           "9",
           "4",
           "17"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261125"
-        ],
-        "metrics": [
-          "7",
-          "3",
-          "9"
         ]
       },
       {
@@ -106,6 +96,16 @@
       },
       {
         "dimensions": [
+          "20261225"
+        ],
+        "metrics": [
+          "4",
+          "1",
+          "5"
+        ]
+      },
+      {
+        "dimensions": [
           "20261128"
         ],
         "metrics": [
@@ -132,16 +132,6 @@
           "3",
           "2",
           "3"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261225"
-        ],
-        "metrics": [
-          "3",
-          "1",
-          "4"
         ]
       },
       {
@@ -241,8 +231,8 @@
           "/"
         ],
         "metrics": [
-          "18",
-          "10"
+          "19",
+          "11"
         ]
       },
       {
@@ -288,7 +278,7 @@
           "(direct)"
         ],
         "metrics": [
-          "10",
+          "11",
           "4"
         ]
       },
@@ -317,7 +307,7 @@
           "Italy"
         ],
         "metrics": [
-          "10",
+          "11",
           "3"
         ]
       },
@@ -332,24 +322,24 @@
       }
     ],
     "summary7d": {
-      "sessions": 14,
+      "sessions": 15,
       "users": 5,
-      "pageViews": 22,
-      "avgSessionDuration": 199,
+      "pageViews": 23,
+      "avgSessionDuration": 185,
       "bounceRate": 0.5
     },
     "summary30d": {
-      "sessions": 83,
-      "users": 32,
-      "pageViews": 129,
-      "avgSessionDuration": 200,
+      "sessions": 77,
+      "users": 31,
+      "pageViews": 121,
+      "avgSessionDuration": 163,
       "bounceRate": 0.5
     }
   },
   "Cinereo.it": {
     "name": "Cinereo.it",
     "propertyId": "properties/362803366",
-    "updatedAt": "2026-12-25T12:00:17.531Z",
+    "updatedAt": "2026-12-26T11:31:21.219Z",
     "trend": [
       {
         "dimensions": [
@@ -379,16 +369,6 @@
           "2",
           "0",
           "2"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261125"
-        ],
-        "metrics": [
-          "1",
-          "1",
-          "1"
         ]
       },
       {
@@ -473,17 +453,17 @@
       "bounceRate": 1
     },
     "summary30d": {
-      "sessions": 11,
-      "users": 8,
-      "pageViews": 12,
-      "avgSessionDuration": 14,
+      "sessions": 10,
+      "users": 7,
+      "pageViews": 11,
+      "avgSessionDuration": 16,
       "bounceRate": 0.8
     }
   },
   "amalfi.day": {
     "name": "amalfi.day",
     "propertyId": "properties/306713351",
-    "updatedAt": "2026-12-25T12:00:18.117Z",
+    "updatedAt": "2026-12-26T11:31:21.831Z",
     "trend": [
       {
         "dimensions": [
@@ -637,16 +617,6 @@
       },
       {
         "dimensions": [
-          "20261125"
-        ],
-        "metrics": [
-          "5",
-          "3",
-          "11"
-        ]
-      },
-      {
-        "dimensions": [
           "20261128"
         ],
         "metrics": [
@@ -767,6 +737,16 @@
       },
       {
         "dimensions": [
+          "20261226"
+        ],
+        "metrics": [
+          "2",
+          "1",
+          "3"
+        ]
+      },
+      {
+        "dimensions": [
           "20261218"
         ],
         "metrics": [
@@ -784,6 +764,16 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "20261225"
+        ],
+        "metrics": [
+          "1",
+          "1",
+          "1"
+        ]
       }
     ],
     "topPages": [
@@ -792,8 +782,8 @@
           "/timetables/"
         ],
         "metrics": [
-          "10",
-          "11"
+          "11",
+          "13"
         ]
       },
       {
@@ -816,7 +806,25 @@
       },
       {
         "dimensions": [
+          "/apartments/"
+        ],
+        "metrics": [
+          "3",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
           "/blog/why-silver-moon-and-mar-di-cobalto-are-closed-in-amalfi/"
+        ],
+        "metrics": [
+          "3",
+          "3"
+        ]
+      },
+      {
+        "dimensions": [
+          "/where-to-stay-in-atrani/"
         ],
         "metrics": [
           "3",
@@ -830,33 +838,6 @@
         "metrics": [
           "2",
           "2"
-        ]
-      },
-      {
-        "dimensions": [
-          "/where-to-stay-in-atrani/"
-        ],
-        "metrics": [
-          "2",
-          "2"
-        ]
-      },
-      {
-        "dimensions": [
-          "/apartments/"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
-      },
-      {
-        "dimensions": [
-          "/blog/metro-del-mare-is-back-amalfi-coast-to-cilento-by-sea/"
-        ],
-        "metrics": [
-          "1",
-          "1"
         ]
       },
       {
@@ -884,8 +865,8 @@
           "google"
         ],
         "metrics": [
-          "15",
-          "10"
+          "18",
+          "12"
         ]
       },
       {
@@ -902,8 +883,8 @@
           "facebook.com"
         ],
         "metrics": [
-          "4",
-          "4"
+          "3",
+          "3"
         ]
       },
       {
@@ -949,7 +930,7 @@
           "United States"
         ],
         "metrics": [
-          "13",
+          "14",
           "9"
         ]
       },
@@ -1009,6 +990,15 @@
       },
       {
         "dimensions": [
+          "Canada"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
           "Ireland"
         ],
         "metrics": [
@@ -1024,36 +1014,27 @@
           "1",
           "1"
         ]
-      },
-      {
-        "dimensions": [
-          "Switzerland"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
       }
     ],
     "summary7d": {
-      "sessions": 30,
-      "users": 21,
-      "pageViews": 29,
-      "avgSessionDuration": 34,
+      "sessions": 32,
+      "users": 22,
+      "pageViews": 32,
+      "avgSessionDuration": 40,
       "bounceRate": 0.7
     },
     "summary30d": {
-      "sessions": 170,
+      "sessions": 168,
       "users": 112,
-      "pageViews": 314,
-      "avgSessionDuration": 269,
+      "pageViews": 307,
+      "avgSessionDuration": 263,
       "bounceRate": 0.5
     }
   },
   "guide.amalfi.day": {
     "name": "guide.amalfi.day",
     "propertyId": "properties/533587112",
-    "updatedAt": "2026-12-25T12:00:18.912Z",
+    "updatedAt": "2026-12-26T11:31:22.462Z",
     "trend": [
       {
         "dimensions": [
@@ -1172,8 +1153,8 @@
           "/"
         ],
         "metrics": [
-          "62",
-          "23"
+          "55",
+          "20"
         ]
       },
       {
@@ -1214,15 +1195,6 @@
       },
       {
         "dimensions": [
-          "/days"
-        ],
-        "metrics": [
-          "5",
-          "4"
-        ]
-      },
-      {
-        "dimensions": [
           "/place/belvedere-of-san-lorenzo"
         ],
         "metrics": [
@@ -1237,6 +1209,15 @@
         "metrics": [
           "4",
           "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "/days"
+        ],
+        "metrics": [
+          "3",
+          "3"
         ]
       },
       {
@@ -1309,7 +1290,7 @@
           "(direct)"
         ],
         "metrics": [
-          "30",
+          "27",
           "7"
         ]
       },
@@ -1329,7 +1310,7 @@
           "Italy"
         ],
         "metrics": [
-          "31",
+          "28",
           "8"
         ]
       },
@@ -1344,10 +1325,10 @@
       }
     ],
     "summary7d": {
-      "sessions": 32,
+      "sessions": 29,
       "users": 8,
-      "pageViews": 150,
-      "avgSessionDuration": 288,
+      "pageViews": 141,
+      "avgSessionDuration": 269,
       "bounceRate": 0.5
     },
     "summary30d": {
@@ -1361,7 +1342,7 @@
   "find.amalfi.day": {
     "name": "find.amalfi.day",
     "propertyId": "properties/531159837",
-    "updatedAt": "2026-12-25T12:00:19.844Z",
+    "updatedAt": "2026-12-26T11:31:23.027Z",
     "trend": [
       {
         "dimensions": [
@@ -1436,6 +1417,16 @@
       {
         "dimensions": [
           "20261222"
+        ],
+        "metrics": [
+          "2",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261225"
         ],
         "metrics": [
           "2",
@@ -1532,16 +1523,6 @@
           "1",
           "1"
         ]
-      },
-      {
-        "dimensions": [
-          "20261225"
-        ],
-        "metrics": [
-          "1",
-          "1",
-          "1"
-        ]
       }
     ],
     "topPages": [
@@ -1550,8 +1531,8 @@
           "/"
         ],
         "metrics": [
-          "4",
-          "5"
+          "5",
+          "6"
         ]
       },
       {
@@ -1570,8 +1551,8 @@
           "(direct)"
         ],
         "metrics": [
-          "6",
-          "6"
+          "7",
+          "7"
         ]
       },
       {
@@ -1590,8 +1571,8 @@
           "China"
         ],
         "metrics": [
-          "3",
-          "3"
+          "4",
+          "4"
         ]
       },
       {
@@ -1623,16 +1604,16 @@
       }
     ],
     "summary7d": {
-      "sessions": 7,
-      "users": 7,
-      "pageViews": 6,
+      "sessions": 8,
+      "users": 8,
+      "pageViews": 7,
       "avgSessionDuration": 2,
       "bounceRate": 1
     },
     "summary30d": {
-      "sessions": 29,
-      "users": 26,
-      "pageViews": 30,
+      "sessions": 30,
+      "users": 27,
+      "pageViews": 31,
       "avgSessionDuration": 4,
       "bounceRate": 0.8
     }

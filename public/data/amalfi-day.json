@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-25T12:00:18.117Z",
+  "updatedAt": "2026-12-26T11:31:21.831Z",
   "trend": [
     {
       "dimensions": [
@@ -155,16 +155,6 @@
     },
     {
       "dimensions": [
-        "20261125"
-      ],
-      "metrics": [
-        "5",
-        "3",
-        "11"
-      ]
-    },
-    {
-      "dimensions": [
         "20261128"
       ],
       "metrics": [
@@ -285,6 +275,16 @@
     },
     {
       "dimensions": [
+        "20261226"
+      ],
+      "metrics": [
+        "2",
+        "1",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
         "20261218"
       ],
       "metrics": [
@@ -302,6 +302,16 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261225"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -310,8 +320,8 @@
         "/timetables/"
       ],
       "metrics": [
-        "10",
-        "11"
+        "11",
+        "13"
       ]
     },
     {
@@ -334,7 +344,25 @@
     },
     {
       "dimensions": [
+        "/apartments/"
+      ],
+      "metrics": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "/blog/why-silver-moon-and-mar-di-cobalto-are-closed-in-amalfi/"
+      ],
+      "metrics": [
+        "3",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "/where-to-stay-in-atrani/"
       ],
       "metrics": [
         "3",
@@ -348,33 +376,6 @@
       "metrics": [
         "2",
         "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/where-to-stay-in-atrani/"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/apartments/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/metro-del-mare-is-back-amalfi-coast-to-cilento-by-sea/"
-      ],
-      "metrics": [
-        "1",
-        "1"
       ]
     },
     {
@@ -402,8 +403,8 @@
         "google"
       ],
       "metrics": [
-        "15",
-        "10"
+        "18",
+        "12"
       ]
     },
     {
@@ -420,8 +421,8 @@
         "facebook.com"
       ],
       "metrics": [
-        "4",
-        "4"
+        "3",
+        "3"
       ]
     },
     {
@@ -467,7 +468,7 @@
         "United States"
       ],
       "metrics": [
-        "13",
+        "14",
         "9"
       ]
     },
@@ -527,6 +528,15 @@
     },
     {
       "dimensions": [
+        "Canada"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "Ireland"
       ],
       "metrics": [
@@ -542,29 +552,20 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "Switzerland"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "summary7d": {
-    "sessions": 30,
-    "users": 21,
-    "pageViews": 29,
-    "avgSessionDuration": 34,
+    "sessions": 32,
+    "users": 22,
+    "pageViews": 32,
+    "avgSessionDuration": 40,
     "bounceRate": 0.7
   },
   "summary30d": {
-    "sessions": 170,
+    "sessions": 168,
     "users": 112,
-    "pageViews": 314,
-    "avgSessionDuration": 269,
+    "pageViews": 307,
+    "avgSessionDuration": 263,
     "bounceRate": 0.5
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-25T12:00:16.969Z",
+  "updatedAt": "2026-12-26T11:31:20.536Z",
   "trend": [
     {
       "dimensions": [
@@ -11,16 +11,6 @@
         "9",
         "4",
         "17"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261125"
-      ],
-      "metrics": [
-        "7",
-        "3",
-        "9"
       ]
     },
     {
@@ -105,6 +95,16 @@
     },
     {
       "dimensions": [
+        "20261225"
+      ],
+      "metrics": [
+        "4",
+        "1",
+        "5"
+      ]
+    },
+    {
+      "dimensions": [
         "20261128"
       ],
       "metrics": [
@@ -131,16 +131,6 @@
         "3",
         "2",
         "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261225"
-      ],
-      "metrics": [
-        "3",
-        "1",
-        "4"
       ]
     },
     {
@@ -240,8 +230,8 @@
         "/"
       ],
       "metrics": [
-        "18",
-        "10"
+        "19",
+        "11"
       ]
     },
     {
@@ -287,7 +277,7 @@
         "(direct)"
       ],
       "metrics": [
-        "10",
+        "11",
         "4"
       ]
     },
@@ -316,7 +306,7 @@
         "Italy"
       ],
       "metrics": [
-        "10",
+        "11",
         "3"
       ]
     },
@@ -331,17 +321,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 14,
+    "sessions": 15,
     "users": 5,
-    "pageViews": 22,
-    "avgSessionDuration": 199,
+    "pageViews": 23,
+    "avgSessionDuration": 185,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 83,
-    "users": 32,
-    "pageViews": 129,
-    "avgSessionDuration": 200,
+    "sessions": 77,
+    "users": 31,
+    "pageViews": 121,
+    "avgSessionDuration": 163,
     "bounceRate": 0.5
   }
 }

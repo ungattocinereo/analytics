@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-25T12:00:18.912Z",
+  "updatedAt": "2026-12-26T11:31:22.462Z",
   "trend": [
     {
       "dimensions": [
@@ -120,8 +120,8 @@
         "/"
       ],
       "metrics": [
-        "62",
-        "23"
+        "55",
+        "20"
       ]
     },
     {
@@ -162,15 +162,6 @@
     },
     {
       "dimensions": [
-        "/days"
-      ],
-      "metrics": [
-        "5",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
         "/place/belvedere-of-san-lorenzo"
       ],
       "metrics": [
@@ -185,6 +176,15 @@
       "metrics": [
         "4",
         "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/days"
+      ],
+      "metrics": [
+        "3",
+        "3"
       ]
     },
     {
@@ -257,7 +257,7 @@
         "(direct)"
       ],
       "metrics": [
-        "30",
+        "27",
         "7"
       ]
     },
@@ -277,7 +277,7 @@
         "Italy"
       ],
       "metrics": [
-        "31",
+        "28",
         "8"
       ]
     },
@@ -292,10 +292,10 @@
     }
   ],
   "summary7d": {
-    "sessions": 32,
+    "sessions": 29,
     "users": 8,
-    "pageViews": 150,
-    "avgSessionDuration": 288,
+    "pageViews": 141,
+    "avgSessionDuration": 269,
     "bounceRate": 0.5
   },
   "summary30d": {
