@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-26T11:31:22.462Z",
+  "updatedAt": "2026-12-27T11:40:02.691Z",
   "trend": [
     {
       "dimensions": [
@@ -180,15 +180,6 @@
     },
     {
       "dimensions": [
-        "/days"
-      ],
-      "metrics": [
-        "3",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
         "/place/church-of-saint-mary-magdalene"
       ],
       "metrics": [
@@ -249,6 +240,15 @@
         "2",
         "2"
       ]
+    },
+    {
+      "dimensions": [
+        "/place/la-tramontina-amalfi"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
     }
   ],
   "sources": [
@@ -257,7 +257,7 @@
         "(direct)"
       ],
       "metrics": [
-        "27",
+        "25",
         "7"
       ]
     },
@@ -277,7 +277,7 @@
         "Italy"
       ],
       "metrics": [
-        "28",
+        "26",
         "8"
       ]
     },
@@ -292,11 +292,11 @@
     }
   ],
   "summary7d": {
-    "sessions": 29,
+    "sessions": 27,
     "users": 8,
-    "pageViews": 141,
-    "avgSessionDuration": 269,
-    "bounceRate": 0.5
+    "pageViews": 139,
+    "avgSessionDuration": 289,
+    "bounceRate": 0.4
   },
   "summary30d": {
     "sessions": 45,

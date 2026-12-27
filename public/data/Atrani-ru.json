@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-26T11:31:20.536Z",
+  "updatedAt": "2026-12-27T11:40:00.435Z",
   "trend": [
     {
       "dimensions": [
@@ -41,16 +41,6 @@
         "7",
         "3",
         "14"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261126"
-      ],
-      "metrics": [
-        "5",
-        "3",
-        "7"
       ]
     },
     {
@@ -260,15 +250,6 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "/transport"
-      ],
-      "metrics": [
-        "1",
-        "2"
-      ]
     }
   ],
   "sources": [
@@ -283,20 +264,20 @@
     },
     {
       "dimensions": [
-        "yandex.ru"
-      ],
-      "metrics": [
-        "3",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "(not set)"
       ],
       "metrics": [
         "1",
         "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "yandex.ru"
+      ],
+      "metrics": [
+        "1",
+        "0"
       ]
     }
   ],
@@ -315,23 +296,23 @@
         "Russia"
       ],
       "metrics": [
-        "4",
-        "2"
+        "2",
+        "1"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 15,
-    "users": 5,
-    "pageViews": 23,
-    "avgSessionDuration": 185,
+    "sessions": 13,
+    "users": 4,
+    "pageViews": 22,
+    "avgSessionDuration": 198,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 77,
-    "users": 31,
-    "pageViews": 121,
-    "avgSessionDuration": 163,
+    "sessions": 72,
+    "users": 29,
+    "pageViews": 114,
+    "avgSessionDuration": 174,
     "bounceRate": 0.5
   }
 }
