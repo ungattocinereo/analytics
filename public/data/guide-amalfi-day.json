@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-27T11:40:02.691Z",
+  "updatedAt": "2026-12-28T13:59:45.510Z",
   "trend": [
     {
       "dimensions": [
@@ -61,6 +61,16 @@
         "2",
         "0",
         "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261227"
+      ],
+      "metrics": [
+        "2",
+        "2",
+        "16"
       ]
     },
     {
@@ -135,6 +145,15 @@
     },
     {
       "dimensions": [
+        "/ru"
+      ],
+      "metrics": [
+        "10",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "/list"
       ],
       "metrics": [
@@ -162,16 +181,16 @@
     },
     {
       "dimensions": [
-        "/place/belvedere-of-san-lorenzo"
+        "/ru/places"
       ],
       "metrics": [
-        "4",
-        "2"
+        "6",
+        "4"
       ]
     },
     {
       "dimensions": [
-        "/ru/places"
+        "/place/belvedere-of-san-lorenzo"
       ],
       "metrics": [
         "4",
@@ -240,15 +259,6 @@
         "2",
         "2"
       ]
-    },
-    {
-      "dimensions": [
-        "/place/la-tramontina-amalfi"
-      ],
-      "metrics": [
-        "2",
-        "2"
-      ]
     }
   ],
   "sources": [
@@ -257,8 +267,8 @@
         "(direct)"
       ],
       "metrics": [
-        "25",
-        "7"
+        "26",
+        "8"
       ]
     },
     {
@@ -267,6 +277,15 @@
       ],
       "metrics": [
         "2",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "chatgpt.com"
+      ],
+      "metrics": [
+        "1",
         "1"
       ]
     }
@@ -283,6 +302,15 @@
     },
     {
       "dimensions": [
+        "Russia"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "Denmark"
       ],
       "metrics": [
@@ -292,17 +320,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 27,
-    "users": 8,
-    "pageViews": 139,
-    "avgSessionDuration": 289,
+    "sessions": 29,
+    "users": 10,
+    "pageViews": 155,
+    "avgSessionDuration": 309,
     "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 45,
-    "users": 17,
-    "pageViews": 209,
-    "avgSessionDuration": 297,
+    "sessions": 47,
+    "users": 19,
+    "pageViews": 225,
+    "avgSessionDuration": 309,
     "bounceRate": 0.4
   }
 }
