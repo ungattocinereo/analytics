@@ -2,7 +2,7 @@
   "Atrani.ru": {
     "name": "Atrani.ru",
     "propertyId": "properties/353046676",
-    "updatedAt": "2026-12-28T13:59:43.386Z",
+    "updatedAt": "2026-12-29T13:24:01.495Z",
     "trend": [
       {
         "dimensions": [
@@ -92,16 +92,6 @@
           "4",
           "1",
           "5"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261128"
-        ],
-        "metrics": [
-          "3",
-          "2",
-          "4"
         ]
       },
       {
@@ -211,8 +201,8 @@
           "/"
         ],
         "metrics": [
-          "19",
-          "11"
+          "17",
+          "10"
         ]
       },
       {
@@ -240,7 +230,7 @@
           "(direct)"
         ],
         "metrics": [
-          "10",
+          "9",
           "3"
         ]
       },
@@ -269,7 +259,7 @@
           "Italy"
         ],
         "metrics": [
-          "11",
+          "10",
           "3"
         ]
       },
@@ -284,24 +274,24 @@
       }
     ],
     "summary7d": {
-      "sessions": 12,
+      "sessions": 11,
       "users": 3,
-      "pageViews": 21,
-      "avgSessionDuration": 211,
+      "pageViews": 19,
+      "avgSessionDuration": 81,
       "bounceRate": 0.6
     },
     "summary30d": {
-      "sessions": 71,
-      "users": 28,
-      "pageViews": 113,
-      "avgSessionDuration": 176,
+      "sessions": 68,
+      "users": 27,
+      "pageViews": 109,
+      "avgSessionDuration": 170,
       "bounceRate": 0.5
     }
   },
   "Cinereo.it": {
     "name": "Cinereo.it",
     "propertyId": "properties/362803366",
-    "updatedAt": "2026-12-28T13:59:44.129Z",
+    "updatedAt": "2026-12-29T13:24:02.082Z",
     "trend": [
       {
         "dimensions": [
@@ -435,7 +425,7 @@
   "amalfi.day": {
     "name": "amalfi.day",
     "propertyId": "properties/306713351",
-    "updatedAt": "2026-12-28T13:59:44.825Z",
+    "updatedAt": "2026-12-29T13:24:02.832Z",
     "trend": [
       {
         "dimensions": [
@@ -609,12 +599,12 @@
       },
       {
         "dimensions": [
-          "20261128"
+          "20261228"
         ],
         "metrics": [
-          "5",
-          "3",
-          "14"
+          "6",
+          "4",
+          "9"
         ]
       },
       {
@@ -689,16 +679,6 @@
       },
       {
         "dimensions": [
-          "20261228"
-        ],
-        "metrics": [
-          "3",
-          "1",
-          "3"
-        ]
-      },
-      {
-        "dimensions": [
           "20261219"
         ],
         "metrics": [
@@ -715,6 +695,16 @@
           "2",
           "1",
           "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261229"
+        ],
+        "metrics": [
+          "2",
+          "2",
+          "2"
         ]
       },
       {
@@ -754,7 +744,7 @@
           "/timetables/"
         ],
         "metrics": [
-          "14",
+          "15",
           "15"
         ]
       },
@@ -769,20 +759,20 @@
       },
       {
         "dimensions": [
-          "/apartments/"
+          "/"
         ],
         "metrics": [
-          "5",
-          "4"
+          "6",
+          "5"
         ]
       },
       {
         "dimensions": [
-          "/"
+          "/apartments/"
         ],
         "metrics": [
-          "4",
-          "4"
+          "6",
+          "5"
         ]
       },
       {
@@ -790,8 +780,8 @@
           "/parking/"
         ],
         "metrics": [
-          "3",
-          "2"
+          "4",
+          "3"
         ]
       },
       {
@@ -823,7 +813,25 @@
       },
       {
         "dimensions": [
+          "/directions/"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
           "/experience/car-tours/"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/experience/scooter/"
         ],
         "metrics": [
           "1",
@@ -855,8 +863,8 @@
           "google"
         ],
         "metrics": [
-          "21",
-          "15"
+          "23",
+          "18"
         ]
       },
       {
@@ -864,7 +872,7 @@
           "(direct)"
         ],
         "metrics": [
-          "13",
+          "14",
           "8"
         ]
       },
@@ -893,7 +901,7 @@
           "Italy"
         ],
         "metrics": [
-          "9",
+          "10",
           "7"
         ]
       },
@@ -902,7 +910,7 @@
           "United States"
         ],
         "metrics": [
-          "9",
+          "8",
           "6"
         ]
       },
@@ -953,6 +961,15 @@
       },
       {
         "dimensions": [
+          "Switzerland"
+        ],
+        "metrics": [
+          "2",
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
           "Brazil"
         ],
         "metrics": [
@@ -968,36 +985,27 @@
           "1",
           "1"
         ]
-      },
-      {
-        "dimensions": [
-          "Canada"
-        ],
-        "metrics": [
-          "1",
-          "1"
-        ]
       }
     ],
     "summary7d": {
-      "sessions": 36,
-      "users": 25,
-      "pageViews": 42,
-      "avgSessionDuration": 78,
-      "bounceRate": 0.6
+      "sessions": 39,
+      "users": 28,
+      "pageViews": 49,
+      "avgSessionDuration": 115,
+      "bounceRate": 0.5
     },
     "summary30d": {
       "sessions": 177,
-      "users": 117,
-      "pageViews": 321,
-      "avgSessionDuration": 260,
+      "users": 118,
+      "pageViews": 315,
+      "avgSessionDuration": 249,
       "bounceRate": 0.5
     }
   },
   "guide.amalfi.day": {
     "name": "guide.amalfi.day",
     "propertyId": "properties/533587112",
-    "updatedAt": "2026-12-28T13:59:45.510Z",
+    "updatedAt": "2026-12-29T13:24:03.139Z",
     "trend": [
       {
         "dimensions": [
@@ -1333,7 +1341,7 @@
   "find.amalfi.day": {
     "name": "find.amalfi.day",
     "propertyId": "properties/531159837",
-    "updatedAt": "2026-12-28T13:59:45.934Z",
+    "updatedAt": "2026-12-29T13:24:03.684Z",
     "trend": [
       {
         "dimensions": [
@@ -1413,6 +1421,16 @@
           "2",
           "2",
           "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261228"
+        ],
+        "metrics": [
+          "2",
+          "2",
+          "8"
         ]
       },
       {
@@ -1522,8 +1540,17 @@
           "/"
         ],
         "metrics": [
-          "5",
+          "9",
           "6"
+        ]
+      },
+      {
+        "dimensions": [
+          "/route/atrani-house.html"
+        ],
+        "metrics": [
+          "4",
+          "2"
         ]
       },
       {
@@ -1551,17 +1578,8 @@
           "(direct)"
         ],
         "metrics": [
-          "7",
-          "7"
-        ]
-      },
-      {
-        "dimensions": [
-          "(not set)"
-        ],
-        "metrics": [
-          "1",
-          "1"
+          "9",
+          "9"
         ]
       }
     ],
@@ -1577,7 +1595,7 @@
       },
       {
         "dimensions": [
-          "United States"
+          "Spain"
         ],
         "metrics": [
           "2",
@@ -1586,11 +1604,11 @@
       },
       {
         "dimensions": [
-          "Germany"
+          "United States"
         ],
         "metrics": [
-          "1",
-          "1"
+          "2",
+          "2"
         ]
       },
       {
@@ -1604,18 +1622,18 @@
       }
     ],
     "summary7d": {
-      "sessions": 8,
-      "users": 8,
-      "pageViews": 9,
-      "avgSessionDuration": 5,
-      "bounceRate": 0.9
+      "sessions": 9,
+      "users": 9,
+      "pageViews": 17,
+      "avgSessionDuration": 132,
+      "bounceRate": 0.7
     },
     "summary30d": {
-      "sessions": 29,
-      "users": 27,
-      "pageViews": 32,
-      "avgSessionDuration": 5,
-      "bounceRate": 0.8
+      "sessions": 31,
+      "users": 29,
+      "pageViews": 40,
+      "avgSessionDuration": 42,
+      "bounceRate": 0.7
     }
   }
 }

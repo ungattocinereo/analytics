@@ -1,7 +1,7 @@
 {
   "name": "find.amalfi.day",
   "propertyId": "properties/531159837",
-  "updatedAt": "2026-12-28T13:59:45.934Z",
+  "updatedAt": "2026-12-29T13:24:03.684Z",
   "trend": [
     {
       "dimensions": [
@@ -81,6 +81,16 @@
         "2",
         "2",
         "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261228"
+      ],
+      "metrics": [
+        "2",
+        "2",
+        "8"
       ]
     },
     {
@@ -190,8 +200,17 @@
         "/"
       ],
       "metrics": [
-        "5",
+        "9",
         "6"
+      ]
+    },
+    {
+      "dimensions": [
+        "/route/atrani-house.html"
+      ],
+      "metrics": [
+        "4",
+        "2"
       ]
     },
     {
@@ -219,17 +238,8 @@
         "(direct)"
       ],
       "metrics": [
-        "7",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
-        "(not set)"
-      ],
-      "metrics": [
-        "1",
-        "1"
+        "9",
+        "9"
       ]
     }
   ],
@@ -245,7 +255,7 @@
     },
     {
       "dimensions": [
-        "United States"
+        "Spain"
       ],
       "metrics": [
         "2",
@@ -254,11 +264,11 @@
     },
     {
       "dimensions": [
-        "Germany"
+        "United States"
       ],
       "metrics": [
-        "1",
-        "1"
+        "2",
+        "2"
       ]
     },
     {
@@ -272,17 +282,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 8,
-    "users": 8,
-    "pageViews": 9,
-    "avgSessionDuration": 5,
-    "bounceRate": 0.9
+    "sessions": 9,
+    "users": 9,
+    "pageViews": 17,
+    "avgSessionDuration": 132,
+    "bounceRate": 0.7
   },
   "summary30d": {
-    "sessions": 29,
-    "users": 27,
-    "pageViews": 32,
-    "avgSessionDuration": 5,
-    "bounceRate": 0.8
+    "sessions": 31,
+    "users": 29,
+    "pageViews": 40,
+    "avgSessionDuration": 42,
+    "bounceRate": 0.7
   }
 }
