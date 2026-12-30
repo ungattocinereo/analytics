@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-29T13:24:02.832Z",
+  "updatedAt": "2026-12-30T12:39:07.857Z",
   "trend": [
     {
       "dimensions": [
@@ -65,16 +65,6 @@
     },
     {
       "dimensions": [
-        "20261129"
-      ],
-      "metrics": [
-        "7",
-        "5",
-        "14"
-      ]
-    },
-    {
-      "dimensions": [
         "20261130"
       ],
       "metrics": [
@@ -121,6 +111,16 @@
         "7",
         "6",
         "8"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261229"
+      ],
+      "metrics": [
+        "7",
+        "7",
+        "9"
       ]
     },
     {
@@ -275,16 +275,6 @@
     },
     {
       "dimensions": [
-        "20261229"
-      ],
-      "metrics": [
-        "2",
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "20261218"
       ],
       "metrics": [
@@ -312,6 +302,16 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261230"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "4"
+      ]
     }
   ],
   "topPages": [
@@ -320,17 +320,17 @@
         "/timetables/"
       ],
       "metrics": [
-        "15",
-        "15"
+        "13",
+        "13"
       ]
     },
     {
       "dimensions": [
-        "/ferry-timetables/"
+        "/apartments/"
       ],
       "metrics": [
-        "7",
-        "8"
+        "9",
+        "7"
       ]
     },
     {
@@ -344,11 +344,11 @@
     },
     {
       "dimensions": [
-        "/apartments/"
+        "/ferry-timetables/"
       ],
       "metrics": [
         "6",
-        "5"
+        "7"
       ]
     },
     {
@@ -356,8 +356,8 @@
         "/parking/"
       ],
       "metrics": [
-        "4",
-        "3"
+        "5",
+        "4"
       ]
     },
     {
@@ -366,7 +366,7 @@
       ],
       "metrics": [
         "3",
-        "3"
+        "2"
       ]
     },
     {
@@ -376,6 +376,24 @@
       "metrics": [
         "2",
         "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/apartments/carina/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/book/awesome/"
+      ],
+      "metrics": [
+        "1",
+        "1"
       ]
     },
     {
@@ -439,8 +457,8 @@
         "google"
       ],
       "metrics": [
-        "23",
-        "18"
+        "22",
+        "19"
       ]
     },
     {
@@ -449,7 +467,7 @@
       ],
       "metrics": [
         "14",
-        "8"
+        "9"
       ]
     },
     {
@@ -477,8 +495,8 @@
         "Italy"
       ],
       "metrics": [
-        "10",
-        "7"
+        "11",
+        "9"
       ]
     },
     {
@@ -486,17 +504,8 @@
         "United States"
       ],
       "metrics": [
-        "8",
-        "6"
-      ]
-    },
-    {
-      "dimensions": [
-        "India"
-      ],
-      "metrics": [
-        "3",
-        "2"
+        "6",
+        "5"
       ]
     },
     {
@@ -510,7 +519,7 @@
     },
     {
       "dimensions": [
-        "Germany"
+        "Hong Kong"
       ],
       "metrics": [
         "2",
@@ -519,11 +528,20 @@
     },
     {
       "dimensions": [
-        "Hong Kong"
+        "India"
       ],
       "metrics": [
         "2",
-        "1"
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Latvia"
+      ],
+      "metrics": [
+        "2",
+        "2"
       ]
     },
     {
@@ -564,17 +582,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 39,
-    "users": 28,
-    "pageViews": 49,
-    "avgSessionDuration": 115,
+    "sessions": 38,
+    "users": 30,
+    "pageViews": 53,
+    "avgSessionDuration": 129,
     "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 177,
-    "users": 118,
-    "pageViews": 315,
-    "avgSessionDuration": 249,
+    "sessions": 176,
+    "users": 119,
+    "pageViews": 312,
+    "avgSessionDuration": 237,
     "bounceRate": 0.5
   }
 }

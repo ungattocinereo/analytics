@@ -1,7 +1,7 @@
 {
   "name": "Cinereo.it",
   "propertyId": "properties/362803366",
-  "updatedAt": "2026-12-29T13:24:02.082Z",
+  "updatedAt": "2026-12-30T12:39:07.176Z",
   "trend": [
     {
       "dimensions": [
@@ -82,6 +82,16 @@
         "0",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "20261230"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -90,8 +100,8 @@
         "/"
       ],
       "metrics": [
-        "3",
-        "3"
+        "2",
+        "2"
       ]
     }
   ],
@@ -101,34 +111,61 @@
         "(direct)"
       ],
       "metrics": [
-        "3",
+        "1",
         "0"
+      ]
+    },
+    {
+      "dimensions": [
+        "google"
+      ],
+      "metrics": [
+        "1",
+        "1"
       ]
     }
   ],
   "countries": [
     {
       "dimensions": [
+        "Cyprus"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "Italy"
       ],
       "metrics": [
-        "3",
+        "1",
         "0"
+      ]
+    },
+    {
+      "dimensions": [
+        "Ukraine"
+      ],
+      "metrics": [
+        "1",
+        "1"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 3,
-    "users": 0,
-    "pageViews": 3,
-    "avgSessionDuration": 0,
-    "bounceRate": 1
+    "sessions": 2,
+    "users": 1,
+    "pageViews": 2,
+    "avgSessionDuration": 15,
+    "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 11,
-    "users": 7,
-    "pageViews": 12,
-    "avgSessionDuration": 14,
+    "sessions": 12,
+    "users": 8,
+    "pageViews": 13,
+    "avgSessionDuration": 16,
     "bounceRate": 0.8
   }
 }

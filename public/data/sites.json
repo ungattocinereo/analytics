@@ -2,18 +2,8 @@
   "Atrani.ru": {
     "name": "Atrani.ru",
     "propertyId": "properties/353046676",
-    "updatedAt": "2026-12-29T13:24:01.495Z",
+    "updatedAt": "2026-12-30T12:39:06.505Z",
     "trend": [
-      {
-        "dimensions": [
-          "20261129"
-        ],
-        "metrics": [
-          "9",
-          "4",
-          "17"
-        ]
-      },
       {
         "dimensions": [
           "20261206"
@@ -281,17 +271,17 @@
       "bounceRate": 0.6
     },
     "summary30d": {
-      "sessions": 68,
-      "users": 27,
-      "pageViews": 109,
-      "avgSessionDuration": 170,
+      "sessions": 59,
+      "users": 25,
+      "pageViews": 92,
+      "avgSessionDuration": 157,
       "bounceRate": 0.5
     }
   },
   "Cinereo.it": {
     "name": "Cinereo.it",
     "propertyId": "properties/362803366",
-    "updatedAt": "2026-12-29T13:24:02.082Z",
+    "updatedAt": "2026-12-30T12:39:07.176Z",
     "trend": [
       {
         "dimensions": [
@@ -372,6 +362,16 @@
           "0",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "20261230"
+        ],
+        "metrics": [
+          "1",
+          "1",
+          "1"
+        ]
       }
     ],
     "topPages": [
@@ -380,8 +380,8 @@
           "/"
         ],
         "metrics": [
-          "3",
-          "3"
+          "2",
+          "2"
         ]
       }
     ],
@@ -391,41 +391,68 @@
           "(direct)"
         ],
         "metrics": [
-          "3",
+          "1",
           "0"
+        ]
+      },
+      {
+        "dimensions": [
+          "google"
+        ],
+        "metrics": [
+          "1",
+          "1"
         ]
       }
     ],
     "countries": [
       {
         "dimensions": [
+          "Cyprus"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
           "Italy"
         ],
         "metrics": [
-          "3",
+          "1",
           "0"
+        ]
+      },
+      {
+        "dimensions": [
+          "Ukraine"
+        ],
+        "metrics": [
+          "1",
+          "1"
         ]
       }
     ],
     "summary7d": {
-      "sessions": 3,
-      "users": 0,
-      "pageViews": 3,
-      "avgSessionDuration": 0,
-      "bounceRate": 1
+      "sessions": 2,
+      "users": 1,
+      "pageViews": 2,
+      "avgSessionDuration": 15,
+      "bounceRate": 0.5
     },
     "summary30d": {
-      "sessions": 11,
-      "users": 7,
-      "pageViews": 12,
-      "avgSessionDuration": 14,
+      "sessions": 12,
+      "users": 8,
+      "pageViews": 13,
+      "avgSessionDuration": 16,
       "bounceRate": 0.8
     }
   },
   "amalfi.day": {
     "name": "amalfi.day",
     "propertyId": "properties/306713351",
-    "updatedAt": "2026-12-29T13:24:02.832Z",
+    "updatedAt": "2026-12-30T12:39:07.857Z",
     "trend": [
       {
         "dimensions": [
@@ -489,16 +516,6 @@
       },
       {
         "dimensions": [
-          "20261129"
-        ],
-        "metrics": [
-          "7",
-          "5",
-          "14"
-        ]
-      },
-      {
-        "dimensions": [
           "20261130"
         ],
         "metrics": [
@@ -545,6 +562,16 @@
           "7",
           "6",
           "8"
+        ]
+      },
+      {
+        "dimensions": [
+          "20261229"
+        ],
+        "metrics": [
+          "7",
+          "7",
+          "9"
         ]
       },
       {
@@ -699,16 +726,6 @@
       },
       {
         "dimensions": [
-          "20261229"
-        ],
-        "metrics": [
-          "2",
-          "2",
-          "2"
-        ]
-      },
-      {
-        "dimensions": [
           "20261218"
         ],
         "metrics": [
@@ -736,6 +753,16 @@
           "1",
           "1"
         ]
+      },
+      {
+        "dimensions": [
+          "20261230"
+        ],
+        "metrics": [
+          "1",
+          "1",
+          "4"
+        ]
       }
     ],
     "topPages": [
@@ -744,17 +771,17 @@
           "/timetables/"
         ],
         "metrics": [
-          "15",
-          "15"
+          "13",
+          "13"
         ]
       },
       {
         "dimensions": [
-          "/ferry-timetables/"
+          "/apartments/"
         ],
         "metrics": [
-          "7",
-          "8"
+          "9",
+          "7"
         ]
       },
       {
@@ -768,11 +795,11 @@
       },
       {
         "dimensions": [
-          "/apartments/"
+          "/ferry-timetables/"
         ],
         "metrics": [
           "6",
-          "5"
+          "7"
         ]
       },
       {
@@ -780,8 +807,8 @@
           "/parking/"
         ],
         "metrics": [
-          "4",
-          "3"
+          "5",
+          "4"
         ]
       },
       {
@@ -790,7 +817,7 @@
         ],
         "metrics": [
           "3",
-          "3"
+          "2"
         ]
       },
       {
@@ -800,6 +827,24 @@
         "metrics": [
           "2",
           "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "/apartments/carina/"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/book/awesome/"
+        ],
+        "metrics": [
+          "1",
+          "1"
         ]
       },
       {
@@ -863,8 +908,8 @@
           "google"
         ],
         "metrics": [
-          "23",
-          "18"
+          "22",
+          "19"
         ]
       },
       {
@@ -873,7 +918,7 @@
         ],
         "metrics": [
           "14",
-          "8"
+          "9"
         ]
       },
       {
@@ -901,8 +946,8 @@
           "Italy"
         ],
         "metrics": [
-          "10",
-          "7"
+          "11",
+          "9"
         ]
       },
       {
@@ -910,17 +955,8 @@
           "United States"
         ],
         "metrics": [
-          "8",
-          "6"
-        ]
-      },
-      {
-        "dimensions": [
-          "India"
-        ],
-        "metrics": [
-          "3",
-          "2"
+          "6",
+          "5"
         ]
       },
       {
@@ -934,7 +970,7 @@
       },
       {
         "dimensions": [
-          "Germany"
+          "Hong Kong"
         ],
         "metrics": [
           "2",
@@ -943,11 +979,20 @@
       },
       {
         "dimensions": [
-          "Hong Kong"
+          "India"
         ],
         "metrics": [
           "2",
-          "1"
+          "2"
+        ]
+      },
+      {
+        "dimensions": [
+          "Latvia"
+        ],
+        "metrics": [
+          "2",
+          "2"
         ]
       },
       {
@@ -988,24 +1033,24 @@
       }
     ],
     "summary7d": {
-      "sessions": 39,
-      "users": 28,
-      "pageViews": 49,
-      "avgSessionDuration": 115,
+      "sessions": 38,
+      "users": 30,
+      "pageViews": 53,
+      "avgSessionDuration": 129,
       "bounceRate": 0.5
     },
     "summary30d": {
-      "sessions": 177,
-      "users": 118,
-      "pageViews": 315,
-      "avgSessionDuration": 249,
+      "sessions": 176,
+      "users": 119,
+      "pageViews": 312,
+      "avgSessionDuration": 237,
       "bounceRate": 0.5
     }
   },
   "guide.amalfi.day": {
     "name": "guide.amalfi.day",
     "propertyId": "properties/533587112",
-    "updatedAt": "2026-12-29T13:24:03.139Z",
+    "updatedAt": "2026-12-30T12:39:08.543Z",
     "trend": [
       {
         "dimensions": [
@@ -1025,16 +1070,6 @@
           "5",
           "4",
           "26"
-        ]
-      },
-      {
-        "dimensions": [
-          "20261129"
-        ],
-        "metrics": [
-          "4",
-          "3",
-          "22"
         ]
       },
       {
@@ -1131,47 +1166,11 @@
     "topPages": [
       {
         "dimensions": [
-          "/"
-        ],
-        "metrics": [
-          "55",
-          "20"
-        ]
-      },
-      {
-        "dimensions": [
-          "/places"
-        ],
-        "metrics": [
-          "25",
-          "7"
-        ]
-      },
-      {
-        "dimensions": [
           "/ru"
         ],
         "metrics": [
           "10",
           "2"
-        ]
-      },
-      {
-        "dimensions": [
-          "/list"
-        ],
-        "metrics": [
-          "7",
-          "7"
-        ]
-      },
-      {
-        "dimensions": [
-          "/info"
-        ],
-        "metrics": [
-          "6",
-          "6"
         ]
       },
       {
@@ -1194,20 +1193,11 @@
       },
       {
         "dimensions": [
-          "/place/belvedere-of-san-lorenzo"
+          "/places"
         ],
         "metrics": [
           "4",
           "2"
-        ]
-      },
-      {
-        "dimensions": [
-          "/place/church-of-saint-mary-magdalene"
-        ],
-        "metrics": [
-          "3",
-          "3"
         ]
       },
       {
@@ -1221,47 +1211,74 @@
       },
       {
         "dimensions": [
-          "/place/le-arcate-atrani"
+          "/place/la-tramontina-amalfi"
         ],
         "metrics": [
-          "3",
+          "2",
           "2"
         ]
       },
       {
         "dimensions": [
-          "/place/le-palme-atrani"
+          "/"
         ],
         "metrics": [
-          "3",
+          "1",
           "1"
         ]
       },
       {
         "dimensions": [
-          "/place/the-lemon-path-sentiero-dei-limoni"
+          "/ru/days"
         ],
         "metrics": [
-          "3",
-          "2"
+          "1",
+          "1"
         ]
       },
       {
         "dimensions": [
-          "/es/place/waterfall-of-atrani"
+          "/ru/place/le-palme-atrani"
         ],
         "metrics": [
-          "2",
-          "2"
+          "1",
+          "1"
         ]
       },
       {
         "dimensions": [
-          "/place/duomo-di-santandrea-amalfi-cathedral"
+          "/ru/place/path-of-the-gods-sentiero-degli-dei"
         ],
         "metrics": [
-          "2",
-          "2"
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/ru/place/the-lemon-path-sentiero-dei-limoni"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/ru/place/torre-dello-ziro"
+        ],
+        "metrics": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "dimensions": [
+          "/ru/place/waterfall-of-atrani"
+        ],
+        "metrics": [
+          "1",
+          "1"
         ]
       }
     ],
@@ -1271,8 +1288,8 @@
           "(direct)"
         ],
         "metrics": [
-          "26",
-          "8"
+          "3",
+          "2"
         ]
       },
       {
@@ -1300,8 +1317,8 @@
           "Italy"
         ],
         "metrics": [
-          "26",
-          "8"
+          "3",
+          "2"
         ]
       },
       {
@@ -1324,24 +1341,24 @@
       }
     ],
     "summary7d": {
-      "sessions": 29,
-      "users": 10,
-      "pageViews": 155,
-      "avgSessionDuration": 309,
-      "bounceRate": 0.4
+      "sessions": 6,
+      "users": 4,
+      "pageViews": 38,
+      "avgSessionDuration": 270,
+      "bounceRate": 0.2
     },
     "summary30d": {
-      "sessions": 47,
-      "users": 19,
-      "pageViews": 225,
-      "avgSessionDuration": 309,
+      "sessions": 43,
+      "users": 17,
+      "pageViews": 203,
+      "avgSessionDuration": 286,
       "bounceRate": 0.4
     }
   },
   "find.amalfi.day": {
     "name": "find.amalfi.day",
     "propertyId": "properties/531159837",
-    "updatedAt": "2026-12-29T13:24:03.684Z",
+    "updatedAt": "2026-12-30T12:39:09.078Z",
     "trend": [
       {
         "dimensions": [
@@ -1558,8 +1575,8 @@
           "/a/"
         ],
         "metrics": [
-          "3",
-          "3"
+          "1",
+          "1"
         ]
       },
       {
@@ -1578,8 +1595,8 @@
           "(direct)"
         ],
         "metrics": [
-          "9",
-          "9"
+          "7",
+          "7"
         ]
       }
     ],
@@ -1604,15 +1621,6 @@
       },
       {
         "dimensions": [
-          "United States"
-        ],
-        "metrics": [
-          "2",
-          "2"
-        ]
-      },
-      {
-        "dimensions": [
           "Italy"
         ],
         "metrics": [
@@ -1622,11 +1630,11 @@
       }
     ],
     "summary7d": {
-      "sessions": 9,
-      "users": 9,
-      "pageViews": 17,
-      "avgSessionDuration": 132,
-      "bounceRate": 0.7
+      "sessions": 7,
+      "users": 7,
+      "pageViews": 15,
+      "avgSessionDuration": 168,
+      "bounceRate": 0.6
     },
     "summary30d": {
       "sessions": 31,

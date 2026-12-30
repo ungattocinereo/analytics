@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-29T13:24:03.139Z",
+  "updatedAt": "2026-12-30T12:39:08.543Z",
   "trend": [
     {
       "dimensions": [
@@ -21,16 +21,6 @@
         "5",
         "4",
         "26"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261129"
-      ],
-      "metrics": [
-        "4",
-        "3",
-        "22"
       ]
     },
     {
@@ -127,47 +117,11 @@
   "topPages": [
     {
       "dimensions": [
-        "/"
-      ],
-      "metrics": [
-        "55",
-        "20"
-      ]
-    },
-    {
-      "dimensions": [
-        "/places"
-      ],
-      "metrics": [
-        "25",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
         "/ru"
       ],
       "metrics": [
         "10",
         "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/list"
-      ],
-      "metrics": [
-        "7",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
-        "/info"
-      ],
-      "metrics": [
-        "6",
-        "6"
       ]
     },
     {
@@ -190,20 +144,11 @@
     },
     {
       "dimensions": [
-        "/place/belvedere-of-san-lorenzo"
+        "/places"
       ],
       "metrics": [
         "4",
         "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/place/church-of-saint-mary-magdalene"
-      ],
-      "metrics": [
-        "3",
-        "3"
       ]
     },
     {
@@ -217,47 +162,74 @@
     },
     {
       "dimensions": [
-        "/place/le-arcate-atrani"
+        "/place/la-tramontina-amalfi"
       ],
       "metrics": [
-        "3",
+        "2",
         "2"
       ]
     },
     {
       "dimensions": [
-        "/place/le-palme-atrani"
+        "/"
       ],
       "metrics": [
-        "3",
+        "1",
         "1"
       ]
     },
     {
       "dimensions": [
-        "/place/the-lemon-path-sentiero-dei-limoni"
+        "/ru/days"
       ],
       "metrics": [
-        "3",
-        "2"
+        "1",
+        "1"
       ]
     },
     {
       "dimensions": [
-        "/es/place/waterfall-of-atrani"
+        "/ru/place/le-palme-atrani"
       ],
       "metrics": [
-        "2",
-        "2"
+        "1",
+        "1"
       ]
     },
     {
       "dimensions": [
-        "/place/duomo-di-santandrea-amalfi-cathedral"
+        "/ru/place/path-of-the-gods-sentiero-degli-dei"
       ],
       "metrics": [
-        "2",
-        "2"
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/ru/place/the-lemon-path-sentiero-dei-limoni"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/ru/place/torre-dello-ziro"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/ru/place/waterfall-of-atrani"
+      ],
+      "metrics": [
+        "1",
+        "1"
       ]
     }
   ],
@@ -267,8 +239,8 @@
         "(direct)"
       ],
       "metrics": [
-        "26",
-        "8"
+        "3",
+        "2"
       ]
     },
     {
@@ -296,8 +268,8 @@
         "Italy"
       ],
       "metrics": [
-        "26",
-        "8"
+        "3",
+        "2"
       ]
     },
     {
@@ -320,17 +292,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 29,
-    "users": 10,
-    "pageViews": 155,
-    "avgSessionDuration": 309,
-    "bounceRate": 0.4
+    "sessions": 6,
+    "users": 4,
+    "pageViews": 38,
+    "avgSessionDuration": 270,
+    "bounceRate": 0.2
   },
   "summary30d": {
-    "sessions": 47,
-    "users": 19,
-    "pageViews": 225,
-    "avgSessionDuration": 309,
+    "sessions": 43,
+    "users": 17,
+    "pageViews": 203,
+    "avgSessionDuration": 286,
     "bounceRate": 0.4
   }
 }
