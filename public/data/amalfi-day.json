@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-30T12:39:07.857Z",
+  "updatedAt": "2026-12-31T12:56:26.487Z",
   "trend": [
     {
       "dimensions": [
@@ -65,12 +65,12 @@
     },
     {
       "dimensions": [
-        "20261130"
+        "20261230"
       ],
       "metrics": [
-        "7",
-        "6",
-        "7"
+        "8",
+        "4",
+        "11"
       ]
     },
     {
@@ -305,12 +305,12 @@
     },
     {
       "dimensions": [
-        "20261230"
+        "20261231"
       ],
       "metrics": [
         "1",
         "1",
-        "4"
+        "1"
       ]
     }
   ],
@@ -320,8 +320,17 @@
         "/timetables/"
       ],
       "metrics": [
-        "13",
-        "13"
+        "11",
+        "11"
+      ]
+    },
+    {
+      "dimensions": [
+        "/ferry-timetables/"
+      ],
+      "metrics": [
+        "9",
+        "8"
       ]
     },
     {
@@ -329,8 +338,8 @@
         "/apartments/"
       ],
       "metrics": [
-        "9",
-        "7"
+        "8",
+        "6"
       ]
     },
     {
@@ -344,20 +353,11 @@
     },
     {
       "dimensions": [
-        "/ferry-timetables/"
-      ],
-      "metrics": [
-        "6",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
         "/parking/"
       ],
       "metrics": [
         "5",
-        "4"
+        "5"
       ]
     },
     {
@@ -366,15 +366,6 @@
       ],
       "metrics": [
         "3",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
-      ],
-      "metrics": [
-        "2",
         "2"
       ]
     },
@@ -389,7 +380,7 @@
     },
     {
       "dimensions": [
-        "/book/awesome/"
+        "/blog/christmas-and-new-year-on-the-amalfi-coast-2026-27-amalfis-full-programme-and-events-in-the-villages-nearby/"
       ],
       "metrics": [
         "1",
@@ -398,7 +389,7 @@
     },
     {
       "dimensions": [
-        "/contact/"
+        "/book/awesome/"
       ],
       "metrics": [
         "1",
@@ -449,6 +440,15 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/shifa/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "sources": [
@@ -457,8 +457,8 @@
         "google"
       ],
       "metrics": [
-        "22",
-        "19"
+        "24",
+        "18"
       ]
     },
     {
@@ -466,22 +466,22 @@
         "(direct)"
       ],
       "metrics": [
-        "14",
-        "9"
-      ]
-    },
-    {
-      "dimensions": [
-        "bing"
-      ],
-      "metrics": [
-        "1",
-        "1"
+        "10",
+        "7"
       ]
     },
     {
       "dimensions": [
         "chatgpt.com"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "bing"
       ],
       "metrics": [
         "1",
@@ -495,8 +495,8 @@
         "Italy"
       ],
       "metrics": [
-        "11",
-        "9"
+        "14",
+        "10"
       ]
     },
     {
@@ -504,35 +504,8 @@
         "United States"
       ],
       "metrics": [
-        "6",
-        "5"
-      ]
-    },
-    {
-      "dimensions": [
-        "Australia"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "Hong Kong"
-      ],
-      "metrics": [
-        "2",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "India"
-      ],
-      "metrics": [
-        "2",
-        "2"
+        "4",
+        "3"
       ]
     },
     {
@@ -540,22 +513,22 @@
         "Latvia"
       ],
       "metrics": [
-        "2",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "Spain"
-      ],
-      "metrics": [
-        "2",
+        "3",
         "2"
       ]
     },
     {
       "dimensions": [
         "Switzerland"
+      ],
+      "metrics": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "India"
       ],
       "metrics": [
         "2",
@@ -579,20 +552,47 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "Canada"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "China"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "Croatia"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "summary7d": {
-    "sessions": 38,
-    "users": 30,
-    "pageViews": 53,
-    "avgSessionDuration": 129,
-    "bounceRate": 0.5
+    "sessions": 37,
+    "users": 28,
+    "pageViews": 51,
+    "avgSessionDuration": 139,
+    "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 176,
-    "users": 119,
-    "pageViews": 312,
-    "avgSessionDuration": 237,
+    "sessions": 177,
+    "users": 118,
+    "pageViews": 313,
+    "avgSessionDuration": 233,
     "bounceRate": 0.5
   }
 }

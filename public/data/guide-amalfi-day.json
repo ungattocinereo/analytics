@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2026-12-30T12:39:08.543Z",
+  "updatedAt": "2026-12-31T12:56:26.924Z",
   "trend": [
     {
       "dimensions": [
@@ -65,16 +65,6 @@
     },
     {
       "dimensions": [
-        "20261130"
-      ],
-      "metrics": [
-        "1",
-        "1",
-        "7"
-      ]
-    },
-    {
-      "dimensions": [
         "20261203"
       ],
       "metrics": [
@@ -112,6 +102,16 @@
         "1",
         "9"
       ]
+    },
+    {
+      "dimensions": [
+        "20261230"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -129,31 +129,13 @@
         "/place/dogi-market-amalfi"
       ],
       "metrics": [
-        "6",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/ru/places"
-      ],
-      "metrics": [
-        "6",
-        "4"
+        "5",
+        "1"
       ]
     },
     {
       "dimensions": [
         "/places"
-      ],
-      "metrics": [
-        "4",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "/place/la-grande-mela-supermarket-deco-amalfi"
       ],
       "metrics": [
         "3",
@@ -162,7 +144,7 @@
     },
     {
       "dimensions": [
-        "/place/la-tramontina-amalfi"
+        "/ru/places"
       ],
       "metrics": [
         "2",
@@ -171,7 +153,7 @@
     },
     {
       "dimensions": [
-        "/"
+        "/fr/place/path-of-the-gods-sentiero-degli-dei"
       ],
       "metrics": [
         "1",
@@ -180,7 +162,7 @@
     },
     {
       "dimensions": [
-        "/ru/days"
+        "/place/la-tramontina-amalfi"
       ],
       "metrics": [
         "1",
@@ -222,33 +204,24 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "/ru/place/waterfall-of-atrani"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "sources": [
-    {
-      "dimensions": [
-        "(direct)"
-      ],
-      "metrics": [
-        "3",
-        "2"
-      ]
-    },
     {
       "dimensions": [
         "google"
       ],
       "metrics": [
         "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "(direct)"
+      ],
+      "metrics": [
+        "1",
         "1"
       ]
     },
@@ -263,15 +236,6 @@
     }
   ],
   "countries": [
-    {
-      "dimensions": [
-        "Italy"
-      ],
-      "metrics": [
-        "3",
-        "2"
-      ]
-    },
     {
       "dimensions": [
         "Russia"
@@ -289,20 +253,29 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "France"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "summary7d": {
-    "sessions": 6,
+    "sessions": 4,
     "users": 4,
-    "pageViews": 38,
-    "avgSessionDuration": 270,
-    "bounceRate": 0.2
+    "pageViews": 26,
+    "avgSessionDuration": 323,
+    "bounceRate": 0.3
   },
   "summary30d": {
     "sessions": 43,
     "users": 17,
-    "pageViews": 203,
-    "avgSessionDuration": 286,
+    "pageViews": 197,
+    "avgSessionDuration": 285,
     "bounceRate": 0.4
   }
 }

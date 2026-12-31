@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-30T12:39:06.505Z",
+  "updatedAt": "2026-12-31T12:56:25.014Z",
   "trend": [
     {
       "dimensions": [
@@ -31,16 +31,6 @@
         "7",
         "3",
         "14"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261130"
-      ],
-      "metrics": [
-        "5",
-        "3",
-        "12"
       ]
     },
     {
@@ -270,10 +260,10 @@
     "bounceRate": 0.6
   },
   "summary30d": {
-    "sessions": 59,
-    "users": 25,
-    "pageViews": 92,
-    "avgSessionDuration": 157,
+    "sessions": 54,
+    "users": 22,
+    "pageViews": 80,
+    "avgSessionDuration": 164,
     "bounceRate": 0.5
   }
 }
