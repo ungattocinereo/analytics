@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2026-12-31T12:56:26.487Z",
+  "updatedAt": "2027-01-01T13:29:13.342Z",
   "trend": [
     {
       "dimensions": [
@@ -225,12 +225,12 @@
     },
     {
       "dimensions": [
-        "20261201"
+        "20261231"
       ],
       "metrics": [
-        "3",
-        "3",
-        "3"
+        "4",
+        "4",
+        "4"
       ]
     },
     {
@@ -275,6 +275,16 @@
     },
     {
       "dimensions": [
+        "20270101"
+      ],
+      "metrics": [
+        "2",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
         "20261218"
       ],
       "metrics": [
@@ -302,16 +312,6 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "20261231"
-      ],
-      "metrics": [
-        "1",
-        "1",
-        "1"
-      ]
     }
   ],
   "topPages": [
@@ -329,6 +329,15 @@
         "/ferry-timetables/"
       ],
       "metrics": [
+        "10",
+        "9"
+      ]
+    },
+    {
+      "dimensions": [
+        "/"
+      ],
+      "metrics": [
         "9",
         "8"
       ]
@@ -340,15 +349,6 @@
       "metrics": [
         "8",
         "6"
-      ]
-    },
-    {
-      "dimensions": [
-        "/"
-      ],
-      "metrics": [
-        "6",
-        "5"
       ]
     },
     {
@@ -457,7 +457,7 @@
         "google"
       ],
       "metrics": [
-        "24",
+        "25",
         "18"
       ]
     },
@@ -466,13 +466,22 @@
         "(direct)"
       ],
       "metrics": [
-        "10",
-        "7"
+        "11",
+        "8"
       ]
     },
     {
       "dimensions": [
         "chatgpt.com"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "m.facebook.com"
       ],
       "metrics": [
         "2",
@@ -504,8 +513,8 @@
         "United States"
       ],
       "metrics": [
-        "4",
-        "3"
+        "5",
+        "4"
       ]
     },
     {
@@ -513,7 +522,7 @@
         "Latvia"
       ],
       "metrics": [
-        "3",
+        "4",
         "2"
       ]
     },
@@ -582,17 +591,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 37,
-    "users": 28,
-    "pageViews": 51,
-    "avgSessionDuration": 139,
-    "bounceRate": 0.4
+    "sessions": 41,
+    "users": 31,
+    "pageViews": 55,
+    "avgSessionDuration": 126,
+    "bounceRate": 0.5
   },
   "summary30d": {
-    "sessions": 177,
-    "users": 118,
-    "pageViews": 313,
-    "avgSessionDuration": 233,
+    "sessions": 179,
+    "users": 120,
+    "pageViews": 315,
+    "avgSessionDuration": 225,
     "bounceRate": 0.5
   }
 }

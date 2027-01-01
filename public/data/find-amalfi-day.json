@@ -1,8 +1,18 @@
 {
   "name": "find.amalfi.day",
   "propertyId": "properties/531159837",
-  "updatedAt": "2026-12-31T12:56:27.468Z",
+  "updatedAt": "2027-01-01T13:29:14.373Z",
   "trend": [
+    {
+      "dimensions": [
+        "20261231"
+      ],
+      "metrics": [
+        "5",
+        "3",
+        "13"
+      ]
+    },
     {
       "dimensions": [
         "20261207"
@@ -20,16 +30,6 @@
       "metrics": [
         "3",
         "3",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261201"
-      ],
-      "metrics": [
-        "2",
-        "2",
         "3"
       ]
     },
@@ -195,7 +195,7 @@
     },
     {
       "dimensions": [
-        "20261231"
+        "20270101"
       ],
       "metrics": [
         "1",
@@ -210,8 +210,8 @@
         "/"
       ],
       "metrics": [
-        "9",
-        "6"
+        "15",
+        "10"
       ]
     },
     {
@@ -219,8 +219,8 @@
         "/route/atrani-house.html"
       ],
       "metrics": [
-        "5",
-        "3"
+        "10",
+        "7"
       ]
     },
     {
@@ -240,6 +240,15 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "/route/amalfi-house.html"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "sources": [
@@ -248,24 +257,42 @@
         "(direct)"
       ],
       "metrics": [
-        "7",
-        "7"
+        "11",
+        "8"
+      ]
+    },
+    {
+      "dimensions": [
+        "(not set)"
+      ],
+      "metrics": [
+        "1",
+        "1"
       ]
     }
   ],
   "countries": [
     {
       "dimensions": [
-        "China"
+        "Italy"
       ],
       "metrics": [
-        "3",
+        "4",
         "3"
       ]
     },
     {
       "dimensions": [
-        "Italy"
+        "France"
+      ],
+      "metrics": [
+        "3",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "China"
       ],
       "metrics": [
         "2",
@@ -283,17 +310,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 7,
-    "users": 7,
-    "pageViews": 16,
-    "avgSessionDuration": 184,
-    "bounceRate": 0.4
+    "sessions": 11,
+    "users": 8,
+    "pageViews": 28,
+    "avgSessionDuration": 133,
+    "bounceRate": 0.2
   },
   "summary30d": {
-    "sessions": 32,
+    "sessions": 35,
     "users": 30,
-    "pageViews": 42,
-    "avgSessionDuration": 44,
-    "bounceRate": 0.7
+    "pageViews": 52,
+    "avgSessionDuration": 45,
+    "bounceRate": 0.6
   }
 }

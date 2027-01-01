@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2026-12-31T12:56:25.014Z",
+  "updatedAt": "2027-01-01T13:29:11.602Z",
   "trend": [
     {
       "dimensions": [
@@ -95,16 +95,6 @@
     },
     {
       "dimensions": [
-        "20261201"
-      ],
-      "metrics": [
-        "2",
-        "0",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "20261215"
       ],
       "metrics": [
@@ -121,6 +111,16 @@
         "2",
         "1",
         "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "20261231"
+      ],
+      "metrics": [
+        "2",
+        "1",
+        "2"
       ]
     },
     {
@@ -172,6 +172,16 @@
         "1",
         "2"
       ]
+    },
+    {
+      "dimensions": [
+        "20270101"
+      ],
+      "metrics": [
+        "1",
+        "1",
+        "3"
+      ]
     }
   ],
   "topPages": [
@@ -180,13 +190,13 @@
         "/"
       ],
       "metrics": [
-        "17",
-        "10"
+        "6",
+        "5"
       ]
     },
     {
       "dimensions": [
-        "/blog"
+        "/about"
       ],
       "metrics": [
         "1",
@@ -201,6 +211,24 @@
         "1",
         "1"
       ]
+    },
+    {
+      "dimensions": [
+        "/experience"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/orel-i-reshka-amalfi"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
     }
   ],
   "sources": [
@@ -209,17 +237,8 @@
         "(direct)"
       ],
       "metrics": [
-        "9",
-        "3"
-      ]
-    },
-    {
-      "dimensions": [
-        "(not set)"
-      ],
-      "metrics": [
-        "1",
-        "1"
+        "6",
+        "2"
       ]
     },
     {
@@ -238,8 +257,8 @@
         "Italy"
       ],
       "metrics": [
-        "10",
-        "3"
+        "5",
+        "1"
       ]
     },
     {
@@ -247,23 +266,23 @@
         "Russia"
       ],
       "metrics": [
-        "1",
-        "0"
+        "2",
+        "1"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 11,
-    "users": 3,
-    "pageViews": 19,
-    "avgSessionDuration": 81,
-    "bounceRate": 0.6
+    "sessions": 7,
+    "users": 2,
+    "pageViews": 10,
+    "avgSessionDuration": 52,
+    "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 54,
-    "users": 22,
-    "pageViews": 80,
-    "avgSessionDuration": 164,
-    "bounceRate": 0.5
+    "sessions": 55,
+    "users": 23,
+    "pageViews": 83,
+    "avgSessionDuration": 165,
+    "bounceRate": 0.4
   }
 }
