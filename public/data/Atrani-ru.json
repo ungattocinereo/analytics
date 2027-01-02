@@ -1,7 +1,7 @@
 {
   "name": "Atrani.ru",
   "propertyId": "properties/353046676",
-  "updatedAt": "2027-01-01T13:29:11.602Z",
+  "updatedAt": "2027-01-02T12:00:25.173Z",
   "trend": [
     {
       "dimensions": [
@@ -125,16 +125,6 @@
     },
     {
       "dimensions": [
-        "20261202"
-      ],
-      "metrics": [
-        "1",
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
         "20261209"
       ],
       "metrics": [
@@ -182,6 +172,16 @@
         "1",
         "3"
       ]
+    },
+    {
+      "dimensions": [
+        "20270102"
+      ],
+      "metrics": [
+        "1",
+        "0",
+        "1"
+      ]
     }
   ],
   "topPages": [
@@ -190,22 +190,13 @@
         "/"
       ],
       "metrics": [
-        "6",
-        "5"
+        "3",
+        "3"
       ]
     },
     {
       "dimensions": [
         "/about"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/blog/pliazhi-amalfitanskogho-pobieriezhia-biesplatnyie-siemieinyie-i-samyie-krasivyie"
       ],
       "metrics": [
         "1",
@@ -237,17 +228,8 @@
         "(direct)"
       ],
       "metrics": [
-        "6",
+        "4",
         "2"
-      ]
-    },
-    {
-      "dimensions": [
-        "yandex.ru"
-      ],
-      "metrics": [
-        "1",
-        "0"
       ]
     }
   ],
@@ -257,7 +239,7 @@
         "Italy"
       ],
       "metrics": [
-        "5",
+        "3",
         "1"
       ]
     },
@@ -266,21 +248,21 @@
         "Russia"
       ],
       "metrics": [
-        "2",
+        "1",
         "1"
       ]
     }
   ],
   "summary7d": {
-    "sessions": 7,
+    "sessions": 4,
     "users": 2,
-    "pageViews": 10,
-    "avgSessionDuration": 52,
-    "bounceRate": 0.4
+    "pageViews": 6,
+    "avgSessionDuration": 51,
+    "bounceRate": 0.3
   },
   "summary30d": {
     "sessions": 55,
-    "users": 23,
+    "users": 22,
     "pageViews": 83,
     "avgSessionDuration": 165,
     "bounceRate": 0.4

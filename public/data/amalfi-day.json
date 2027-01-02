@@ -1,7 +1,7 @@
 {
   "name": "amalfi.day",
   "propertyId": "properties/306713351",
-  "updatedAt": "2027-01-01T13:29:13.342Z",
+  "updatedAt": "2027-01-02T12:00:27.576Z",
   "trend": [
     {
       "dimensions": [
@@ -31,6 +31,16 @@
         "12",
         "8",
         "15"
+      ]
+    },
+    {
+      "dimensions": [
+        "20270101"
+      ],
+      "metrics": [
+        "10",
+        "8",
+        "17"
       ]
     },
     {
@@ -185,6 +195,16 @@
     },
     {
       "dimensions": [
+        "20270102"
+      ],
+      "metrics": [
+        "6",
+        "4",
+        "29"
+      ]
+    },
+    {
+      "dimensions": [
         "20261203"
       ],
       "metrics": [
@@ -201,16 +221,6 @@
         "5",
         "4",
         "6"
-      ]
-    },
-    {
-      "dimensions": [
-        "20261202"
-      ],
-      "metrics": [
-        "4",
-        "4",
-        "9"
       ]
     },
     {
@@ -275,16 +285,6 @@
     },
     {
       "dimensions": [
-        "20270101"
-      ],
-      "metrics": [
-        "2",
-        "1",
-        "2"
-      ]
-    },
-    {
-      "dimensions": [
         "20261218"
       ],
       "metrics": [
@@ -317,29 +317,20 @@
   "topPages": [
     {
       "dimensions": [
-        "/timetables/"
-      ],
-      "metrics": [
-        "11",
-        "11"
-      ]
-    },
-    {
-      "dimensions": [
-        "/ferry-timetables/"
-      ],
-      "metrics": [
-        "10",
-        "9"
-      ]
-    },
-    {
-      "dimensions": [
         "/"
       ],
       "metrics": [
-        "9",
-        "8"
+        "15",
+        "12"
+      ]
+    },
+    {
+      "dimensions": [
+        "/timetables/"
+      ],
+      "metrics": [
+        "13",
+        "12"
       ]
     },
     {
@@ -347,8 +338,44 @@
         "/apartments/"
       ],
       "metrics": [
-        "8",
-        "6"
+        "12",
+        "9"
+      ]
+    },
+    {
+      "dimensions": [
+        "/ferry-timetables/"
+      ],
+      "metrics": [
+        "12",
+        "11"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/positano-photographer/"
+      ],
+      "metrics": [
+        "6",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
+        "/where-to-stay-in-atrani/"
+      ],
+      "metrics": [
+        "6",
+        "4"
+      ]
+    },
+    {
+      "dimensions": [
+        "/experience/car-tours/"
+      ],
+      "metrics": [
+        "5",
+        "3"
       ]
     },
     {
@@ -362,16 +389,52 @@
     },
     {
       "dimensions": [
-        "/where-to-stay-in-atrani/"
+        "/apartments/awesome/"
       ],
       "metrics": [
-        "3",
+        "2",
         "2"
       ]
     },
     {
       "dimensions": [
+        "/photoshootings/ashley-positano/"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/photoshootings/path-of-the-gods-photographer/"
+      ],
+      "metrics": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "/apartments/carina/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/apartments/harmony/"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/blog/"
       ],
       "metrics": [
         "1",
@@ -386,69 +449,6 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "/book/awesome/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/directions/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/experience/car-tours/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/experience/scooter/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/how-to-get/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/couple-photoshoot/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/photoshootings/shifa/"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "sources": [
@@ -457,8 +457,8 @@
         "google"
       ],
       "metrics": [
-        "25",
-        "18"
+        "27",
+        "19"
       ]
     },
     {
@@ -466,13 +466,22 @@
         "(direct)"
       ],
       "metrics": [
-        "11",
-        "8"
+        "20",
+        "12"
       ]
     },
     {
       "dimensions": [
         "chatgpt.com"
+      ],
+      "metrics": [
+        "3",
+        "3"
+      ]
+    },
+    {
+      "dimensions": [
+        "bing"
       ],
       "metrics": [
         "2",
@@ -487,15 +496,6 @@
         "2",
         "2"
       ]
-    },
-    {
-      "dimensions": [
-        "bing"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "countries": [
@@ -504,8 +504,8 @@
         "Italy"
       ],
       "metrics": [
-        "14",
-        "10"
+        "18",
+        "11"
       ]
     },
     {
@@ -513,8 +513,8 @@
         "United States"
       ],
       "metrics": [
-        "5",
-        "4"
+        "8",
+        "5"
       ]
     },
     {
@@ -524,6 +524,15 @@
       "metrics": [
         "4",
         "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Poland"
+      ],
+      "metrics": [
+        "3",
+        "3"
       ]
     },
     {
@@ -546,6 +555,24 @@
     },
     {
       "dimensions": [
+        "Spain"
+      ],
+      "metrics": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "Australia"
+      ],
+      "metrics": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
         "Brazil"
       ],
       "metrics": [
@@ -561,47 +588,20 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "Canada"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "China"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "Croatia"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "summary7d": {
-    "sessions": 41,
-    "users": 31,
-    "pageViews": 55,
-    "avgSessionDuration": 126,
-    "bounceRate": 0.5
+    "sessions": 54,
+    "users": 38,
+    "pageViews": 98,
+    "avgSessionDuration": 142,
+    "bounceRate": 0.4
   },
   "summary30d": {
-    "sessions": 179,
-    "users": 120,
-    "pageViews": 315,
-    "avgSessionDuration": 225,
+    "sessions": 189,
+    "users": 124,
+    "pageViews": 350,
+    "avgSessionDuration": 226,
     "bounceRate": 0.5
   }
 }

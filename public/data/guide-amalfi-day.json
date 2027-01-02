@@ -1,7 +1,7 @@
 {
   "name": "guide.amalfi.day",
   "propertyId": "properties/533587112",
-  "updatedAt": "2027-01-01T13:29:13.937Z",
+  "updatedAt": "2027-01-02T12:00:28.248Z",
   "trend": [
     {
       "dimensions": [
@@ -21,6 +21,16 @@
         "5",
         "4",
         "26"
+      ]
+    },
+    {
+      "dimensions": [
+        "20270101"
+      ],
+      "metrics": [
+        "5",
+        "2",
+        "38"
       ]
     },
     {
@@ -51,16 +61,6 @@
         "3",
         "2",
         "7"
-      ]
-    },
-    {
-      "dimensions": [
-        "20270101"
-      ],
-      "metrics": [
-        "3",
-        "2",
-        "21"
       ]
     },
     {
@@ -137,6 +137,24 @@
   "topPages": [
     {
       "dimensions": [
+        "/places"
+      ],
+      "metrics": [
+        "14",
+        "6"
+      ]
+    },
+    {
+      "dimensions": [
+        "/"
+      ],
+      "metrics": [
+        "10",
+        "6"
+      ]
+    },
+    {
+      "dimensions": [
         "/ru"
       ],
       "metrics": [
@@ -146,29 +164,20 @@
     },
     {
       "dimensions": [
-        "/places"
-      ],
-      "metrics": [
-        "9",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
-        "/"
-      ],
-      "metrics": [
-        "5",
-        "4"
-      ]
-    },
-    {
-      "dimensions": [
         "/info"
       ],
       "metrics": [
-        "4",
-        "3"
+        "6",
+        "5"
+      ]
+    },
+    {
+      "dimensions": [
+        "/list"
+      ],
+      "metrics": [
+        "3",
+        "2"
       ]
     },
     {
@@ -177,6 +186,24 @@
       ],
       "metrics": [
         "3",
+        "2"
+      ]
+    },
+    {
+      "dimensions": [
+        "/place/duomo-di-santandrea-amalfi-cathedral"
+      ],
+      "metrics": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        "/place/waterfall-of-atrani"
+      ],
+      "metrics": [
+        "2",
         "2"
       ]
     },
@@ -192,15 +219,6 @@
     {
       "dimensions": [
         "/fr/place/path-of-the-gods-sentiero-degli-dei"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/list"
       ],
       "metrics": [
         "1",
@@ -251,24 +269,6 @@
         "1",
         "1"
       ]
-    },
-    {
-      "dimensions": [
-        "/place/waterfall-of-atrani"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
-    },
-    {
-      "dimensions": [
-        "/ru/place/le-palme-atrani"
-      ],
-      "metrics": [
-        "1",
-        "1"
-      ]
     }
   ],
   "sources": [
@@ -277,7 +277,7 @@
         "(direct)"
       ],
       "metrics": [
-        "5",
+        "6",
         "3"
       ]
     },
@@ -315,7 +315,7 @@
         "Italy"
       ],
       "metrics": [
-        "6",
+        "8",
         "3"
       ]
     },
@@ -339,17 +339,17 @@
     }
   ],
   "summary7d": {
-    "sessions": 9,
+    "sessions": 11,
     "users": 6,
-    "pageViews": 45,
-    "avgSessionDuration": 278,
-    "bounceRate": 0.2
+    "pageViews": 62,
+    "avgSessionDuration": 514,
+    "bounceRate": 0.3
   },
   "summary30d": {
-    "sessions": 49,
+    "sessions": 51,
     "users": 19,
-    "pageViews": 225,
-    "avgSessionDuration": 277,
+    "pageViews": 242,
+    "avgSessionDuration": 328,
     "bounceRate": 0.4
   }
 }
